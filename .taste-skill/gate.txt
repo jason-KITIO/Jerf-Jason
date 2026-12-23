@@ -1,0 +1,52 @@
+gate: checking out/index.html (service); this takes a few minutes on a CPU Chrome
+gate: rounds used up; 14 FAIL open
+  FAIL no-visual        section#leistungen "Websites, Odoo und KI aus einer Hand"  [1440, 390]
+       no picture, effect or mock in this section; a feature section needs a visual
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual        section#projekte "Drei Projekte aus dem Mittelstand"  [1440, 390]
+       no picture, effect or mock in this section; a feature section needs a visual
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual        section#lokale-ki "Warum KI auf eigenen Servern"  [1440]
+       pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual        section#ablauf "So läuft ein Projekt ab"  [1440, 390]
+       no picture, effect or mock in this section; a feature section needs a visual
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only        section#faq "Häufige Fragen zu Odoo und lokaler KI"  [1440, 390]
+       the closing section is only text: no picture, icon, mock or effect in it
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL copy-headings    div.wrap > ol.grid-12.gap-y-12 > li.col-span-12.flex:nth-of-type(2) > h3.mt-2.text-h3 "Lag  [1440]
+       "Lager per Barcode" names no product, part, place or section (11 headings like it; at most one brand line per page) (and 10 more like it: "Onlineshop mit KI-Assist", "DSGVO ohne externen KI-D", "Feste Kosten statt Gebüh"
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL section-gaps     main#inhalt > section.hero.hero--editorial / section#leistungen  [1440]
+       95px between these sections, -65% against the median 269px of gaps at a change of ground
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL section-height   footer#kontakt "Gespräch vereinbarenSchreiben Sie uns in"  [1440]
+       the section's content does not fit it: its lowest content ends 874px below its top, past 828px (the section less 72px of bottom padding) (SR-2)
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL split-pair       section#leistungen > div.wrap > div.grid-12.gap-y-6 "Websites, Odoo und KI aus einer HandS  [1440]
+       the split does not run edge to edge on the container: its right column ends at 1308px, the container's right at 1373px (SR-8)
+       fix: run the split from the container's left line to its right line
+  FAIL split-pair       section#projekte > div.wrap > div.grid-12.gap-y-6 "Drei Projekte aus dem MittelstandFertig  [1440]
+       the split does not run edge to edge on the container: its right column ends at 1308px, the container's right at 1373px (SR-8)
+       fix: run the split from the container's left line to its right line
+  FAIL section-gaps     section#faq / footer#kontakt  [390]
+       138px between these sections, +77% against the median 78px of gaps at a change of ground
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL neighbour        #leistungen section.screen.bg-cream "Websites, Odoo und KI aus einer "  [390]
+       framed, 73px of #projekte section.screen.bg-paper "Drei Projekte aus dem Mittelstan" shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL neighbour        #projekte section.screen.bg-paper "Drei Projekte aus dem Mittelstan"  [390]
+       framed, 108px of #lokale-ki section.screen.bg-ink "Warum KI auf eigenen ServernClou" shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL neighbour        #lokale-ki section.screen.bg-ink "Warum KI auf eigenen ServernClou"  [390]
+       framed, 54px of #ablauf section.screen.bg-cream "So läuft ein Projekt abVier Schr" shows
+       fix: keep the next section's heading and picture out of this screen
+  WAIVED placeholder div.grid-12.gap-y-12 > div.col-span-12 > a.group.mt-8 > span.link "hallo@jerf-ja: The brief asks for a clearly marked [contact email] placeholder until the client supplies the real address; it is listed in README for replacement before launch.
+  WAIVED scroll-reveal section#leistungen > div.wrap > ul.rules.rules-soft "Websites und digitale Produ: The brief asks for gentle scroll reveals; only the 1px list rules draw in once, no text is hidden, and nothing moves under reduced motion.
+  WAIVED scroll-reveal section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12 "1 Erstgespräch Sie sch: The brief asks for gentle scroll reveals; the four step rules draw in once in sequence, text stays visible, reduced motion turns it off.
+  WAIVED copy-fact h1#hero-title "Odoo & KI für den Mittelstand": The brief forbids invented statistics and figures; the client has given no number, price or city yet, so the first screen states the offer and the region only.
+  WAIVED moment-none (the page): The brief pins restrained motion: the logo eye that follows the cursor and blinks is the page's authored moment; no dealt moment was requested.
+  19 WARN (not blocking), first: assets (the page); nav header.nav.absolute > div.wrap.flex > di; copy-buttons div.hero-text.grid-12 > div.col-span-12:; copy-actions (the page); section-gaps section#ueber-uns / section#faq
+Stop fixing: put these open FAILs and the waivers in your report, then finish.
+GATE: OPEN 14 (rounds used up)

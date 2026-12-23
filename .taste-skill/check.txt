@@ -1,0 +1,76 @@
+
+1440x900  lines x 66.6 and 1373.4, nav 0px, one screen 900px
+  hero 900 tall; h1 96px/0.98, 2 lines, 627x188 at 67,227; lead -; buttons 1 x 52; visual -
+  stress: editorial h1 at 34 of 34 characters takes 3 lines, hero 900 tall
+  section section.hero.hero--editorial section.hero.hero--editorial "O y     0  h   900  content 655
+  section #leistungen section.screen.bg-cream "Websites, Odoo und KI a y   900  h   900  content 657
+  section #projekte section.screen.bg-paper "Drei Projekte aus dem Mit y  1800  h   900  content 582
+  section #lokale-ki section.screen.bg-ink "Warum KI auf eigenen Serve y  2700  h   900  content 647
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  3600  h   900  content 626
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  4500  h   900  content 644
+  section #faq section.screen.bg-cream "Häufige Fragen zu Odoo und lok y  5400  h   900  content 526
+  no findings
+
+1920x1080  lines x 296 and 1624, nav 0px, one screen 1080px
+  hero 1080 tall; h1 96px/0.98, 2 lines, 627x188 at 296,317; lead -; buttons 1 x 52; visual -
+  stress: editorial h1 at 34 of 34 characters takes 3 lines, hero 1080 tall
+  section section.hero.hero--editorial section.hero.hero--editorial "O y     0  h  1080  content 745
+  section #leistungen section.screen.bg-cream "Websites, Odoo und KI a y  1080  h  1080  content 667
+  section #projekte section.screen.bg-paper "Drei Projekte aus dem Mit y  2160  h  1080  content 554
+  section #lokale-ki section.screen.bg-ink "Warum KI auf eigenen Serve y  3240  h  1080  content 648
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  4320  h  1080  content 626
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  5400  h  1080  content 661
+  section #faq section.screen.bg-cream "Häufige Fragen zu Odoo und lok y  6480  h  1080  content 606
+  no findings
+
+1280x800  lines x 59.5 and 1220.5, nav 0px, one screen 800px
+  hero 800 tall; h1 96px/0.98, 2 lines, 568x188 at 60,178; lead -; buttons 1 x 52; visual -
+  stress: editorial h1 at 34 of 34 characters takes 3 lines, hero 859 tall
+  section section.hero.hero--editorial section.hero.hero--editorial "O y     0  h   800  content 604
+  section #leistungen section.screen.bg-cream "Websites, Odoo und KI a y   800  h   800  content 672
+  section #projekte section.screen.bg-paper "Drei Projekte aus dem Mit y  1600  h   800  content 589
+  section #lokale-ki section.screen.bg-ink "Warum KI auf eigenen Serve y  2400  h   800  content 635
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  3200  h   800  content 623
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  4000  h   800  content 625
+  section #faq section.screen.bg-cream "Häufige Fragen zu Odoo und lok y  4800  h   800  content 526
+  hero-maxchars    section.hero.hero--editorial section.hero.hero--editorial "Odoo & KI f: with a 34-character h1 (heroes.json maxChars): ends at y 859, past the fold (800): 1.07 screens tall
+
+768x1024  lines x 37 and 731, nav 0px, one screen 1024px
+  hero 1024 tall; h1 73.152px/0.98, 2 lines, 499x143 at 37,334; lead -; buttons 1 x 52; visual -
+  stress: editorial h1 at 34 of 34 characters takes 3 lines, hero 1024 tall
+  section section.hero.hero--editorial section.hero.hero--editorial "O y     0  h  1024  content 670
+  section #leistungen section.screen.bg-cream "Websites, Odoo und KI a y  1024  h  1280  content 1199
+  section #projekte section.screen.bg-paper "Drei Projekte aus dem Mit y  2304  h  1024  content 702
+  section #lokale-ki section.screen.bg-ink "Warum KI auf eigenen Serve y  3328  h  1024  content 837
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  4352  h  1024  content 769
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  5376  h  1024  content 518
+  section #faq section.screen.bg-cream "Häufige Fragen zu Odoo und lok y  6400  h  1024  content 753
+  no findings
+
+390x844  lines x 20.4 and 369.6, nav 0px, one screen 844px
+  hero 844 tall; h1 49.6px/0.98, 2 lines, 347x97 at 20,210; lead -; buttons 1 x 52; visual -
+  stress: editorial h1 at 34 of 34 characters takes 3 lines, hero 844 tall
+  section section.hero.hero--editorial section.hero.hero--editorial "O y     0  h   844  content 610
+  section #leistungen section.screen.bg-cream "Websites, Odoo und KI a y   844  h  1521  content 1440
+  section #projekte section.screen.bg-paper "Drei Projekte aus dem Mit y  2365  h  1381  content 1301
+  section #lokale-ki section.screen.bg-ink "Warum KI auf eigenen Serve y  3746  h  1498  content 1418
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  5244  h   921  content 840
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  6165  h  1008  content 928
+  section #faq section.screen.bg-cream "Häufige Fragen zu Odoo und lok y  7172  h   844  content 919
+  neighbour        #leistungen section.screen.bg-cream "Websites, Odoo und KI aus einer ": framed, 73px of #projekte section.screen.bg-paper "Drei Projekte aus dem Mittelstan" shows
+  neighbour        #projekte section.screen.bg-paper "Drei Projekte aus dem Mittelstan": framed, 108px of #lokale-ki section.screen.bg-ink "Warum KI auf eigenen ServernClou" shows
+  neighbour        #lokale-ki section.screen.bg-ink "Warum KI auf eigenen ServernClou": framed, 54px of #ablauf section.screen.bg-cream "So läuft ein Projekt abVier Schr" shows
+
+360x800  lines x 20 and 340, nav 0px, one screen 800px
+  hero 800 tall; h1 49.6px/0.98, 3 lines, 320x146 at 20,164; lead -; buttons 1 x 52; visual -
+  stress: editorial h1 at 34 of 34 characters takes 4 lines, hero 800 tall
+  section section.hero.hero--editorial section.hero.hero--editorial "O y     0  h   800  content 612
+  section #leistungen section.screen.bg-cream "Websites, Odoo und KI a y   800  h  1594  content 1513
+  section #projekte section.screen.bg-paper "Drei Projekte aus dem Mit y  2394  h  1404  content 1324
+  section #lokale-ki section.screen.bg-ink "Warum KI auf eigenen Serve y  3798  h  1498  content 1418
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  5296  h  1012  content 931
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  6308  h   971  content 891
+  section #faq section.screen.bg-cream "Häufige Fragen zu Odoo und lok y  7279  h   805  content 947
+  neighbour-ground #leistungen section.screen.bg-cream "Websites, Odoo und KI aus einer ": framed, 6px of #projekte section.screen.bg-paper "Drei Projekte aus dem Mittelstan"'s ground shows
+  neighbour        #projekte section.screen.bg-paper "Drei Projekte aus dem Mittelstan": framed, 73px of #lokale-ki section.screen.bg-ink "Warum KI auf eigenen ServernClou" shows
+  neighbour        #lokale-ki section.screen.bg-ink "Warum KI auf eigenen ServernClou": framed, 62px of #ablauf section.screen.bg-cream "So läuft ein Projekt abVier Schr" shows

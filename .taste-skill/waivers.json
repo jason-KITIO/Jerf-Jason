@@ -1,0 +1,27 @@
+[
+  {
+    "check": "placeholder",
+    "target": "a.group.mt-8 > span.link",
+    "reason": "The brief asks for a clearly marked [contact email] placeholder until the client supplies the real address; it is listed in README for replacement before launch."
+  },
+  {
+    "check": "scroll-reveal",
+    "target": "section#leistungen > div.wrap > ul.rules.rules-soft",
+    "reason": "The brief asks for gentle scroll reveals; only the 1px list rules draw in once, no text is hidden, and nothing moves under reduced motion."
+  },
+  {
+    "check": "scroll-reveal",
+    "target": "section#ablauf > div.wrap.grid-12 > ol.rules",
+    "reason": "The brief asks for gentle scroll reveals; the four step rules draw in once in sequence, text stays visible, reduced motion turns it off."
+  },
+  {
+    "check": "moment-none",
+    "target": "(the page)",
+    "reason": "The brief pins restrained motion: the logo eye that follows the cursor and blinks is the page's authored moment; no dealt moment was requested."
+  },
+  {
+    "check": "copy-fact",
+    "target": "h1#hero-title",
+    "reason": "The brief forbids invented statistics and figures; the client has given no number, price or city yet, so the first screen states the offer and the region only."
+  }
+]

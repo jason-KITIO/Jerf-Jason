@@ -1,0 +1,916 @@
+{
+ "start": "2026-12-19T21:51:44.228Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-19T22:37:20.794Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 27,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-19T22:43:11.996Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 20,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-19T22:46:33.770Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 14,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-20T17:02:08.586Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-20T17:09:50.940Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-20T17:17:37.279Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "out/index.html",
+  "url": null,
+  "root": "out",
+  "kind": "service",
+  "category": "Websites, Odoo-Einführung und lokale KI",
+  "primary": "Gespräch vereinbaren",
+  "rounds": 3,
+  "start": "2026-12-19T21:51:44.228Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "f1335ceb06dd68cf:cc8529a4",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "f1335ceb06dd68cf",
+ "page": "out/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "placeholder",
+    "where": "div.grid-12.gap-y-12 > div.col-span-12 > a.group.mt-8 > span.link \"hallo@jerf-jason.example\"",
+    "msg": "a stand-in contact printed on the page (\"hallo@jerf-jason.example\"): no visitor can use it",
+    "fix": "print the real address and number, or a form or a button that names the action: never an example.com address or a number of zeros",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "placeholder"
+    ],
+    "wheres": [
+     "div.grid-12.gap-y-12 > div.col-span-12 > a.group.mt-8 > span.link \"hallo@jerf-jason.example\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#leistungen > div.wrap > ul.rules.rules-soft \"Websites und digitale Produkte Für Start\"",
+    "msg": "starts \"transform\" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#leistungen > div.wrap > ul.rules.rules-soft \"Websites und digitale Produkte Für Start\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12 \"1 Erstgespräch Sie schildern, wo es heut\"",
+    "msg": "starts \"transform\" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12 \"1 Erstgespräch Sie schildern, wo es heut\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#leistungen \"Websites, Odoo und KI aus einer Hand\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#leistungen \"Websites, Odoo und KI aus einer Hand\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#projekte \"Drei Projekte aus dem Mittelstand\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#projekte \"Drei Projekte aus dem Mittelstand\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#lokale-ki \"Warum KI auf eigenen Servern\"",
+    "msg": "pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#lokale-ki \"Warum KI auf eigenen Servern\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#ablauf \"So läuft ein Projekt ab\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#ablauf \"So läuft ein Projekt ab\""
+    ]
+   },
+   {
+    "check": "text-only",
+    "where": "section#faq \"Häufige Fragen zu Odoo und lokaler KI\"",
+    "msg": "the closing section is only text: no picture, icon, mock or effect in it",
+    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-only"
+    ],
+    "wheres": [
+     "section#faq \"Häufige Fragen zu Odoo und lokaler KI\""
+    ]
+   },
+   {
+    "check": "copy-fact",
+    "where": "h1#hero-title \"Odoo & KI für den Mittelstand\"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-fact"
+    ],
+    "wheres": [
+     "h1#hero-title \"Odoo & KI für den Mittelstand\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.wrap > ol.grid-12.gap-y-12 > li.col-span-12.flex:nth-of-type(2) > h3.mt-2.text-h3 \"Lager per Barcode\"",
+    "msg": "\"Lager per Barcode\" names no product, part, place or section (11 headings like it; at most one brand line per page) (and 10 more like it: \"Onlineshop mit KI-Assist\", \"DSGVO ohne externen KI-D\", \"Feste Kosten statt Gebüh\", \"So läuft ein Projekt ab\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "div.wrap > ol.grid-12.gap-y-12 > li.col-span-12.flex:nth-of-type(2) > h3.mt-2.text-h3 \"Lager per Barcode\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#inhalt > section.hero.hero--editorial / section#leistungen",
+    "msg": "95px between these sections, -65% against the median 269px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "main#inhalt > section.hero.hero--editorial / section#leistungen"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer#kontakt \"Gespräch vereinbarenSchreiben Sie uns in\"",
+    "msg": "the section's content does not fit it: its lowest content ends 874px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+    "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer#kontakt \"Gespräch vereinbarenSchreiben Sie uns in\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#leistungen > div.wrap > div.grid-12.gap-y-6 \"Websites, Odoo und KI aus einer HandSie \"",
+    "msg": "the split does not run edge to edge on the container: its right column ends at 1308px, the container's right at 1373px (SR-8)",
+    "fix": "run the split from the container's left line to its right line",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#leistungen > div.wrap > div.grid-12.gap-y-6 \"Websites, Odoo und KI aus einer HandSie \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#projekte > div.wrap > div.grid-12.gap-y-6 \"Drei Projekte aus dem MittelstandFertigu\"",
+    "msg": "the split does not run edge to edge on the container: its right column ends at 1308px, the container's right at 1373px (SR-8)",
+    "fix": "run the split from the container's left line to its right line",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#projekte > div.wrap > div.grid-12.gap-y-6 \"Drei Projekte aus dem MittelstandFertigu\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#faq / footer#kontakt",
+    "msg": "138px between these sections, +77% against the median 78px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#faq / footer#kontakt"
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#leistungen section.screen.bg-cream \"Websites, Odoo und KI aus einer \"",
+    "msg": "framed, 73px of #projekte section.screen.bg-paper \"Drei Projekte aus dem Mittelstan\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#leistungen section.screen.bg-cream \"Websites, Odoo und KI aus einer \""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#projekte section.screen.bg-paper \"Drei Projekte aus dem Mittelstan\"",
+    "msg": "framed, 108px of #lokale-ki section.screen.bg-ink \"Warum KI auf eigenen ServernClou\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#projekte section.screen.bg-paper \"Drei Projekte aus dem Mittelstan\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#lokale-ki section.screen.bg-ink \"Warum KI auf eigenen ServernClou\"",
+    "msg": "framed, 54px of #ablauf section.screen.bg-cream \"So läuft ein Projekt abVier Schr\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#lokale-ki section.screen.bg-ink \"Warum KI auf eigenen ServernClou\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "assets",
+    "where": "(the page)",
+    "msg": "the data file impressum/__next.impressum.__PAGE__.txt?_rsc=n3Ty8JSgTNn5TQ6E did not load (404)",
+    "fix": "fix the path, or remove the reference",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11 \"Gespräch vereinbaren\"",
+    "msg": "the nav is lopsided: its last item ends 21px inside the content's edge (1373px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.hero-text.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.btn \"Gespräch vereinbaren\"",
+    "msg": "\"Gespräch vereinbaren\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"Nachricht senden\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Gespräch vereinbaren\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#ueber-uns / section#faq",
+    "msg": "380px between these sections, +31% against the median 291px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#faq / footer#kontakt",
+    "msg": "413px between these sections, +54% against the median 269px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "hole",
+    "where": "main#inhalt > section.hero.hero--editorial \"Odoo & KI für den Mittelstand\"",
+    "msg": "an empty hole 682x242px inside the section (27% of the screen's height), with content above and below it",
+    "fix": "close the empty space: move the content together, or give the space the visual it lacks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11 \"gespräch vereinbaren\"",
+    "msg": "\"gespräch vereinbaren\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-fields",
+    "where": "div.wrap.flex > div.flex.flex-1:nth-of-type(1) > div.grid-12.gap-y-12 > form.col-span-12.flex",
+    "msg": "the form has no status line (role=\"status\"): sending, sent and errors are never read out",
+    "fix": "give each field its type, autocomplete and inputmode, never block paste or disable the button before a submit, and add the status line (references/system.md, Forms)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-send",
+    "where": "div.wrap.flex > div.flex.flex-1:nth-of-type(1) > div.grid-12.gap-y-12 > form.col-span-12.flex \"mailto:hallo@jerf-jason.example?subject=\"",
+    "msg": "the form opens a mail to hallo@jerf-jason.example: a stand-in until the client gives its form address; list it in the report",
+    "fix": "send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#faq \"Häufige Fragen zu Odoo und lokaler KIIhr\"",
+    "msg": "the content fills 40.4% of the section's height (364 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.nav.absolute > div.wrap.flex > a.group.flex \"jerf & jason\"",
+    "msg": "a 136x36px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.hero-text.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.link.py-2 \"Leistungen ansehen\"",
+    "msg": "a 151x43px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.grid-12.items-center > ul.col-span-12.flex > li:nth-of-type(1) > a.link-quiet.py-2 \"Websites\"",
+    "msg": "a 59x35px tap target (and 2 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.flex.flex-1 > div.grid-12.gap-y-12 > div.col-span-12 > a.group.mt-8 \"hallo@jerf-jason.example\"",
+    "msg": "a 304x29px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#lokale-ki \"Warum KI auf eigenen Servern\"",
+    "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#leistungen \"Websites, Odoo und KI aus einer Hand\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#projekte \"Drei Projekte aus dem Mittelstand\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#lokale-ki \"Warum KI auf eigenen Servern\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 116,
+   "layout": 15
+  }
+ },
+ "open": [
+  {
+   "check": "no-visual",
+   "where": "section#leistungen \"Websites, Odoo und KI aus einer Hand\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#leistungen \"Websites, Odoo und KI aus einer Hand\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#projekte \"Drei Projekte aus dem Mittelstand\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#projekte \"Drei Projekte aus dem Mittelstand\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#lokale-ki \"Warum KI auf eigenen Servern\"",
+   "msg": "pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#lokale-ki \"Warum KI auf eigenen Servern\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#ablauf \"So läuft ein Projekt ab\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#ablauf \"So läuft ein Projekt ab\""
+   ]
+  },
+  {
+   "check": "text-only",
+   "where": "section#faq \"Häufige Fragen zu Odoo und lokaler KI\"",
+   "msg": "the closing section is only text: no picture, icon, mock or effect in it",
+   "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-only"
+   ],
+   "wheres": [
+    "section#faq \"Häufige Fragen zu Odoo und lokaler KI\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "div.wrap > ol.grid-12.gap-y-12 > li.col-span-12.flex:nth-of-type(2) > h3.mt-2.text-h3 \"Lager per Barcode\"",
+   "msg": "\"Lager per Barcode\" names no product, part, place or section (11 headings like it; at most one brand line per page) (and 10 more like it: \"Onlineshop mit KI-Assist\", \"DSGVO ohne externen KI-D\", \"Feste Kosten statt Gebüh\", \"So läuft ein Projekt ab\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "div.wrap > ol.grid-12.gap-y-12 > li.col-span-12.flex:nth-of-type(2) > h3.mt-2.text-h3 \"Lager per Barcode\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "main#inhalt > section.hero.hero--editorial / section#leistungen",
+   "msg": "95px between these sections, -65% against the median 269px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "main#inhalt > section.hero.hero--editorial / section#leistungen"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer#kontakt \"Gespräch vereinbarenSchreiben Sie uns in\"",
+   "msg": "the section's content does not fit it: its lowest content ends 874px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+   "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer#kontakt \"Gespräch vereinbarenSchreiben Sie uns in\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#leistungen > div.wrap > div.grid-12.gap-y-6 \"Websites, Odoo und KI aus einer HandSie \"",
+   "msg": "the split does not run edge to edge on the container: its right column ends at 1308px, the container's right at 1373px (SR-8)",
+   "fix": "run the split from the container's left line to its right line",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#leistungen > div.wrap > div.grid-12.gap-y-6 \"Websites, Odoo und KI aus einer HandSie \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#projekte > div.wrap > div.grid-12.gap-y-6 \"Drei Projekte aus dem MittelstandFertigu\"",
+   "msg": "the split does not run edge to edge on the container: its right column ends at 1308px, the container's right at 1373px (SR-8)",
+   "fix": "run the split from the container's left line to its right line",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#projekte > div.wrap > div.grid-12.gap-y-6 \"Drei Projekte aus dem MittelstandFertigu\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#faq / footer#kontakt",
+   "msg": "138px between these sections, +77% against the median 78px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#faq / footer#kontakt"
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#leistungen section.screen.bg-cream \"Websites, Odoo und KI aus einer \"",
+   "msg": "framed, 73px of #projekte section.screen.bg-paper \"Drei Projekte aus dem Mittelstan\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#leistungen section.screen.bg-cream \"Websites, Odoo und KI aus einer \""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#projekte section.screen.bg-paper \"Drei Projekte aus dem Mittelstan\"",
+   "msg": "framed, 108px of #lokale-ki section.screen.bg-ink \"Warum KI auf eigenen ServernClou\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#projekte section.screen.bg-paper \"Drei Projekte aus dem Mittelstan\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#lokale-ki section.screen.bg-ink \"Warum KI auf eigenen ServernClou\"",
+   "msg": "framed, 54px of #ablauf section.screen.bg-cream \"So läuft ein Projekt abVier Schr\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#lokale-ki section.screen.bg-ink \"Warum KI auf eigenen ServernClou\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "placeholder",
+   "where": "div.grid-12.gap-y-12 > div.col-span-12 > a.group.mt-8 > span.link \"hallo@jerf-jason.example\"",
+   "msg": "a stand-in contact printed on the page (\"hallo@jerf-jason.example\"): no visitor can use it",
+   "fix": "print the real address and number, or a form or a button that names the action: never an example.com address or a number of zeros",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "placeholder"
+   ],
+   "wheres": [
+    "div.grid-12.gap-y-12 > div.col-span-12 > a.group.mt-8 > span.link \"hallo@jerf-jason.example\""
+   ],
+   "reason": "The brief asks for a clearly marked [contact email] placeholder until the client supplies the real address; it is listed in README for replacement before launch."
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#leistungen > div.wrap > ul.rules.rules-soft \"Websites und digitale Produkte Für Start\"",
+   "msg": "starts \"transform\" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#leistungen > div.wrap > ul.rules.rules-soft \"Websites und digitale Produkte Für Start\""
+   ],
+   "reason": "The brief asks for gentle scroll reveals; only the 1px list rules draw in once, no text is hidden, and nothing moves under reduced motion."
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12 \"1 Erstgespräch Sie schildern, wo es heut\"",
+   "msg": "starts \"transform\" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12 \"1 Erstgespräch Sie schildern, wo es heut\""
+   ],
+   "reason": "The brief asks for gentle scroll reveals; the four step rules draw in once in sequence, text stays visible, reduced motion turns it off."
+  },
+  {
+   "check": "copy-fact",
+   "where": "h1#hero-title \"Odoo & KI für den Mittelstand\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "h1#hero-title \"Odoo & KI für den Mittelstand\""
+   ],
+   "reason": "The brief forbids invented statistics and figures; the client has given no number, price or city yet, so the first screen states the offer and the region only."
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "The brief pins restrained motion: the logo eye that follows the cursor and blinks is the page's authored moment; no dealt moment was requested."
+  }
+ ],
+ "warnCount": 19,
+ "at": "2026-12-19T22:46:33.771Z",
+ "openTold": true
+}

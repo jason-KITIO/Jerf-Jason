@@ -1,0 +1,119 @@
+import Link from "next/link";
+import type { Heading as HeadingText, Locale, PageKey } from "@/content/types";
+import { getDict, href, LOCALES } from "@/lib/i18n";
+import { channels } from "@/lib/site";
+import { BookingButton } from "./BookingButton";
+import { Heading } from "./Heading";
+import { Logo } from "./Logo";
+
+/** Closing call to action, site map, contact, trademark note and the FR/DE switch. */
+export function Footer({
+  locale,
+  page,
+  cta,
+}: {
+  locale: Locale;
+  page: PageKey;
+  cta?: { title: HeadingText; body: string };
+}) {
+  const dict = getDict(locale);
+  const f = dict.footer;
+  const { email, whatsapp } = channels(dict);
+  const col = (title: string, keys: PageKey[]) => (
+    <div>
+      <p className="text-small text-night-muted">{title}</p>
+      <ul className="mt-4 space-y-1">
+        {keys.map((k) => (
+          <li key={k}>
+            <Link
+              href={href(locale, k)}
+              prefetch={false}
+              className="link inline-flex min-h-9 items-center text-cream"
+            >
+              {pageLabel(dict, k)}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+  return (
+    <footer className="on-night">
+      <div className="wrap border-b border-night-line pt-[clamp(4.5rem,3rem+5vw,7.5rem)] pb-[clamp(3.5rem,2rem+4vw,6rem)]">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <Heading text={cta?.title ?? f.ctaTitle} className="text-h2 font-[620]" />
+            <p className="mt-5 max-w-[38rem] text-lead text-night-muted">
+              {cta?.body ?? f.ctaBody}
+            </p>
+          </div>
+          <div className="lg:col-span-4 lg:justify-self-end">
+            <BookingButton locale={locale} className="btn w-full sm:w-auto" />
+          </div>
+        </div>
+      </div>
+      <div className="wrap grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-12">
+        <div className="lg:col-span-4">
+          <Logo light className="h-11 w-auto" />
+          <p className="mt-5 max-w-[22rem] text-small text-night-muted">{dict.brand.tagline}</p>
+          <p className="mt-2 text-small text-night-muted">{dict.contact.places}</p>
+        </div>
+        <nav
+          aria-label={dict.a11y.footerNav}
+          className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:col-span-8"
+        >
+          {col(f.services, ["odoo", "web", "ki"])}
+          {col(f.company, ["about", "contact"])}
+          {col(f.legal, ["legal", "privacy"])}
+        </nav>
+      </div>
+      <div className="wrap flex flex-col gap-6 border-t border-night-line py-8 text-small text-night-muted lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-col gap-2">
+          <p>
+            © {new Date().getFullYear()} {f.copyright}
+            {email ? (
+              <>
+                {" · "}
+                <a href={`mailto:${email}`} className="link text-cream">
+                  {email}
+                </a>
+              </>
+            ) : null}
+            {whatsapp ? (
+              <>
+                {" · "}
+                <a href={`https://wa.me/${whatsapp}`} className="link text-cream">
+                  WhatsApp
+                </a>
+              </>
+            ) : null}
+          </p>
+          <p className="max-w-[44rem]">{dict.brand.odooNote}</p>
+        </div>
+        <div className="flex items-center gap-3" role="group" aria-label={f.languageLabel}>
+          {LOCALES.map((l) => (
+            <a
+              key={l}
+              href={href(l, page)}
+              hrefLang={l}
+              lang={l}
+              aria-current={l === locale ? "true" : undefined}
+              className="grid min-h-11 min-w-11 place-items-center rounded-full border border-night-line px-3 font-semibold text-cream uppercase transition-colors hover:border-cream aria-[current=true]:border-cream aria-[current=true]:bg-cream aria-[current=true]:text-ink"
+            >
+              {l}
+            </a>
+          ))}
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+function pageLabel(dict: ReturnType<typeof getDict>, key: PageKey): string {
+  const nav = dict.nav.links.find((l) => l.page === key);
+  if (nav) return nav.label;
+  if (key === "contact") return dict.contactPage.meta.title;
+  if (key === "legal") return dict.legal.title;
+  if (key === "privacy") return dict.privacy.title;
+  return dict.siteName;
+}

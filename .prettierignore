@@ -1,0 +1,9 @@
+.next
+out
+node_modules
+lib/wordmark.ts
+package-lock.json
+.taste-skill
+shots
+reports
+scripts/og.html

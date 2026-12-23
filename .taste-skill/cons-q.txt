@@ -1,0 +1,222 @@
+consistency  C:\Users\cid\Documents\Codeur\Jerf & Jason\site-next\out\index.html
+--quick: not checked: scroll-linked (stepping), scroll-reveal (the reveal walk; IntersectionObserver reveals are read), hover-spill, hidden-visual, loop-pause, forms, reduced-motion, the dead-IntersectionObserver walk (hidden content is read with scripts off and under reduced motion), hover-move. Still told: IntersectionObserver reveals (scroll-reveal), held sections (pinned) and CSS scroll timelines (scroll-linked); faults inside held or [data-big-scene] sections are WARNs
+
+1440x900  10 screens  15 FAIL  17 WARN
+  FAIL placeholder     div.wrap.grid-12 > div.col-span-12 > a.group.mt-8 > span.link  "hallo@jerf-jason.example"
+       a stand-in contact printed on the page ("hallo@jerf-jason.example"): no visitor can use it  [1440-15-placeholder.jpg]
+       fix: print the real address and number, or a form or a button that names the action: never an example.com address or a number of zeros
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [1440-05-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [1440-12-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-06-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-09-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)  [1440-11-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-13-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#kontakt  "Gespräch vereinbaren"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-16-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL copy-fact       h1#hero-title  "Odoo & KI für den Mittelstand"
+       the first screen holds no number, price, date, place, platform or genre  [1440-01-copy-fact.jpg]
+       fix: put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim
+  FAIL copy-headings   div.wrap > ol.grid-12.gap-y-12 > li.col-span-12.flex:nth-of-type(2) > h3.mt-2.text-h3  "Lager per Barcode"
+       "Lager per Barcode" names no product, part, place or section (12 headings like it; at most one brand line per page) (and 11 more like it: "Onlineshop mit KI-Assist", "DSGVO ohne externen KI-D", "Feste Kosten statt Gebüh", "So läuft ein Projekt ab", ...)  [1440-10-copy-headings.jpg]
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL section-gaps    section#faq / section#kontakt
+       491px between these sections, +83% against the median 269px of gaps at a change of ground  [1440-20-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN assets          (the page)
+       the data file impressum/__next.impressum.__PAGE__.txt?_rsc=n3Ty8JSgTNn5TQ6E did not load (404)
+       fix: fix the path, or remove the reference
+  WARN assets          (the page)
+       the data file datenschutz/__next.datenschutz.__PAGE__.txt?_rsc=3KAoP4KdQv1JIasK did not load (404)
+       fix: fix the path, or remove the reference
+  WARN nav             header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11  "Gespräch vereinbaren"
+       the nav is lopsided: its last item ends 21px inside the content's edge (1373px), while its first starts on the other edge  [1440-02-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the section is only text: no picture, icon, mock or effect in it  [1440-14-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  WARN copy-buttons    div.hero-text.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.btn  "Gespräch vereinbaren"
+       "Gespräch vereinbaren" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: "Nachricht senden")  [1440-03-copy-buttons.jpg]
+       fix: label buttons with a verb and what the visitor gets ("Book a room", "Start free trial")
+  WARN copy-actions    (the page)
+       the main action "Gespräch vereinbaren" does not read word for word the same in the closing section
+       fix: few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close
+  WARN section-gaps    main#inhalt > section.hero.hero--editorial / section#leistungen
+       141px between these sections, -47% against the median 269px of gaps at a change of ground  [1440-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#ueber-uns / section#faq
+       380px between these sections, +31% against the median 291px  [1440-19-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    main#inhalt > section.hero.hero--editorial / section#leistungen
+       uneven space at the edge of a band: 38px outside its edge, 103px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1440-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN hole            main#inhalt > section.hero.hero--editorial  "Odoo & KI für den Mittelstand"
+       an empty hole 682x242px inside the section (27% of the screen's height), with content above and below it  [1440-04-hole.jpg]
+       fix: close the empty space: move the content together, or give the space the visual it lacks
+  WARN moment-none     (the page)
+       a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)
+       fix: deal one (moments.mjs pick --page service --photo) and mount it in its own section
+  WARN action-repeat   header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11  "gespräch vereinbaren"
+       "gespräch vereinbaren" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1440-21-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+  WARN form-fields     section#kontakt > div.wrap.grid-12 > form.col-span-12.flex
+       the form has no status line (role="status"): sending, sent and errors are never read out  [1440-17-form-fields.jpg]
+       fix: give each field its type, autocomplete and inputmode, never block paste or disable the button before a submit, and add the status line (references/system.md, Forms)
+  WARN form-send       section#kontakt > div.wrap.grid-12 > form.col-span-12.flex  "mailto:hallo@jerf-jason.example?subject="
+       the form opens a mail to hallo@jerf-jason.example: a stand-in until the client gives its form address; list it in the report  [1440-18-form-send.jpg]
+       fix: send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report
+  FAIL section-height  footer.bg-ink.text-cream  "jerf & jasonWeb · Odoo · KI-Lösungen[Ort"
+       the section is 160px tall (0.2 screens), 741px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)  [1440-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  footer.bg-ink.text-cream  "jerf & jasonWeb · Odoo · KI-Lösungen[Ort"
+       the section's content does not fit it: its lowest content ends 125px below its top, past 88px (the section less 72px of bottom padding) (SR-2)
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  WARN section-air     section#faq / section#kontakt
+       491px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)  [1440-rhythm-04-section-air.jpg]
+       fix: keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)
+  WARN section-air     section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       the content fills 40.4% of the section's height (364 of 900px): 55% or more (40% WARN) (SR-3)
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  WARN section-air     section#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the content fills 53.4% of the section's height (481 of 900px): 55% or more (40% WARN) (SR-3)
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  FAIL one-section     footer.bg-ink.text-cream  "jerf & jasonWeb · Odoo · KI-Lösungen[Ort"
+       the screen at scroll 6460px (the top of section 9) shows 160px of section 9 and the content of 2 sections, over 24px each beside section 8: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [1440-rhythm-02-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL container-edges footer.bg-ink.text-cream  "jerf & jasonWeb · Odoo · KI-Lösungen[Ort"
+       a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)  [1440-rhythm-03-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+
+390x844  13 screens  7 FAIL  11 WARN
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [390-04-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [390-12-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-05-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-07-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-11-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#kontakt  "Gespräch vereinbaren"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-14-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL section-gaps    section#faq / section#kontakt
+       138px between these sections, +77% against the median 78px of gaps at a change of ground  [390-15-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN tap-size        header.nav.absolute > div.wrap.flex > a.group.flex  "jerf & jason"
+       a 136x36px tap target: under the 44px a phone needs  [390-01-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        div.hero-text.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.link.py-2  "Leistungen ansehen"
+       a 151x43px tap target: under the 44px a phone needs  [390-02-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        div.grid-12.items-center > ul.col-span-12.flex > li:nth-of-type(1) > a.link-quiet.py-2  "Websites"
+       a 59x35px tap target (and 2 more like it on this screen): under the 44px a phone needs  [390-03-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        section#kontakt > div.wrap.grid-12 > div.col-span-12 > a.group.mt-8  "hallo@jerf-jason.example"
+       a 304x29px tap target: under the 44px a phone needs  [390-16-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)  [390-09-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the section is only text: no picture, icon, mock or effect in it  [390-13-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  WARN cta             section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       a section over 1.5 screens long with no link or button in it  [390-06-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#projekte  "Drei Projekte aus dem Mittelstand"
+       a section over 1.5 screens long with no link or button in it  [390-08-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#lokale-ki  "Warum KI auf eigenen Servern"
+       a section over 1.5 screens long with no link or button in it  [390-10-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN section-gaps    section#kontakt / footer.bg-ink.text-cream
+       75px between these sections, -29% against the median 106px  [390-18-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#faq / section#kontakt
+       uneven space at the edge of a band: 36px outside its edge, 102px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [390-17-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+
+first screen at 1280, 1152, 1024, 896, 768  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  0 FAIL
+  WARN tap-size        [320] header.nav.absolute > div.wrap.flex > a.group.flex  "jerf & jason"
+       a 136x36px tap target: under the 44px a phone needs  [narrow-320-01-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        [320] div.hero-text.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.link.py-2  "Leistungen ansehen"
+       a 151x43px tap target: under the 44px a phone needs  [narrow-320-02-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        [320] div.grid-12.items-center > ul.col-span-12.flex > li:nth-of-type(1) > a.link-quiet.py-2  "Websites"
+       a 59x35px tap target (and 2 more like it on this screen): under the 44px a phone needs  [narrow-320-03-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+
+checks
+  WARN assets                 PASS shader-lint            PASS gl-fallback            
+  PASS empty-visual           PASS hero-fill              PASS flush                  
+  FAIL placeholder            PASS sample-label           PASS caption                
+  PASS credit-wall            WARN nav                    PASS nav-covers             
+  PASS spill                  PASS off-viewport           PASS fold-card              
+  SKIP hover-spill            PASS overlap-text           PASS collide                
+  WARN tap-size               PASS row-gap                PASS cut-text               
+  PASS fold-cut               PASS marquee                SKIP scroll-linked          
+  FAIL scroll-reveal          PASS pinned                 SKIP loop-pause             
+  SKIP reduced-motion         PASS hidden-content         PASS webgl                  
+  FAIL no-visual              WARN text-only              PASS card-visual            
+  SKIP hidden-visual          PASS card-family            PASS card-layout            
+  PASS nesting                PASS effect-repeat          PASS ui-fit                 
+  PASS ui-centre              PASS dark-ground            PASS button-styles          
+  PASS button-shape           PASS same-action            PASS button-picture         
+  WARN cta                    PASS pricing-tiers          PASS copy-headline          
+  FAIL copy-fact              FAIL copy-headings          WARN copy-buttons           
+  WARN copy-actions           PASS heading-scale          PASS stagger                
+  PASS top-stagger            PASS off-grid               PASS col-edge               
+  PASS right-edge             PASS centre-axis            PASS tilt                   
+  PASS contrast               PASS text-contrast          PASS body-size              
+  PASS busy-ground            FAIL section-gaps           PASS proximity              
+  WARN hole                   PASS links                  SKIP forms                  
+  PASS photo-upscale          PASS photo-set              PASS photo-credit           
+  PASS nav-family             PASS nav-labels             PASS link-styles            
+  PASS heading-align          PASS label-centre           PASS fake-button            
+  PASS stranded-action        PASS orphan                 PASS unit-break             
+  PASS tab-wrap               PASS effects-fit            PASS fade-cut               
+  PASS photo-weight           PASS copy-length            PASS nav-current            
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast        
+  PASS photo-print            PASS grounds                PASS split-align            
+  PASS fact-agree             PASS fold-action            PASS action-count           
+  PASS one-screen             SKIP hover                  SKIP hover-move             
+  PASS product-shown          PASS same-object            PASS font-load              
+  PASS visual-caption         PASS visual-empty           PASS effect-kind            
+  PASS hero-enter             WARN moment-none            PASS street-number          
+  PASS postcode               PASS coordinates            PASS company-number         
+  PASS phone-number           PASS hero-screen            FAIL section-height         
+  WARN section-air            FAIL one-section            PASS one-heading            
+  FAIL container-edges        PASS row-lines              PASS split-pair             
+  PASS motion-layer           PASS count-text             PASS loop-cycle             
+  PASS section-tile           PASS empty-area             PASS a11y-name              
+  PASS img-alt                PASS field-label            PASS heading-order          
+  PASS tabindex               PASS focus-ring             PASS focus-visible          
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle            
+  PASS lang                   PASS page-meta              PASS share-meta             
+  WARN action-repeat          PASS map-link               PASS open-now               
+  PASS assumed                PASS run-on                 WARN form-fields            
+  WARN form-send              
+
+total  22 FAIL  31 WARN  (crops and report.json in C:\Users\cid\Documents\Codeur\Jerf & Jason\site-next\out\.taste-skill\consistency)

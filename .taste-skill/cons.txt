@@ -1,0 +1,770 @@
+consistency  C:\Users\cid\Documents\Codeur\Jerf & Jason\site-next\out\index.html
+
+1440x900  10 screens  35 FAIL  19 WARN
+  FAIL placeholder     div.wrap.grid-12 > div.col-span-12 > a.group.mt-10 > span.link  "hallo@jerf-jason.example"
+       a stand-in contact printed on the page ("hallo@jerf-jason.example"): no visitor can use it  [1440-21-placeholder.jpg]
+       fix: print the real address and number, or a form or a button that names the action: never an example.com address or a number of zeros
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [1440-06-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [1440-15-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       pictures, effects and mocks cover 14% of this section; a feature section needs a visual (about 25% or more)  [1440-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-07-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-10-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)  [1440-14-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-16-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the closing section is only text: no picture, icon, mock or effect in it  [1440-20-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL copy-fact       h1#hero-title  "Odoo & KI für den Mittelstand"
+       the first screen holds no number, price, date, place, platform or genre  [1440-02-copy-fact.jpg]
+       fix: put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim
+  FAIL copy-headings   div.wrap > ol.grid.border-y > li.flex.flex-col:nth-of-type(1) > h3.text-h3  "Velmer Metalltechnik"
+       "Velmer Metalltechnik" names no product, part, place or section (12 headings like it; at most one brand line per page) (and 11 more like it: "Brakow Elektro-Großhande", "Lindtke Holzmanufaktur", "DSGVO ohne Umweg", "Kosten, die Sie vorher k", ...)  [1440-11-copy-headings.jpg]
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL off-grid        section#projekte > div.wrap > div.grid-12.gap-y-6 > p.col-span-12.self-start  "Fertigung, Großhandel und Handwerk: so s"
+       left edge at 962px, 17px off a common edge of its section at 979px (5 elements, like h3.text-h3)  [1440-12-off-grid.jpg]
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL focus-visible   div.wrap.grid-12 > div.col-span-12.border-b:nth-of-type(2) > details.faq.group:nth-of-type(1) > summary.flex.min-h-16  "Wie lange dauert eine Odoo-Einführung?"
+       Tab stop 15, summary "Wie lange dauert eine Odoo-Einführung?": the focus lands on something you cannot see
+       fix: keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus
+  WARN assets          (the page)
+       the data file impressum/__next.impressum.__PAGE__.txt?_rsc=n3Ty8JSgTNn5TQ6E did not load (404)
+       fix: fix the path, or remove the reference
+  WARN assets          (the page)
+       the data file datenschutz/__next.datenschutz.__PAGE__.txt?_rsc=3KAoP4KdQv1JIasK did not load (404)
+       fix: fix the path, or remove the reference
+  WARN nav             header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11  "Gespräch vereinbaren"
+       the nav is lopsided: its last item ends 21px inside the content's edge (1384px), while its first starts on the other edge  [1440-03-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN copy-buttons    div.wrap.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.btn  "Gespräch vereinbaren"
+       "Gespräch vereinbaren" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: "Nachricht senden")  [1440-04-copy-buttons.jpg]
+       fix: label buttons with a verb and what the visitor gets ("Book a room", "Start free trial")
+  WARN copy-actions    (the page)
+       the main action "Gespräch vereinbaren" does not read word for word the same in the closing section
+       fix: few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close
+  WARN col-edge        section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       the second column starts at 3 places: 622px (section#ablauf, section#faq), 736px (section#lokale-ki, section#ueber-uns), 962px (section.hero.relative, section#leistungen, section#projekte)  [1440-17-col-edge.jpg]
+       fix: start the second column of every split on the same one or two grid columns
+  WARN section-gaps    main#inhalt > section.hero.relative / section#leistungen
+       140px between these sections, -48% against the median 267px of gaps at a change of ground  [1440-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#leistungen / section#projekte
+       250px between these sections, -33% against the median 373px  [1440-13-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#faq / footer#kontakt
+       354px between these sections, +33% against the median 267px of gaps at a change of ground  [1440-24-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    main#inhalt > section.hero.relative / section#leistungen
+       uneven space at the edge of a band: 38px outside its edge, 102px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1440-09-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN visual-caption  ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1) > div.grid.place-items-center > span.label.col-start-1  "[FOTO JERF]"
+       a muted 13px line of 2 rows sits 30px under the drawing (svg): it reads as a caption: "[FOTO JERF]"; no caption or description under any image, render or visual (house rule)  [1440-18-visual-caption.jpg]
+       fix: take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line
+  WARN visual-caption  ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2) > div.grid.place-items-center > span.label.col-start-1  "[FOTO JASON]"
+       a muted 13px line of 2 rows sits 30px under the drawing (svg): it reads as a caption: "[FOTO JASON]"; no caption or description under any image, render or visual (house rule)  [1440-19-visual-caption.jpg]
+       fix: take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line
+  WARN hero-enter      main#inhalt > section.hero.relative
+       the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)  [1440-05-hero-enter.jpg]
+       fix: put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter
+  WARN moment-none     (the page)
+       a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)
+       fix: deal one (moments.mjs pick --page service --photo) and mount it in its own section
+  WARN action-repeat   header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11  "gespräch vereinbaren"
+       "gespräch vereinbaren" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1440-25-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+  WARN form-fields     div.flex.flex-1:nth-of-type(1) > div > div.wrap.grid-12 > form.col-span-12.flex
+       the form has no status line (role="status"): sending, sent and errors are never read out  [1440-22-form-fields.jpg]
+       fix: give each field its type, autocomplete and inputmode, never block paste or disable the button before a submit, and add the status line (references/system.md, Forms)
+  WARN form-send       div.flex.flex-1:nth-of-type(1) > div > div.wrap.grid-12 > form.col-span-12.flex  "mailto:hallo@jerf-jason.example?subject="
+       the form opens a mail to hallo@jerf-jason.example: a stand-in until the client gives its form address; list it in the report  [1440-23-form-send.jpg]
+       fix: send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section's content does not fit it: its lowest content ends 867px below its top, past 828px (the section less 72px of bottom padding) (SR-2)  [1440-rhythm-01-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL section-air     section#projekte > div.wrap > ol.grid.border-y  "Velmer MetalltechnikFertigung, 38 Mitarb"
+       a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)  [1440-rhythm-02-section-air.jpg]
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  WARN section-air     section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       the content fills 40.4% of the section's height (364 of 900px): 55% or more (40% WARN) (SR-3)  [1440-rhythm-16-section-air.jpg]
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  WARN section-air     section#ueber-uns  "Jerf und JasonZwei Gründer, ein kleines "
+       the content fills 54.1% of the section's height (487 of 900px): 55% or more (40% WARN) (SR-3)  [1440-rhythm-17-section-air.jpg]
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  FAIL container-edges header.nav.absolute  "Zum Inhalt springenjerf & jasonLeistunge"
+       the nav's content runs 56px from the left and 56px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)  [1440-rhythm-03-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the content of section 1 runs 56px from the left and 56px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 8 more like it: "Websites, Odoo und KI au", "Drei Projekte aus dem Mi", "Warum KI auf eigenen Ser") (SR-6)  [1440-rhythm-04-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 2 .wrap) (SR-6)  [1440-rhythm-05-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges main#inhalt > section.hero.relative > div.wrap.grid-12  "Odoo & KI für den MittelstandWir bauen W"
+       the hero's .wrap holds 2 children, 0 of them .hero-text: one .hero-text and at most one strip (and 3 more like it: "Gespräch vereinbarenSchr", "jerf & jasonWeb · Odoo ·", "jerf & jasonWeb · Odoo ·") (SR-6)  [1440-rhythm-06-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       a box runs 12-204px, outside the container lines of the nav at 56-1384px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       "Zum Inhalt springen" runs 32-184px, outside the container lines of the nav at 56-1384px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges h3#kontakt-form-title  "Oder direkt hier"
+       7 text blocks start on a left line at x 849, 793px from the container's left: text starts on the container's left, or on one split line (x 619, 732, 845) (also "Ihr Name", "Firma (optional)", "Firma (optional)") (SR-6)  [1440-rhythm-07-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges div.wrap > div.grid-12.items-start > ul.col-span-12.flex > li.border-t.border-line-dark:nth-of-type(1)  "Ihre Daten bleiben im HausVerträge, Kund"
+       4 text blocks start on a left line at x 736, 680px from the container's left: text starts on the container's left, or on one split line (x 619, 732, 845) (also "DSGVO ohne UmwegEs fließen keine", "Kosten, die Sie vorher kennenSie", "Wo die Grenzen liegenEin lokales") (and 3 more like it: x 509, x 344, x 112) (SR-6)  [1440-rhythm-08-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL split-pair      section#leistungen > div.wrap > div.grid-12.gap-y-6  "Websites, Odoo und KI aus einer HandSie "
+       the two columns of the split start 11px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)  [1440-rhythm-09-split-pair.jpg]
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair      section#projekte > div.wrap > div.grid-12.gap-y-6  "Drei Projekte aus dem MittelstandFertigu"
+       the two columns of the split start 11px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)  [1440-rhythm-10-split-pair.jpg]
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split's columns are off the page's one pair of lines: its right column starts at x 344, the first split's at 962; its right column starts at x 344, on none of the split lines 619 (k=5), 732 (k=6), 845 (k=7) (SR-8)  [1440-rhythm-11-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split's columns are off the page's one pair of lines: its right column starts at x 1024, the first split's at 962; its right column starts at x 1024, on none of the split lines 619 (k=5), 732 (k=6), 845 (k=7) (SR-8)  [1440-rhythm-12-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      main#inhalt > section.hero.relative > div.wrap.grid-12  "Odoo & KI für den MittelstandWir bauen W"
+       the split's columns are off the page's one pair of lines: its right column starts at x 962, on none of the split lines 619 (k=5), 732 (k=6), 845 (k=7) (and 6 more like it: "Websites, Odoo und KI au", "Drei Projekte aus dem Mi", "Gespräch vereinbarenSchr") (SR-8)  [1440-rhythm-13-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split does not run edge to edge on the container: its right column ends at 704px, the container's right at 1384px (SR-8)  [1440-rhythm-14-split-pair.jpg]
+       fix: run the split from the container's left line to its right line
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split does not run edge to edge on the container: its left column starts at 736px, the container's left at 56px (SR-8)  [1440-rhythm-15-split-pair.jpg]
+       fix: run the split from the container's left line to its right line
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section's content does not fit it: its lowest content ends 867px below its top, past 828px (the section less 72px of bottom padding) (SR-2)  [1440-rhythm-18-section-height.jpg]
+       fix: show answers and panels open and size the section for its open content, or make it two screens (.g2)
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section starts at 6485px, 185px below the screen grid (7 x 900px): sections start on whole screens (SR-2)  [1440-rhythm-19-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       with every answer and tab open the section is 1085px tall, not 900px: nothing in a section may change its height after load (SR-2)  [1440-rhythm-20-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open the section is 900px tall, not 900px, and starts at 6485px, not 6300px: nothing in a section may change its height after load (SR-2)  [1440-rhythm-21-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  section#faq
+       after every answer and tab was opened the page kept changing: section#faq from 900 to 1085px: nothing in a section may change its height after load (SR-2)
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+
+1024x768  10 screens  10 FAIL  11 WARN
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [1024-03-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [1024-13-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [1024-04-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [1024-06-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [1024-14-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the closing section is only text: no picture, icon, mock or effect in it  [1024-17-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL heading-scale   ol.grid.border-y > li.flex.flex-col:nth-of-type(1) > div.mt-auto.pt-8 > p.border-t.border-line  "12 Wochen"
+       the figure "12 Wochen" is set at 61.1px, larger than the section headings (h2 54.9px); 1 more like it  [1024-09-heading-scale.jpg]
+       fix: set figures at the h2 size or under: a stat reads as data, not as the heading
+  FAIL off-grid        section#projekte > div.wrap > div.grid-12.gap-y-6 > p.col-span-12.self-start  "Fertigung, Großhandel und Handwerk: so s"
+       left edge at 685px, 21px off a common edge of its section at 706px (5 elements, like h3.text-h3)  [1024-07-off-grid.jpg]
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL section-gaps    section#leistungen / section#projekte
+       110px between these sections, -62% against the median 289px  [1024-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL section-gaps    section#faq / footer#kontakt
+       256px between these sections, +112% against the median 121px of gaps at a change of ground  [1024-18-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN nav             header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11  "Gespräch vereinbaren"
+       the nav is lopsided: its last item ends 22px inside the content's edge (983px), while its first starts on the other edge  [1024-01-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN no-visual       main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       pictures, effects and mocks cover 16% of this section; a feature section needs a visual (about 25% or more)  [1024-02-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 18% of this section; a feature section needs a visual (about 25% or more)  [1024-11-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN no-visual       section#ueber-uns  "Jerf und Jason"
+       pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)  [1024-16-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN col-edge        section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       the second column starts at 3 places: 444px (section#ablauf, section#faq), 524px (section#lokale-ki), 685px (section.hero.relative, section#leistungen, section#ueber-uns)  [1024-15-col-edge.jpg]
+       fix: start the second column of every split on the same one or two grid columns
+  WARN section-gaps    main#inhalt > section.hero.relative / section#leistungen
+       74px between these sections, -39% against the median 121px of gaps at a change of ground  [1024-05-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#ueber-uns / section#faq
+       369px between these sections, +28% against the median 289px  [1024-20-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#projekte / section#lokale-ki
+       uneven space at the edge of a band: 38px outside its edge, 85px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1024-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#lokale-ki / section#ablauf
+       uneven space at the edge of a band: 47px outside its edge, 73px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1024-12-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#faq / footer#kontakt
+       uneven space at the edge of a band: 36px outside its edge, 220px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1024-19-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN action-repeat   header.nav.absolute > div.wrap.flex > div.flex.items-center > a.hidden.min-h-11  "gespräch vereinbaren"
+       "gespräch vereinbaren" shows 2 times on the first screen at 1024px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1024-21-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+
+820x1180  10 screens  44 FAIL  7 WARN
+  FAIL nav             header.nav.absolute
+       the nav has no bar, and its pieces sit past the content's edges (34-794px against 35-785px)  [820-01-nav.jpg]
+       fix: make the nav one bar from the content's left edge to its right edge, with every link and action inside it
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [820-06-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [820-13-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [820-02-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [820-07-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [820-09-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [820-14-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the closing section is only text: no picture, icon, mock or effect in it  [820-18-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL heading-scale   ol.grid.border-y > li.flex.flex-col:nth-of-type(1) > div.mt-auto.pt-8 > p.border-t.border-line  "12 Wochen"
+       the figure "12 Wochen" is set at 55px, larger than the section headings (h2 48.6px); 1 more like it  [820-11-heading-scale.jpg]
+       fix: set figures at the h2 size or under: a stat reads as data, not as the heading
+  FAIL section-gaps    main#inhalt > section.hero.relative / section#leistungen
+       72px between these sections, -81% against the median 377px of gaps at a change of ground  [820-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL empty-area      main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       51% of the section is empty: 288px above its first content, 272px of empty rows between its content, in its 1100px of rows (WARN over 35%, FAIL over 50%)  [820-03-empty-area.jpg]
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  FAIL empty-area      section#ueber-uns  "Jerf und Jason"
+       67% of the section is empty: 336px above its first content, 352px under its last (div.grid.place-items-center), 4% beside content that covers under half the container, in its 1100px of rows (WARN over 35%, FAIL over 50%)  [820-15-empty-area.jpg]
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  WARN nav             div.wrap.flex > div.flex.items-center > div > button.relative.z-50
+       the nav is lopsided: its last item ends 9px outside the content's edge (785px), while its first starts on the other edge  [820-04-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)  [820-12-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN no-visual       section#ueber-uns  "Jerf und Jason"
+       pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)  [820-16-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN section-gaps    section#leistungen / section#projekte
+       284px between these sections, -56% against the median 645px  [820-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN proximity       ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1) > div.grid.place-items-center > span.label.col-start-1  "[FOTO JERF]"
+       touches the picture or panel above it (2px) (and 1 more like it: "[FOTO JASON]")  [820-17-proximity.jpg]
+       fix: leave 8px or more between a picture and its caption, and more between rows than inside a row
+  WARN nav-family      header.nav.absolute
+       the nav's links come in 2 sizes (15, 17px)  [820-05-nav-family.jpg]
+       fix: keep one nav on every screen: the same bar, fill, links and type
+  FAIL section-height  section#leistungen  "Websites, Odoo und KI aus einer HandSie "
+       the section is 1224px tall (1 screens), 44px over one screen (1180px): every section after the hero is one screen or two, 2px either way (SR-2)  [820-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section is 1199px tall (1 screens), 19px over one screen (1180px): every section after the hero is one screen or two, 2px either way (SR-2)  [820-rhythm-02-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#projekte  "Drei Projekte aus dem MittelstandFertigu"
+       the section starts at 2404px, 44px below the screen grid (2 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-03-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#lokale-ki  "Warum KI auf eigenen ServernCloud-KI sch"
+       the section starts at 3584px, 44px below the screen grid (3 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-04-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#ablauf  "So läuft ein Projekt abVier Schritte, un"
+       the section starts at 4764px, 44px below the screen grid (4 x 1180px): sections start on whole screens (and 3 more like it: "Jerf und JasonZwei Gründ", "Häufige Fragen zu Odoo u", "Gespräch vereinbarenSchr") (SR-2)  [820-rhythm-05-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section's content does not fit it: its lowest content ends 1167px below its top, past 1127px (the section less 72px of bottom padding) (SR-2)  [820-rhythm-06-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL section-air     section#ueber-uns / section#faq
+       708px of air between the content of these two sections: 128-480px (64-600px WARN) (every gap out of the band at 820px, top to bottom: 645px after "So läuft ein Projekt", 708px after "Jerf und JasonZwei G") (SR-3)  [820-rhythm-07-section-air.jpg]
+       fix: keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)
+  FAIL section-air     section#ablauf / section#ueber-uns
+       645px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)  [820-rhythm-08-section-air.jpg]
+       fix: keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)
+  FAIL section-air     section#ueber-uns  "Jerf und JasonZwei Gründer, ein kleines "
+       the content fills 30.1% of the section's height (356 of 1180px): 55% or more (40% WARN) (SR-3)  [820-rhythm-09-section-air.jpg]
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  WARN section-air     section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       the content fills 50.3% of the section's height (594 of 1180px): 55% or more (40% WARN) (SR-3)  [820-rhythm-25-section-air.jpg]
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  FAIL section-air     section#projekte > div.wrap > ol.grid.border-y  "Velmer MetalltechnikFertigung, 38 Mitarb"
+       a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)  [820-rhythm-10-section-air.jpg]
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL one-section     section#leistungen  "Websites, Odoo und KI aus einer HandSie "
+       the screen at scroll 2360px (stride 2) shows 44px of section 2 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [820-rhythm-11-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#projekte  "Drei Projekte aus dem MittelstandFertigu"
+       the screen at scroll 3540px (stride 3) shows 44px of section 3 beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [820-rhythm-12-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#lokale-ki  "Warum KI auf eigenen ServernCloud-KI sch"
+       the screen at scroll 4720px (stride 4) shows 44px of section 4 beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 5900px, scroll 7080px, scroll 8260px) (SR-4)  [820-rhythm-13-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL container-edges header.nav.absolute  "Zum Inhalt springenjerf & jasonLeistunge"
+       the nav's content runs 34px from the left and 34px from the right: the margin is 64-120px at 820px (one container, equal margins, 2px either way) (SR-6)  [820-rhythm-14-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the content of section 1 runs 34px from the left and 34px from the right: the margin is 64-120px at 820px (one container, equal margins, 2px either way) (and 8 more like it: "Websites, Odoo und KI au", "Drei Projekte aus dem Mi", "Warum KI auf eigenen Ser") (SR-6)  [820-rhythm-15-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 2 .wrap) (SR-6)  [820-rhythm-16-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges main#inhalt > section.hero.relative > div.wrap.grid-12  "Odoo & KI für den MittelstandWir bauen W"
+       the hero's .wrap holds 1 children, 0 of them .hero-text: one .hero-text and at most one strip (and 3 more like it: "Gespräch vereinbarenSchr", "jerf & jasonWeb · Odoo ·", "jerf & jasonWeb · Odoo ·") (SR-6)  [820-rhythm-17-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       a box runs 12-204px, outside the container lines of the nav at 34-786px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges div.wrap.flex > div.flex.items-center > div > button.relative.z-50  "Menü öffnen"
+       "Menü öffnen" runs 746-794px, outside the container lines of the nav at 34-786px: full width is for background layers and grounds only (and 1 more like it: "Zum Inhalt springen") (SR-6)  [820-rhythm-18-container-edges.jpg]
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges div.wrap > div.grid-12.items-center > div.col-span-12.text-small > p.label  "Web · Odoo · KI-Lösungen"
+       2 text blocks start on a left line at x 292, 258px from the container's left: text starts on the container's left, or on one split line (x 357, 422, 487) (also "[Ort], Deutschland · © 2026 jerf") (SR-6)  [820-rhythm-19-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1) > div:nth-of-type(2) > h3.text-h3  "Jerf"
+       3 text blocks start on a left line at x 199, 164px from the container's left: text starts on the container's left, or on one split line (x 357, 422, 487) (also "[Rolle, z. B. Odoo und Prozesse]", "[Kurzbiografie Jerf: Werdegang, ") (and 1 more like it: x 90) (SR-6)  [820-rhythm-20-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split's columns are off the page's one pair of lines: its right column starts at x 199, the first split's at 421; its right column starts at x 199, on none of the split lines 357 (k=5), 422 (k=6), 487 (k=7) (SR-8)  [820-rhythm-21-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split's columns are off the page's one pair of lines: its right column starts at x 585, the first split's at 421; its right column starts at x 585, on none of the split lines 357 (k=5), 422 (k=6), 487 (k=7) (SR-8)  [820-rhythm-22-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split does not run edge to edge on the container: its right column ends at 399px, the container's right at 786px (SR-8)  [820-rhythm-23-split-pair.jpg]
+       fix: run the split from the container's left line to its right line
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split does not run edge to edge on the container: its left column starts at 421px, the container's left at 34px (SR-8)  [820-rhythm-24-split-pair.jpg]
+       fix: run the split from the container's left line to its right line
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section's content does not fit it: its lowest content ends 1167px below its top, past 1127px (the section less 72px of bottom padding) (SR-2)  [820-rhythm-26-section-height.jpg]
+       fix: show answers and panels open and size the section for its open content, or make it two screens (.g2)
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section starts at 8416px, 156px below the screen grid (7 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-27-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#projekte  "Drei Projekte aus dem MittelstandFertigu"
+       with every answer and tab open, the section starts at 2404px, 44px below the screen grid (2 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-28-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#lokale-ki  "Warum KI auf eigenen ServernCloud-KI sch"
+       with every answer and tab open, the section starts at 3584px, 44px below the screen grid (3 x 1180px): sections start on whole screens (and 3 more like it: "So läuft ein Projekt abV", "Jerf und JasonZwei Gründ", "Häufige Fragen zu Odoo u") (SR-2)  [820-rhythm-29-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       with every answer and tab open the section is 1292px tall, not 1180px: nothing in a section may change its height after load (SR-2)  [820-rhythm-30-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open the section is 1199px tall, not 1199px, and starts at 8416px, not 8304px: nothing in a section may change its height after load (SR-2)  [820-rhythm-31-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  section#faq
+       after every answer and tab was opened the page kept changing: section#faq from 1180 to 1292px: nothing in a section may change its height after load (SR-2)
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+
+768x1024  10 screens  41 FAIL  10 WARN
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [768-06-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [768-14-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [768-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [768-07-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [768-10-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [768-15-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the closing section is only text: no picture, icon, mock or effect in it  [768-18-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL heading-scale   ol.grid.border-y > li.flex.flex-col:nth-of-type(1) > div.mt-auto.pt-8 > p.border-t.border-line  "12 Wochen"
+       the figure "12 Wochen" is set at 53.4px, larger than the section headings (h2 47px); 1 more like it  [768-11-heading-scale.jpg]
+       fix: set figures at the h2 size or under: a stat reads as data, not as the heading
+  FAIL section-gaps    main#inhalt > section.hero.relative / section#leistungen
+       72px between these sections, -71% against the median 251px of gaps at a change of ground  [768-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL hole            main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       an empty hole 308x374px inside the section (37% of the screen's height), with content above and below it  [768-02-hole.jpg]
+       fix: close the empty space: move the content together, or give the space the visual it lacks
+  FAIL empty-area      section#ueber-uns  "Jerf und Jason"
+       62% of the section is empty: 272px above its first content, 272px under its last (div.grid.place-items-center), 5% beside content that covers under half the container, in its 944px of rows (WARN over 35%, FAIL over 50%)  [768-16-empty-area.jpg]
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  WARN nav             div.wrap.flex > div.flex.items-center > div > button.relative.z-50
+       the nav is lopsided: its last item ends 8px outside the content's edge (735px), while its first starts on the other edge  [768-03-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 18% of this section; a feature section needs a visual (about 25% or more)  [768-13-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN no-visual       section#ueber-uns  "Jerf und Jason"
+       pictures, effects and mocks cover 18% of this section; a feature section needs a visual (about 25% or more)  [768-17-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN section-gaps    section#leistungen / section#projekte
+       207px between these sections, -59% against the median 499px  [768-09-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#projekte / section#lokale-ki
+       uneven space at the edge of a band: 103px outside its edge, 169px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [768-12-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#faq / footer#kontakt
+       uneven space at the edge of a band: 34px outside its edge, 234px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [768-19-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN nav-family      header.nav.absolute
+       the nav's links come in 2 sizes (15, 17px)  [768-04-nav-family.jpg]
+       fix: keep one nav on every screen: the same bar, fill, links and type
+  WARN empty-area      main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       46% of the section is empty: 224px above its first content, 208px of empty rows between its content, in its 944px of rows (WARN over 35%, FAIL over 50%)  [768-05-empty-area.jpg]
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  FAIL section-height  section#leistungen  "Websites, Odoo und KI aus einer HandSie "
+       the section is 1280px tall (1.2 screens), 256px over one screen (1024px): every section after the hero is one screen or two, 2px either way (SR-2)  [768-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section is 1193px tall (1.2 screens), 169px over one screen (1024px): every section after the hero is one screen or two, 2px either way (SR-2)  [768-rhythm-02-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#projekte  "Drei Projekte aus dem MittelstandFertigu"
+       the section starts at 2304px, 256px below the screen grid (2 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-03-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#lokale-ki  "Warum KI auf eigenen ServernCloud-KI sch"
+       the section starts at 3328px, 256px below the screen grid (3 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-04-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#ablauf  "So läuft ein Projekt abVier Schritte, un"
+       the section starts at 4352px, 256px below the screen grid (4 x 1024px): sections start on whole screens (and 3 more like it: "Jerf und JasonZwei Gründ", "Häufige Fragen zu Odoo u", "Gespräch vereinbarenSchr") (SR-2)  [768-rhythm-05-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section's content does not fit it: its lowest content ends 1161px below its top, past 1121px (the section less 72px of bottom padding) (SR-2)  [768-rhythm-06-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL section-air     section#ueber-uns  "Jerf und JasonZwei Gründer, ein kleines "
+       the content fills 33.2% of the section's height (341 of 1024px): 55% or more (40% WARN) (SR-3)  [768-rhythm-07-section-air.jpg]
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  FAIL section-air     section#projekte > div.wrap > ol.grid.border-y  "Velmer MetalltechnikFertigung, 38 Mitarb"
+       a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)  [768-rhythm-08-section-air.jpg]
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  WARN section-air     section#ueber-uns / section#faq
+       550px of air between the content of these two sections: 128-480px (64-600px WARN) (every gap out of the band at 768px, top to bottom: 499px after "So läuft ein Projekt", 550px after "Jerf und JasonZwei G") (SR-3)  [768-rhythm-22-section-air.jpg]
+       fix: keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)
+  WARN section-air     section#ablauf / section#ueber-uns
+       499px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)  [768-rhythm-23-section-air.jpg]
+       fix: keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)
+  FAIL one-section     section#leistungen  "Websites, Odoo und KI aus einer HandSie "
+       the screen at scroll 2048px (stride 2) shows 256px of section 2 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [768-rhythm-09-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#projekte  "Drei Projekte aus dem MittelstandFertigu"
+       the screen at scroll 3072px (stride 3) shows 256px of section 3 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [768-rhythm-10-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#lokale-ki  "Warum KI auf eigenen ServernCloud-KI sch"
+       the screen at scroll 4096px (stride 4) shows 256px of section 4 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 5120px, scroll 6144px, scroll 7168px) (SR-4)  [768-rhythm-11-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL container-edges header.nav.absolute  "Zum Inhalt springenjerf & jasonLeistunge"
+       the nav's content runs 33px from the left and 33px from the right: the margin is 64-120px at 768px (one container, equal margins, 2px either way) (SR-6)  [768-rhythm-12-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the content of section 1 runs 33px from the left and 33px from the right: the margin is 64-120px at 768px (one container, equal margins, 2px either way) (and 8 more like it: "Websites, Odoo und KI au", "Drei Projekte aus dem Mi", "Warum KI auf eigenen Ser") (SR-6)  [768-rhythm-13-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 2 .wrap) (SR-6)  [768-rhythm-14-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges main#inhalt > section.hero.relative > div.wrap.grid-12  "Odoo & KI für den MittelstandWir bauen W"
+       the hero's .wrap holds 1 children, 0 of them .hero-text: one .hero-text and at most one strip (and 3 more like it: "Gespräch vereinbarenSchr", "jerf & jasonWeb · Odoo ·", "jerf & jasonWeb · Odoo ·") (SR-6)  [768-rhythm-15-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       "Zum Inhalt springen" runs 12-204px, outside the container lines of the nav at 33-735px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       a box runs 12-204px, outside the container lines of the nav at 33-735px: full width is for background layers and grounds only (and 1 more like it: "Menü öffnen") (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges div.wrap > div.grid-12.items-center > div.col-span-12.text-small > p.label  "Web · Odoo · KI-Lösungen"
+       2 text blocks start on a left line at x 274, 241px from the container's left: text starts on the container's left, or on one split line (x 335, 396, 457) (also "[Ort], Deutschland · © 2026 jerf") (SR-6)  [768-rhythm-16-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1) > div:nth-of-type(2) > h3.text-h3  "Jerf"
+       3 text blocks start on a left line at x 187, 154px from the container's left: text starts on the container's left, or on one split line (x 335, 396, 457) (also "[Rolle, z. B. Odoo und Prozesse]", "[Kurzbiografie Jerf: Werdegang, ") (and 1 more like it: x 89) (SR-6)  [768-rhythm-17-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split's columns are off the page's one pair of lines: its right column starts at x 187, the first split's at 394; its right column starts at x 187, on none of the split lines 335 (k=5), 396 (k=6), 457 (k=7) (SR-8)  [768-rhythm-18-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split's columns are off the page's one pair of lines: its right column starts at x 548, the first split's at 394; its right column starts at x 548, on none of the split lines 335 (k=5), 396 (k=6), 457 (k=7) (SR-8)  [768-rhythm-19-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split does not run edge to edge on the container: its right column ends at 374px, the container's right at 735px (SR-8)  [768-rhythm-20-split-pair.jpg]
+       fix: run the split from the container's left line to its right line
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split does not run edge to edge on the container: its left column starts at 394px, the container's left at 33px (SR-8)  [768-rhythm-21-split-pair.jpg]
+       fix: run the split from the container's left line to its right line
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section's content does not fit it: its lowest content ends 1161px below its top, past 1121px (the section less 72px of bottom padding) (SR-2)  [768-rhythm-24-section-height.jpg]
+       fix: show answers and panels open and size the section for its open content, or make it two screens (.g2)
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section starts at 7688px, 504px above the screen grid (8 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-25-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#projekte  "Drei Projekte aus dem MittelstandFertigu"
+       with every answer and tab open, the section starts at 2304px, 256px below the screen grid (2 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-26-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#lokale-ki  "Warum KI auf eigenen ServernCloud-KI sch"
+       with every answer and tab open, the section starts at 3328px, 256px below the screen grid (3 x 1024px): sections start on whole screens (and 3 more like it: "So läuft ein Projekt abV", "Jerf und JasonZwei Gründ", "Häufige Fragen zu Odoo u") (SR-2)  [768-rhythm-27-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       with every answer and tab open the section is 1288px tall, not 1024px: nothing in a section may change its height after load (SR-2)  [768-rhythm-28-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open the section is 1193px tall, not 1193px, and starts at 7688px, not 7424px: nothing in a section may change its height after load (SR-2)  [768-rhythm-29-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  section#faq
+       after every answer and tab was opened the page kept changing: section#faq from 1024 to 1288px: nothing in a section may change its height after load (SR-2)
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+
+390x844  15 screens  37 FAIL  17 WARN
+  FAIL scroll-reveal   section#leistungen > div.wrap > ul.rules.rules-soft  "Websites und digitale Produkte Für Start"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li#web  [390-08-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal   section#ablauf > div.wrap.grid-12 > ol.rules.col-span-12  "1 Erstgespräch Sie schildern, wo es heut"
+       starts "transform" (0.9 s) the moment it is scrolled into view (an IntersectionObserver) on li.relative.grid:nth-of-type(1)  [390-18-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual       main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-09-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#projekte  "Drei Projekte aus dem Mittelstand"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-12-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#ablauf  "So läuft ein Projekt ab"
+       no picture, effect or mock in this section; a feature section needs a visual  [390-19-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#faq  "Häufige Fragen zu Odoo und lokaler KI"
+       the closing section is only text: no picture, icon, mock or effect in it  [390-23-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL heading-scale   ol.grid.border-y > li.flex.flex-col:nth-of-type(1) > div.mt-auto.pt-8 > p.border-t.border-line  "12 Wochen"
+       the figure "12 Wochen" is set at 44px, larger than the section headings (h2 36px); 1 more like it  [390-13-heading-scale.jpg]
+       fix: set figures at the h2 size or under: a stat reads as data, not as the heading
+  WARN nav             div.wrap.flex > div.flex.items-center > div > button.relative.z-50
+       the nav is lopsided: its last item ends 8px outside the content's edge (370px), while its first starts on the other edge  [390-02-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN tap-size        header.nav.absolute > div.wrap.flex > a.group.flex  "jerf & jason"
+       a 136x36px tap target: under the 44px a phone needs  [390-03-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        div.wrap.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.link.py-2  "Leistungen ansehen"
+       a 151x43px tap target: under the 44px a phone needs  [390-04-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        div.grid-12.items-center > ul.col-span-12.flex > li:nth-of-type(1) > a.link-quiet.py-2  "Websites"
+       a 59x35px tap target (and 2 more like it on this screen): under the 44px a phone needs  [390-05-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        div > div.wrap.grid-12 > div.col-span-12 > a.group.mt-10  "hallo@jerf-jason.example"
+       a 304x29px tap target: under the 44px a phone needs  [390-25-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN no-visual       section#lokale-ki  "Warum KI auf eigenen Servern"
+       pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)  [390-16-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN no-visual       section#ueber-uns  "Jerf und Jason"
+       pictures, effects and mocks cover 23% of this section; a feature section needs a visual (about 25% or more)  [390-21-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN cta             section#leistungen  "Websites, Odoo und KI aus einer Hand"
+       a section over 1.5 screens long with no link or button in it  [390-10-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#projekte  "Drei Projekte aus dem Mittelstand"
+       a section over 1.5 screens long with no link or button in it  [390-14-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#lokale-ki  "Warum KI auf eigenen Servern"
+       a section over 1.5 screens long with no link or button in it  [390-17-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN section-gaps    main#inhalt > section.hero.relative / section#leistungen
+       158px between these sections, -39% against the median 258px of gaps at a change of ground  [390-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#leistungen / section#projekte
+       324px between these sections, +56% against the median 208px  [390-11-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#projekte / section#lokale-ki
+       366px between these sections, +42% against the median 258px of gaps at a change of ground  [390-15-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#lokale-ki / section#ablauf
+       uneven space at the edge of a band: 164px outside its edge, 36px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [390-20-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#faq / footer#kontakt
+       uneven space at the edge of a band: 213px outside its edge, 102px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [390-24-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN proximity       ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1) > div.grid.place-items-center > span.label.col-start-1  "[FOTO JERF]"
+       touches the picture or panel above it (1px) (and 1 more like it: "[FOTO JASON]")  [390-22-proximity.jpg]
+       fix: leave 8px or more between a picture and its caption, and more between rows than inside a row
+  WARN hole            main#inhalt > section.hero.relative  "Odoo & KI für den Mittelstand"
+       an empty hole 216x224px inside the section (27% of the screen's height), with content above and below it  [390-06-hole.jpg]
+       fix: close the empty space: move the content together, or give the space the visual it lacks
+  FAIL section-height  section#ablauf  "So läuft ein Projekt abVier Schritte, un"
+       the section is 921px tall (1.1 screens), 77px over one screen (844px): every section after the hero is one screen or two, 2px either way (SR-2)  [390-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#ueber-uns  "Jerf und JasonZwei Gründer, ein kleines "
+       the section starts at 6829px, 77px below the screen grid (8 x 844px): sections start on whole screens (SR-2)  [390-rhythm-02-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       the section starts at 7673px, 77px below the screen grid (9 x 844px): sections start on whole screens (SR-2)  [390-rhythm-03-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section starts at 8517px, 77px below the screen grid (10 x 844px): sections start on whole screens (SR-2)  [390-rhythm-04-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section's content does not fit it: its lowest content ends 1656px below its top, past 1640px (the section less 48px of bottom padding) (SR-2)  [390-rhythm-05-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL section-air     section#projekte > div.wrap > ol.grid.border-y  "Velmer MetalltechnikFertigung, 38 Mitarb"
+       a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)  [390-rhythm-06-section-air.jpg]
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL section-air     ol.grid.border-y > li.flex.flex-col:nth-of-type(1) > div.mt-auto.pt-8 > p.border-t.border-line  "12 Wochen"
+       a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)  [390-rhythm-07-section-air.jpg]
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL section-air     ol.grid.border-y > li.flex.flex-col:nth-of-type(2) > div.mt-auto.pt-8 > p.border-t.border-line  "1 Tag"
+       a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (and 2 more like it: "0 €", "Wo die Grenzen liegenEin") (SR-3)  [390-rhythm-08-section-air.jpg]
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL one-section     section#ablauf  "So läuft ein Projekt abVier Schritte, un"
+       the screen at scroll 6752px (stride 8) shows 77px of section 5 beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [390-rhythm-09-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#ueber-uns  "Jerf und JasonZwei Gründer, ein kleines "
+       the screen at scroll 7596px (stride 9) shows 77px of section 6 beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [390-rhythm-10-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       the screen at scroll 8440px (stride 10) shows 77px of section 7 beside section 8: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [390-rhythm-11-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL container-edges header.nav.absolute  "Zum Inhalt springenjerf & jasonLeistunge"
+       the nav's first box starts at 12px and its last ends at 378px, not on its .wrap at 20-370px (SR-6)  [390-rhythm-12-container-edges.jpg]
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges main#inhalt > section.hero.relative  "Odoo & KI für den MittelstandWir bauen W"
+       the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 2 .wrap) (SR-6)  [390-rhythm-13-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges main#inhalt > section.hero.relative > div.wrap.grid-12  "Odoo & KI für den MittelstandWir bauen W"
+       the hero's .wrap holds 1 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)  [390-rhythm-14-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 1 .wrap) (and 2 more like it: "jerf & jasonWeb · Odoo ·", "jerf & jasonWeb · Odoo ·") (SR-6)  [390-rhythm-15-container-edges.jpg]
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       "Zum Inhalt springen" runs 12-204px, outside the container lines of the nav at 20-370px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges div.wrap.flex > div.flex.items-center > div > button.relative.z-50  "Menü öffnen"
+       "Menü öffnen" runs 330-378px, outside the container lines of the nav at 20-370px: full width is for background layers and grounds only (SR-6)  [390-rhythm-16-container-edges.jpg]
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges header.nav.absolute > a.skip-link.fixed  "Zum Inhalt springen"
+       a box runs 12-204px, outside the container lines of the nav at 20-370px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges li#web > div.col-span-12.flex > div > h3.text-h3  "Websites und digitale Produkte"
+       6 text blocks start on a left line at x 76, 56px from the container's left: text starts on the container's left, or on one split line (x 176, 207, 238) (also "Für Startups und kleine Betriebe", "Odoo-Beratung und Einführung", "Einrichtung, Anpassung, Migratio") (SR-6)  [390-rhythm-17-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL row-lines       div.wrap > div.grid-12.items-center > nav.col-span-12 > ul.flex.flex-wrap  "ImpressumDatenschutzhallo@jerf-jason.exa"
+       a row of 2 items: its last item ends at 197px, the container's right line at 370px (2px either way) (SR-7)  [390-rhythm-18-row-lines.jpg]
+       fix: start the row's first item on the container's left line and end its last on the right line, every item one height
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(1)  "[Foto Jerf]Jerf[Rolle, z. B. Odoo und Pr"
+       the split's columns are off the page's one pair of lines: its left column ends at 159px, not 24px before the right one (152px) or a column before it (121px) (SR-8)  [390-rhythm-19-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair      section#ueber-uns > div.wrap > ul.grid-12.gap-y-10 > li.col-span-12.grid:nth-of-type(2)  "[Foto Jason]Jason[Rolle, z. B. Websites "
+       the split's columns are off the page's one pair of lines: its left column ends at 159px, not 24px before the right one (152px) or a column before it (121px) (SR-8)  [390-rhythm-20-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section's content does not fit it: its lowest content ends 1656px below its top, past 1640px (the section less 48px of bottom padding) (SR-2)  [390-rhythm-21-section-height.jpg]
+       fix: show answers and panels open and size the section for its open content, or make it two screens (.g2)
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open, the section starts at 9399px, 115px below the screen grid (11 x 844px): sections start on whole screens (SR-2)  [390-rhythm-22-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#ueber-uns  "Jerf und JasonZwei Gründer, ein kleines "
+       with every answer and tab open, the section starts at 6829px, 77px below the screen grid (8 x 844px): sections start on whole screens (SR-2)  [390-rhythm-23-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       with every answer and tab open, the section starts at 7673px, 77px below the screen grid (9 x 844px): sections start on whole screens (SR-2)  [390-rhythm-24-section-height.jpg]
+       fix: size each section for its content with every answer and tab open, so the tops below stay on whole screens
+  FAIL section-height  section#faq  "Häufige Fragen zu Odoo und lokaler KIIhr"
+       with every answer and tab open the section is 1726px tall, not 844px: nothing in a section may change its height after load (SR-2)  [390-rhythm-25-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  footer#kontakt  "Gespräch vereinbarenSchreiben Sie uns in"
+       with every answer and tab open the section is 1688px tall, not 1688px, and starts at 9399px, not 8517px: nothing in a section may change its height after load (SR-2)  [390-rhythm-26-section-height.jpg]
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+  FAIL section-height  section#faq
+       after every answer and tab was opened the page kept changing: section#faq from 844 to 1726px: nothing in a section may change its height after load (SR-2)
+       fix: show every answer and panel open from the start (no accordion, no tabs that resize), so nothing changes a section's height after load
+
+first screen at 1280, 1152, 896  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  0 FAIL
+  WARN tap-size        [320] header.nav.absolute > div.wrap.flex > a.group.flex  "jerf & jason"
+       a 136x36px tap target: under the 44px a phone needs  [narrow-320-01-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        [320] div.wrap.grid-12 > div.col-span-12:nth-of-type(1) > div.enter.mt-10 > a.link.py-2  "Leistungen ansehen"
+       a 151x43px tap target: under the 44px a phone needs  [narrow-320-02-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN tap-size        [320] div.grid-12.items-center > ul.col-span-12.flex > li:nth-of-type(1) > a.link-quiet.py-2  "Websites"
+       a 59x35px tap target (and 2 more like it on this screen): under the 44px a phone needs  [narrow-320-03-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+
+checks
+  WARN assets                 PASS shader-lint            PASS gl-fallback            
+  PASS empty-visual           PASS hero-fill              PASS flush                  
+  FAIL placeholder            PASS sample-label           PASS caption                
+  PASS credit-wall            FAIL nav                    PASS nav-covers             
+  PASS spill                  PASS off-viewport           PASS fold-card              
+  PASS hover-spill            PASS overlap-text           PASS collide                
+  WARN tap-size               PASS row-gap                PASS cut-text               
+  PASS fold-cut               PASS marquee                PASS scroll-linked          
+  FAIL scroll-reveal          PASS pinned                 PASS loop-pause             
+  PASS reduced-motion         PASS hidden-content         PASS webgl                  
+  FAIL no-visual              FAIL text-only              PASS card-visual            
+  PASS hidden-visual          PASS card-family            PASS card-layout            
+  PASS nesting                PASS effect-repeat          PASS ui-fit                 
+  PASS ui-centre              PASS dark-ground            PASS button-styles          
+  PASS button-shape           PASS same-action            PASS button-picture         
+  WARN cta                    PASS pricing-tiers          PASS copy-headline          
+  FAIL copy-fact              FAIL copy-headings          WARN copy-buttons           
+  WARN copy-actions           FAIL heading-scale          PASS stagger                
+  PASS top-stagger            FAIL off-grid               WARN col-edge               
+  PASS right-edge             PASS centre-axis            PASS tilt                   
+  PASS contrast               PASS text-contrast          PASS body-size              
+  PASS busy-ground            FAIL section-gaps           WARN proximity              
+  FAIL hole                   PASS links                  PASS forms                  
+  PASS photo-upscale          PASS photo-set              PASS photo-credit           
+  WARN nav-family             PASS nav-labels             PASS link-styles            
+  PASS heading-align          PASS label-centre           PASS fake-button            
+  PASS stranded-action        PASS orphan                 PASS unit-break             
+  PASS tab-wrap               PASS effects-fit            PASS fade-cut               
+  PASS photo-weight           PASS copy-length            PASS nav-current            
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast        
+  PASS photo-print            PASS grounds                PASS split-align            
+  PASS fact-agree             PASS fold-action            PASS action-count           
+  PASS one-screen             PASS hover                  PASS hover-move             
+  PASS product-shown          PASS same-object            PASS font-load              
+  WARN visual-caption         PASS visual-empty           PASS effect-kind            
+  WARN hero-enter             WARN moment-none            PASS street-number          
+  PASS postcode               PASS coordinates            PASS company-number         
+  PASS phone-number           PASS hero-screen            FAIL section-height         
+  FAIL section-air            FAIL one-section            PASS one-heading            
+  FAIL container-edges        FAIL row-lines              FAIL split-pair             
+  PASS motion-layer           PASS count-text             PASS loop-cycle             
+  PASS section-tile           FAIL empty-area             PASS a11y-name              
+  PASS img-alt                PASS field-label            PASS heading-order          
+  PASS tabindex               PASS focus-ring             FAIL focus-visible          
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle            
+  PASS lang                   PASS page-meta              PASS share-meta             
+  WARN action-repeat          PASS map-link               PASS open-now               
+  PASS assumed                PASS run-on                 WARN form-fields            
+  WARN form-send              
+
+total  167 FAIL  67 WARN  (crops and report.json in C:\Users\cid\Documents\Codeur\Jerf & Jason\site-next\out\.taste-skill\consistency)

@@ -1,0 +1,12 @@
+
+390x844  lines x 20 and 370, nav 0px, one screen 844px
+  hero 844 tall; h1 49.6px/0.98, 2 lines, 347x97 at 20,232; lead -; buttons 1 x 52; visual -
+  section section.relative.flex section.relative.flex "Odoo & KI für d y     0  h   844  content 605
+  section #leistungen section.screen.screen-2m "Websites, Odoo und KI  y   844  h  1688  content 1444
+  section #projekte section.bg-paper.screen "Drei Projekte aus dem Mit y  2532  h  1688  content 1372
+  section #lokale-ki section.bg-ink.screen "Warum KI auf eigenen Serve y  4220  h  1688  content 1365
+  section #ablauf section.screen.bg-cream "So läuft ein Projekt abVier y  5908  h   921  content 840
+  section #ueber-uns section.screen.bg-paper "Jerf und JasonZwei Gründ y  6829  h   844  content 597
+  section #faq section.bg-cream.screen "Häufige Fragen zu Odoo und lok y  7673  h   844  content 919
+  section #kontakt section.bg-ink.screen "Gespräch vereinbarenSchreibe y  8517  h  1688  content 1018
+  neighbour        #kontakt section.bg-ink.screen "Gespräch vereinbarenSchreiben Si": framed, 148px of #faq section.bg-cream.screen "Häufige Fragen zu Odoo und lokal" shows
