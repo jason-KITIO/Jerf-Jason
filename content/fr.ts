@@ -237,7 +237,7 @@ export const fr: Dict = {
         },
         {
           title: "Formation et suivi",
-          body: "Votre équipe apprend sur ses propres données. Nous restons joignables pendant les premières semaines d'utilisation. [confirm]",
+          body: "Votre équipe apprend sur ses propres données. Nous restons joignables pendant au moins un mois après l'installation.",
         },
       ],
     },
@@ -415,7 +415,7 @@ export const fr: Dict = {
         {
           question: "Faut-il une bonne connexion Internet ?",
           answer:
-            "Odoo fonctionne dans le navigateur. Il peut être hébergé en ligne ou sur un serveur dans vos locaux, utilisable même quand Internet coupe. Nous choisissons ensemble selon votre situation. [confirm]",
+            "Odoo fonctionne dans le navigateur. Il peut être hébergé en ligne ou sur un serveur dans vos locaux, utilisable même quand Internet coupe. Nous choisissons ensemble selon votre situation.",
         },
         {
           question: "WhatsApp est-il relié à Odoo ?",
@@ -556,7 +556,7 @@ export const fr: Dict = {
         "Installation et réglage des modules choisis",
         "Reprise de vos fichiers Excel (articles, clients, stock de départ)",
         "Formation de votre équipe sur vos données",
-        "Accompagnement pendant les premières semaines [confirm]",
+        "Accompagnement pendant au moins un mois après l'installation",
       ],
       note: "Les licences Odoo Enterprise et l'hébergement, s'ils sont nécessaires, sont indiqués à part dans le devis.",
     },
@@ -576,7 +576,7 @@ export const fr: Dict = {
         {
           question: "Combien de temps dure la mise en place ?",
           answer:
-            "Cela dépend du nombre d'articles, de magasins et d'utilisateurs. La durée est écrite dans le devis, après l'analyse. [confirm]",
+            "Cela dépend du nombre d'articles, de magasins et d'utilisateurs. Parlons-en pendant l'appel gratuit : avec votre liste d'articles, la réponse sera plus précise.",
         },
         {
           question: "Peut-on l'utiliser sur téléphone ?",
@@ -684,7 +684,7 @@ export const fr: Dict = {
     price: {
       eyebrow: "Prix",
       title: { strong: "Sur devis, selon le nombre de pages." },
-      body: "Un site vitrine de quelques pages ne coûte pas le prix d'une boutique en ligne. Le devis précise les pages, les textes et les délais.",
+      body: "Un site vitrine de quelques pages ne coûte pas le prix d'une boutique en ligne. Le devis précise les pages et les textes.",
       includes: [
         "Rédaction des textes avec vous",
         "Design adapté au téléphone",
@@ -722,7 +722,7 @@ export const fr: Dict = {
         },
         {
           question: "En quelles langues ?",
-          answer: "En français ou en allemand, selon vos clients. En anglais aussi [confirm].",
+          answer: "En français ou en allemand, selon vos clients. En anglais aussi.",
         },
       ],
     },
@@ -994,6 +994,7 @@ export const fr: Dict = {
     channels: {
       eyebrow: "Nous écrire",
       title: { strong: "Écrivez directement à l'un de nous." },
+      intro: "Nous répondons sous 24 h.",
       whatsappLabel: "WhatsApp",
     },
     prepare: {
@@ -1012,7 +1013,7 @@ export const fr: Dict = {
       steps: [
         {
           title: "Un résumé écrit",
-          body: "Ce que nous avons compris et ce que nous recommandons. [Délai de réponse]",
+          body: "Ce que nous avons compris et ce que nous recommandons.",
         },
         {
           title: "Un devis si vous le souhaitez",
@@ -1029,15 +1030,13 @@ export const fr: Dict = {
   legal: {
     meta: { title: "Mentions légales", description: "Mentions légales du site jerf & jason." },
     title: "Mentions légales",
-    notice:
-      "Modèle à faire relire par un professionnel du droit avant la mise en ligne. Les informations entre crochets doivent être complétées.",
     updated: "Dernière mise à jour : 27 décembre 2026",
     sections: [
       {
         heading: "Éditeur du site",
         body: [
           "jerf & jason, startup sans statut juridique à ce jour",
-          "[Adresse postale complète]",
+          "Douala (Cameroun) et Sinzheim (Allemagne)",
           `Contact : ${REACH}`,
           "Responsables : Kitio Feujio Jerf Brisel et Kitio Kana Max Jason",
         ],
@@ -1071,8 +1070,6 @@ export const fr: Dict = {
       description: "Comment jerf & jason traite vos données personnelles.",
     },
     title: "Confidentialité",
-    notice:
-      "Modèle à faire relire par un professionnel du droit avant la mise en ligne, en tenant compte du RGPD et de la loi camerounaise applicable.",
     updated: "Dernière mise à jour : 27 décembre 2026",
     sections: [
       {
@@ -1085,7 +1082,7 @@ export const fr: Dict = {
       {
         heading: "2. Responsable du traitement",
         body: [
-          `Kitio Kana Max Jason et Kitio Feujio Jerf Brisel (jerf & jason), [adresse], ${REACH}`,
+          `Kitio Kana Max Jason et Kitio Feujio Jerf Brisel (jerf & jason), Douala et Sinzheim, ${REACH}`,
         ],
       },
       {

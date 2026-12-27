@@ -40,6 +40,7 @@ export function ContactView({ locale }: { locale: Locale }) {
           <div className="lg:col-span-4 lg:col-start-9">
             <p className="eyebrow">{c.channels.eyebrow}</p>
             <Heading text={c.channels.title} className="mt-5 text-h3 font-semibold" />
+            <p className="mt-3 text-soft">{c.channels.intro}</p>
             <dl className="mt-6 space-y-5">
               {PEOPLE.map((p) => (
                 <div key={p.name} className="border-t border-line pt-4">

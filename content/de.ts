@@ -241,7 +241,7 @@ export const de: Dict = {
         },
         {
           title: "Schulung und Begleitung",
-          body: "Ihr Team lernt mit den eigenen Daten. In den ersten Wochen der Nutzung sind wir erreichbar. [confirm]",
+          body: "Ihr Team lernt mit den eigenen Daten. Nach der Installation sind wir mindestens einen Monat lang erreichbar.",
         },
       ],
     },
@@ -416,7 +416,7 @@ export const de: Dict = {
         {
           question: "Braucht man eine gute Internetverbindung?",
           answer:
-            "Odoo läuft im Browser. Es kann online gehostet werden oder auf einem Server in Ihren Räumen, nutzbar auch bei Internetausfall. Wir entscheiden gemeinsam nach Ihrer Lage. [confirm]",
+            "Odoo läuft im Browser. Es kann online gehostet werden oder auf einem Server in Ihren Räumen, nutzbar auch bei Internetausfall. Wir entscheiden gemeinsam nach Ihrer Lage.",
         },
         {
           question: "Ist WhatsApp mit Odoo verbunden?",
@@ -555,7 +555,7 @@ export const de: Dict = {
         "Einrichtung der gewählten Module",
         "Übernahme Ihrer Excel-Dateien (Artikel, Kunden, Anfangsbestand)",
         "Schulung Ihres Teams mit Ihren Daten",
-        "Begleitung in den ersten Wochen [confirm]",
+        "Begleitung mindestens einen Monat nach der Installation",
       ],
       note: "Enterprise-Lizenzen und Hosting, falls nötig, stehen gesondert im Angebot.",
     },
@@ -575,7 +575,7 @@ export const de: Dict = {
         {
           question: "Wie lange dauert die Einführung?",
           answer:
-            "Das hängt von Artikeln, Standorten und Nutzern ab. Die Dauer steht nach der Analyse im Angebot. [confirm]",
+            "Das hängt von Artikeln, Standorten und Nutzern ab. Sprechen wir im kostenlosen Gespräch darüber: Mit Ihrer Artikelliste wird die Antwort genauer.",
         },
         {
           question: "Geht das auch auf dem Handy?",
@@ -681,7 +681,7 @@ export const de: Dict = {
     price: {
       eyebrow: "Preis",
       title: { strong: "Ein Festpreis, je nach Seitenzahl." },
-      body: "Eine Website mit wenigen Seiten kostet nicht so viel wie ein Onlineshop. Das Angebot nennt Seiten, Texte und Termine.",
+      body: "Eine Website mit wenigen Seiten kostet nicht so viel wie ein Onlineshop. Das Angebot nennt Seiten und Texte.",
       includes: [
         "Texte gemeinsam mit Ihnen",
         "Design fürs Handy",
@@ -719,8 +719,7 @@ export const de: Dict = {
         },
         {
           question: "In welchen Sprachen?",
-          answer:
-            "Auf Französisch oder Deutsch, je nach Ihren Kunden. Auch auf Englisch [confirm].",
+          answer: "Auf Französisch oder Deutsch, je nach Ihren Kunden. Auch auf Englisch.",
         },
       ],
     },
@@ -985,6 +984,7 @@ export const de: Dict = {
     channels: {
       eyebrow: "Schreiben Sie uns",
       title: { strong: "Schreiben Sie direkt einem von uns." },
+      intro: "Wir antworten innerhalb von 24 Stunden.",
       whatsappLabel: "WhatsApp",
     },
     prepare: {
@@ -1003,7 +1003,7 @@ export const de: Dict = {
       steps: [
         {
           title: "Eine schriftliche Zusammenfassung",
-          body: "Was wir verstanden haben und was wir empfehlen. [Antwortzeit]",
+          body: "Was wir verstanden haben und was wir empfehlen.",
         },
         {
           title: "Ein Angebot, wenn Sie möchten",
@@ -1020,15 +1020,13 @@ export const de: Dict = {
   legal: {
     meta: { title: "Impressum", description: "Impressum der Website jerf & jason." },
     title: "Impressum",
-    notice:
-      "Vorlage, die vor dem Livegang von einer Fachperson geprüft werden muss. Angaben in eckigen Klammern sind zu ergänzen.",
     updated: "Stand: 27. Dezember 2026",
     sections: [
       {
         heading: "Angaben gemäß § 5 DDG",
         body: [
           "jerf & jason, Startup, derzeit ohne Rechtsform",
-          "[Vollständige Anschrift]",
+          "Douala (Kamerun) und Sinzheim (Deutschland)",
           `Kontakt: ${REACH}`,
           "Verantwortlich: Kitio Feujio Jerf Brisel und Kitio Kana Max Jason",
         ],
@@ -1041,7 +1039,7 @@ export const de: Dict = {
       },
       {
         heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
-        body: ["Kitio Feujio Jerf Brisel und Kitio Kana Max Jason, [Anschrift]"],
+        body: ["Kitio Feujio Jerf Brisel und Kitio Kana Max Jason"],
       },
       {
         heading: "Marken",
@@ -1065,8 +1063,6 @@ export const de: Dict = {
       description: "Wie jerf & jason mit Ihren personenbezogenen Daten umgeht.",
     },
     title: "Datenschutz",
-    notice:
-      "Vorlage, die vor dem Livegang von einer Fachperson geprüft werden muss (DSGVO und anwendbares kamerunisches Recht).",
     updated: "Stand: 27. Dezember 2026",
     sections: [
       {
@@ -1079,7 +1075,7 @@ export const de: Dict = {
       {
         heading: "2. Verantwortlicher",
         body: [
-          `Kitio Kana Max Jason und Kitio Feujio Jerf Brisel (jerf & jason), [Anschrift], ${REACH}`,
+          `Kitio Kana Max Jason und Kitio Feujio Jerf Brisel (jerf & jason), Douala und Sinzheim, ${REACH}`,
         ],
       },
       {

@@ -3,7 +3,7 @@ import { getDict } from "@/lib/i18n";
 import { Page } from "../Blocks";
 import { Rich } from "../Rich";
 
-/** Legal template. The notice stays visible until a professional has reviewed the text. */
+/** Legal pages. Still to be reviewed by a professional and completed with a postal address (see README). */
 export function LegalView({ locale, page }: { locale: Locale; page: "legal" | "privacy" }) {
   const d = getDict(locale);
   const l = d[page];
@@ -14,12 +14,6 @@ export function LegalView({ locale, page }: { locale: Locale; page: "legal" | "p
           <h1 className="text-display font-[650]">{l.title}</h1>
           <p className="mt-6 text-small text-muted">
             <Rich text={l.updated} />
-          </p>
-          <p
-            role="note"
-            className="mt-8 rounded-[10px] border border-[#f3c9ae] bg-[#fdf1e9] p-5 text-small text-soft"
-          >
-            {l.notice}
           </p>
           <div className="mt-14 space-y-12">
             {l.sections.map((s) => (

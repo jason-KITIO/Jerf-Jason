@@ -69,9 +69,8 @@ Next 16, en export statique, écrit certains fichiers de navigation sous `__next
 
 ## Ce qui reste à fournir avant la mise en ligne
 
-- **Contact** : délai de réponse ; les deux variables d'e-mail.
+- **Contact** : les deux variables d'e-mail dans Vercel.
 - **Fondateurs** : photos de Jason et Jerf.
-- **À confirmer** (`[confirm]`) : accompagnement des premières semaines, hébergement local d'Odoo utilisable sans Internet, durée écrite dans le devis, sites en anglais.
 - **Mentions légales et confidentialité** : adresse postale, puis forme juridique et immatriculation quand elles existeront. Le texte doit être relu par un professionnel du droit.
 - **Domaine** : `NEXT_PUBLIC_SITE_URL`.
 

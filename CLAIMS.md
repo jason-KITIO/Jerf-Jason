@@ -31,18 +31,18 @@ Statuts :
 
 ## Offre et méthode
 
-| Affirmation                                                            | Statut                              |
-| ---------------------------------------------------------------------- | ----------------------------------- |
-| Appel gratuit de 30 minutes, sans engagement                           | Fourni                              |
-| Prix sur devis, fixé par écrit avant le début                          | Fourni (« prix sur devis ») + Offre |
-| Reprise des fichiers Excel (articles, clients, prix, stock de départ)  | Offre                               |
-| Formation de l'équipe sur ses propres données                          | Offre                               |
-| Joignables / accompagnement pendant les premières semaines             | [confirm]                           |
-| Odoo hébergé en ligne ou sur un serveur local utilisable sans Internet | [confirm]                           |
-| Durée de mise en place écrite dans le devis                            | [confirm]                           |
-| Sites aussi en anglais                                                 | [confirm]                           |
-| Délai de réponse après l'appel                                         | [placeholder]                       |
-| Appel en visio ou par téléphone, en français ou en allemand            | Fourni (langues des fondateurs)     |
+| Affirmation                                                            | Statut                                    |
+| ---------------------------------------------------------------------- | ----------------------------------------- |
+| Appel gratuit de 30 minutes, sans engagement                           | Fourni                                    |
+| Prix sur devis, fixé par écrit avant le début                          | Fourni (« prix sur devis ») + Offre       |
+| Reprise des fichiers Excel (articles, clients, prix, stock de départ)  | Offre                                     |
+| Formation de l'équipe sur ses propres données                          | Offre                                     |
+| Joignables / accompagnement pendant les premières semaines             | Confirmé le 27/12/2026 : au moins un mois |
+| Odoo hébergé en ligne ou sur un serveur local utilisable sans Internet | Confirmé le 27/12/2026                    |
+| Durée de mise en place écrite dans le devis                            | Non : retiré du site le 27/12/2026        |
+| Sites aussi en anglais                                                 | Confirmé le 27/12/2026                    |
+| Réponse aux messages sous 24 h                                         | Confirmé le 27/12/2026                    |
+| Appel en visio ou par téléphone, en français ou en allemand            | Fourni (langues des fondateurs)           |
 
 ## Odoo (faits généraux)
 

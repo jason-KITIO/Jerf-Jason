@@ -171,7 +171,6 @@ export type Founder = {
 export type LegalPage = {
   meta: Meta;
   title: string;
-  notice: string;
   updated: string;
   sections: { heading: string; body: string[] }[];
 };
