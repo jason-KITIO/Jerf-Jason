@@ -5,6 +5,7 @@ const files = readdirSync("out", { recursive: true })
   .map(String)
   .map((f) => f.replaceAll("\\", "/"))
   .filter((f) => f.endsWith("index.html") && !/404|_not-found/.test(f));
+const HOST = "www.jerfjason.io";
 const bad = [];
 const pages = new Map();
 const decode = (s) =>
@@ -32,7 +33,7 @@ for (const f of files) {
     say(`description ${pg.desc.length} chars`);
   if ((s.match(/<h1/g) ?? []).length !== 1) say("needs exactly one h1");
   if (!pg.canonical || new URL(pg.canonical).pathname !== path) say(`canonical ${pg.canonical}`);
-  if (/example/.test(pg.canonical)) say("canonical on a fake domain");
+  if (new URL(pg.canonical || "http://x").host !== HOST) say(`canonical not on ${HOST}`);
   if (!pg.image || !existsSync(join("out", new URL(pg.image).pathname)))
     say(`share image ${pg.image || "missing"}`);
   for (const m of s.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g))
@@ -54,6 +55,13 @@ for (const [p, g] of pages) {
       bad.push(`${p}: hreflang not returned by ${u}`);
   for (const l of g.links) if (!existsSync(join("out", l))) bad.push(`${p}: dead link ${l}`);
 }
+const llms = readFileSync("out/llms.txt", "utf8");
+if (/\[(confirm|adresse|délai)|undefined/i.test(llms)) bad.push("llms.txt holds a placeholder");
+for (const m of llms.matchAll(/\]\((https?:[^)]*)/g))
+  if (new URL(m[1]).host !== HOST || !pages.has(new URL(m[1]).pathname))
+    bad.push(`llms.txt: bad link ${m[1]}`);
+for (const m of readFileSync("out/sitemap.xml", "utf8").matchAll(/https:[^<"]*/g))
+  if (new URL(m[0]).host !== HOST) bad.push(`sitemap on another domain: ${m[0]}`);
 const map = [...readFileSync("out/sitemap.xml", "utf8").matchAll(/<loc>([^<]*)/g)].map(
   (m) => new URL(m[1]).pathname,
 );

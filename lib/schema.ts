@@ -5,7 +5,7 @@ import { getDict, ROUTES } from "./i18n";
 import { isPlaceholder, SITE_URL } from "./site";
 
 /*
- * JSON-LD. Only facts that are true today: no address, founding date or staff count.
+ * JSON-LD. Only facts that are true today: no street address, founding date or staff count.
  * A value still holding a [placeholder] or [confirm] is left out and joins once it is filled in.
  */
 
@@ -27,7 +27,16 @@ export function organization(dict: Dict) {
     description: dict.brand.description,
     areaServed: AREAS,
     knowsAbout: ["Odoo", "ERP", "Open-source AI", "Web development"],
-    founder: dict.about.founders.map((f) => ({ "@type": "Person", name: f.fullName })),
+    slogan: dict.brand.tagline,
+    location: dict.about.founders.map((f) => ({ "@type": "Place", name: f.place })),
+    founder: dict.about.founders.map((f) => ({
+      "@type": "Person",
+      name: f.fullName,
+      jobTitle: f.role,
+      knowsAbout: f.focus,
+      workLocation: { "@type": "Place", name: f.place },
+      url: `${SITE_URL}${ROUTES[dict.locale].about}`,
+    })),
     ...(EMAILS.length ? { email: EMAILS } : {}),
     contactPoint: PEOPLE.map((p) => ({
       "@type": "ContactPoint",

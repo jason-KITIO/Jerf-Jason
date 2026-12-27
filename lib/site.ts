@@ -2,11 +2,10 @@ import type { Locale } from "@/content/types";
 import { getDict, href } from "./i18n";
 
 /**
- * Public address, for canonical links, sitemap and share images. On Vercel it follows the project's
- * production domain (jerfjason.io once connected, after a redeploy). NEXT_PUBLIC_SITE_URL overrides it.
+ * Public address, for canonical links, sitemap and share images. Must be the one Vercel serves:
+ * jerfjason.io redirects to www. NEXT_PUBLIC_SITE_URL overrides it.
  */
-const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "jerf-jason.vercel.app";
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? `https://${vercelHost}`).replace(
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.jerfjason.io").replace(
   /\/$/,
   "",
 );

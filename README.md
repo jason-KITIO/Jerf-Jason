@@ -88,5 +88,7 @@ La liste exacte, fichier par fichier : `npm run check:placeholders`.
 - Titres, descriptions et image de partage : `meta` dans les textes, assemblés par `lib/meta.ts`. Données structurées : `lib/schema.ts`.
 - Pages par métier (français seulement) : `content/guides.ts` + une route dans `app/(fr)/`. Le plan du site et le pied de page suivent `GUIDES`.
 - Mentions légales et confidentialité sont en `noindex`.
-- L'adresse officielle suit le domaine de production Vercel au moment du build : redéployer après avoir relié un domaine.
+- Adresse officielle : `https://www.jerfjason.io` (`lib/site.ts`). Vercel redirige `jerfjason.io` vers `www`, et `vercel.json` redirige `jerf-jason.vercel.app`. Si `www` cesse d'être le domaine principal, changer les deux fichiers.
+- `/llms.txt` : résumé pour les assistants IA, généré depuis les textes du site.
+- `node scripts/indexnow.mjs` après une mise en ligne : prévient Bing.
 - Contrôle après build : `node scripts/seo-test.mjs`.

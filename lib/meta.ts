@@ -34,7 +34,9 @@ export function pageMeta(locale: Locale, page: PageKey): Metadata {
   return {
     ...share(d, m, ROUTES[locale][page]),
     alternates: alternates(locale, page),
-    ...(NO_INDEX.includes(page) ? { robots: { index: false, follow: true } } : {}),
+    ...(NO_INDEX.includes(page)
+      ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
+      : {}),
   };
 }
 

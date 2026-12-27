@@ -399,6 +399,11 @@ export const de: Dict = {
       title: { strong: "Was man uns vor dem Start fragt." },
       items: [
         {
+          question: "Was macht jerf & jason, und für wen?",
+          answer:
+            "jerf & jason führt Odoo bei KMU in Douala ein, die Verkauf und Lager in Excel, einem Heft oder WhatsApp führen: Einrichtung, Datenübernahme und Schulung. Dazu kommen Websites und Open-Source-KI auf dem Rechner des Kunden. Die Agentur hat zwei Gründer, einen in Douala und einen in Deutschland.",
+        },
+        {
           question: "Was kostet eine Odoo-Einführung?",
           answer:
             "Der Preis hängt von der Zahl der Nutzer, den Modulen und der Datenübernahme ab. Mehrere Läden, viele zu bereinigende Artikel oder Sonderwünsche erhöhen ihn. Wer nur mit Verkauf und Lager beginnt, zahlt weniger. Nach dem kostenlosen Gespräch und der Analyse erhalten Sie ein schriftliches Festpreisangebot.",

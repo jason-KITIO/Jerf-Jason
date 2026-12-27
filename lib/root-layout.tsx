@@ -22,7 +22,12 @@ export function rootMetadata(locale: Locale): Metadata {
     title: { default: d.home.meta.title, template: `%s · ${d.siteName}` },
     description: d.home.meta.description,
     applicationName: d.siteName,
-    robots: { index: true, follow: true },
+    robots: {
+      index: true,
+      follow: true,
+      // Let search engines and their AI answers quote freely and show the large picture.
+      googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large" },
+    },
     formatDetection: { telephone: false },
   };
 }

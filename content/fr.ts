@@ -398,6 +398,11 @@ export const fr: Dict = {
       title: { strong: "Ce qu'on nous demande avant de commencer." },
       items: [
         {
+          question: "Que fait jerf & jason, et pour qui ?",
+          answer:
+            "jerf & jason installe Odoo pour les PME de Douala qui suivent leurs ventes et leur stock dans Excel, un cahier ou WhatsApp : réglage, reprise des fichiers et formation de l'équipe. L'agence crée aussi des sites web et installe des IA open source sur la machine du client. Elle a deux cofondateurs, un à Douala et un en Allemagne.",
+        },
+        {
           question: "Combien coûte une installation d'Odoo ?",
           answer:
             "Le prix dépend du nombre d'utilisateurs, des modules et de la reprise de vos données. Plusieurs magasins, beaucoup d'articles à nettoyer ou une demande sur mesure le font monter. Commencer par les ventes et le stock seulement le fait baisser. Après l'appel gratuit et l'analyse, vous recevez un devis écrit et fixe.",
