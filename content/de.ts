@@ -185,7 +185,7 @@ export const de: Dict = {
 
   home: {
     meta: {
-      title: "jerf & jason · Odoo für KMU in Douala",
+      title: "Odoo für KMU in Douala: Verkauf und Lager · jerf & jason",
       description:
         "Verkauf und Lager an einem Ort, und Ihre Kunden bleiben bei WhatsApp. jerf & jason führt Odoo für KMU in Douala ein. Kostenloses Gespräch, Preis auf Anfrage.",
     },
@@ -439,7 +439,7 @@ export const de: Dict = {
 
   odoo: {
     meta: {
-      title: "Odoo für Verkauf und Lager",
+      title: "Odoo-Einführung für Verkauf und Lager",
       description:
         "Verkauf, Lager und Rechnungen in Odoo, eingestellt für Ihr KMU in Douala. Übernahme Ihrer Excel-Dateien, Schulung des Teams, Preis auf Anfrage.",
     },
@@ -730,7 +730,7 @@ export const de: Dict = {
 
   ki: {
     meta: {
-      title: "Lokale Open-Source-KI",
+      title: "Lokale Open-Source-KI für Unternehmen",
       description:
         "Eine Open-Source-KI auf Ihrem eigenen Rechner, um Dokumente zusammenzufassen und wiederzufinden. Ihre Dateien bleiben im Haus. Preis auf Anfrage.",
     },
@@ -878,7 +878,7 @@ export const de: Dict = {
 
   about: {
     meta: {
-      title: "Über uns",
+      title: "Über uns: Agentur für Odoo und Web",
       description:
         "jerf & jason: zwei Gründer, Jason in Douala für Odoo und Web, Jerf in Deutschland für lokale KI und Sicherheit. Eine junge Agentur ohne Zwischenstufen.",
     },
@@ -961,7 +961,7 @@ export const de: Dict = {
 
   contactPage: {
     meta: {
-      title: "Kontakt",
+      title: "Kontakt: kostenloses 30-Minuten-Gespräch",
       description:
         "Buchen Sie ein kostenloses 30-Minuten-Gespräch mit jerf & jason über Verkauf, Lager und Odoo.",
     },

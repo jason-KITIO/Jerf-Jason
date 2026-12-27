@@ -77,6 +77,14 @@ Statuts :
 | Plusieurs magasins, articles à nettoyer, sur-mesure font monter le prix                              | Offre, à valider par vous |
 | « Nous débutons » et les quatre protections (devis écrit, export, reprise possible, Jason sur place) | Repris du site, à valider |
 
+## Page « Gestion de stock pour quincaillerie à Douala » (27/12/2026)
+
+| Affirmation                                                                                                                                      | Statut                               |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
+| Odoo : unités d'achat et de vente différentes, livraisons partielles, plusieurs entrepôts, seuils de réassort, listes de prix, factures impayées | Odoo                                 |
+| Fer acheté à la tonne et vendu à la barre, ventes à crédit, livraisons en plusieurs fois                                                         | Usage du métier, à valider par Jason |
+| Nettoyage des doublons avant l'import                                                                                                            | Offre, à valider                     |
+
 ## Illustrations
 
 Tous les écrans (tableau Excel, message WhatsApp, écran de ventes, site sur téléphone) sont des **exemples avec des données fictives**, marqués comme tels sur chaque illustration et dans les mentions légales. « Quincaillerie exemple », « Ets. exemple », les montants (842 000 F), les numéros de commande et les quantités sont inventés pour l'exemple et ne représentent aucun client.

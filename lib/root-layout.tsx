@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import { JsonLd } from "@/components/JsonLd";
 import type { Locale } from "@/content/types";
 import { getDict } from "./i18n";
-import { organization } from "./schema";
+import { organization, website } from "./schema";
 import { SITE_URL } from "./site";
 
 export const interTight = localFont({
@@ -45,6 +45,7 @@ export function RootShell({ locale, children }: { locale: Locale; children: Reac
       <body>
         {children}
         <JsonLd data={organization(d)} />
+        <JsonLd data={website(d)} />
       </body>
     </html>
   );

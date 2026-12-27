@@ -58,27 +58,28 @@ const browser = [
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
 ].find((b) => b && existsSync(b));
 if (browser) {
-  const shot = join(tmpdir(), "jj-og.png");
-  execFileSync(
-    browser,
-    [
-      "--headless=new",
-      "--disable-gpu",
-      "--hide-scrollbars",
-      "--force-device-scale-factor=1",
-      `--user-data-dir=${join(tmpdir(), "jj-og-profile")}`,
-      "--window-size=1200,630",
-      "--virtual-time-budget=3000",
-      `--screenshot=${shot}`,
-      pathToFileURL(p("scripts/og.html")).href,
-    ],
-    { stdio: "ignore" },
-  );
-  const og = await sharp(shot).resize(1200, 630).png({ compressionLevel: 9 }).toBuffer();
-  writeFileSync(p("app/opengraph-image.png"), og);
-  writeFileSync(p("app/twitter-image.png"), og);
-  const alt = "jerf & jason : Odoo pour les PME. Vos ventes et votre stock, au même endroit.";
-  writeFileSync(p("app/opengraph-image.alt.txt"), alt);
-  writeFileSync(p("app/twitter-image.alt.txt"), alt);
+  // One share image per language, small enough for WhatsApp previews.
+  for (const lang of ["fr", "de"]) {
+    const shot = join(tmpdir(), `jj-og-${lang}.png`);
+    execFileSync(
+      browser,
+      [
+        "--headless=new",
+        "--disable-gpu",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        `--user-data-dir=${join(tmpdir(), "jj-og-profile")}`,
+        "--window-size=1200,630",
+        "--virtual-time-budget=3000",
+        `--screenshot=${shot}`,
+        `${pathToFileURL(p("scripts/og.html")).href}#${lang}`,
+      ],
+      { stdio: "ignore" },
+    );
+    await sharp(shot)
+      .resize(1200, 630)
+      .png({ palette: true, compressionLevel: 9 })
+      .toFile(p(`public/brand/og-${lang}.png`));
+  }
 } else console.warn("No Chrome/Edge found: Open Graph image not regenerated.");
 console.log("Brand assets written.");

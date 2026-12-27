@@ -82,3 +82,11 @@ La liste exacte, fichier par fichier : `npm run check:placeholders`.
 - `sh scripts/check.sh` : format, types, lint et build (à utiliser sous Windows : `npx` échoue à cause du « & » du dossier).
 - `node scripts/smoke.mjs` : clique dans la démo et les onglets, FR et DE, à 1280 et 360 px (le site doit tourner sur le port 4173).
 - Version précédente du site : `../site-next-v3/`.
+
+## SEO
+
+- Titres, descriptions et image de partage : `meta` dans les textes, assemblés par `lib/meta.ts`. Données structurées : `lib/schema.ts`.
+- Pages par métier (français seulement) : `content/guides.ts` + une route dans `app/(fr)/`. Le plan du site et le pied de page suivent `GUIDES`.
+- Mentions légales et confidentialité sont en `noindex`.
+- L'adresse officielle suit le domaine de production Vercel au moment du build : redéployer après avoir relié un domaine.
+- Contrôle après build : `node scripts/seo-test.mjs`.

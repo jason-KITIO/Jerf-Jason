@@ -1,10 +1,13 @@
+import Link from "next/link";
+import { QUINCAILLERIE } from "@/content/guides";
 import type { Locale } from "@/content/types";
 import { getDict } from "@/lib/i18n";
-import { faqPage, service } from "@/lib/schema";
+import { breadcrumb, faqPage, service } from "@/lib/schema";
 import { Features, Page, Rows, Steps, TickList } from "../Blocks";
 import { BookingButton } from "../BookingButton";
 import { FaqList } from "../FaqList";
 import { Head, Heading } from "../Heading";
+import { ArrowRight } from "../Icons";
 import { JsonLd } from "../JsonLd";
 import { Rich } from "../Rich";
 import { AskDoc } from "../visuals/AskDoc";
@@ -83,6 +86,14 @@ export function ServiceView({ locale, page }: { locale: Locale; page: Key }) {
           <div className="mt-14">
             <Features items={s.work.items} confirmTag={tag} />
           </div>
+          {locale === "fr" && page === "odoo" ? (
+            <p className="mt-10">
+              <Link href={QUINCAILLERIE.path} prefetch={false} className="link-arrow">
+                {QUINCAILLERIE.meta.title}
+                <ArrowRight />
+              </Link>
+            </p>
+          ) : null}
         </div>
       </section>
 
@@ -150,6 +161,7 @@ export function ServiceView({ locale, page }: { locale: Locale; page: Key }) {
 
       <JsonLd data={service(locale, s, page)} />
       <JsonLd data={faqPage(s.faq.items)} />
+      <JsonLd data={breadcrumb(locale, page)} />
     </Page>
   );
 }

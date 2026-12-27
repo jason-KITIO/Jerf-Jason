@@ -181,9 +181,9 @@ export const fr: Dict = {
 
   home: {
     meta: {
-      title: "jerf & jason · Odoo pour les PME de Douala",
+      title: "Odoo à Douala pour PME : ventes et stock · jerf & jason",
       description:
-        "Vos ventes et votre stock au même endroit, et vos clients gardent WhatsApp. jerf & jason installe Odoo pour les PME de Douala. Appel gratuit de 30 minutes, prix sur devis.",
+        "Vos ventes et votre stock au même endroit, et vos clients gardent WhatsApp. Installation d'Odoo pour les PME de Douala. Appel gratuit de 30 minutes.",
     },
     hero: {
       eyebrowStrong: "Odoo pour les PME",
@@ -438,7 +438,7 @@ export const fr: Dict = {
 
   odoo: {
     meta: {
-      title: "Odoo pour les ventes et le stock",
+      title: "Installation d'Odoo à Douala : ventes et stock",
       description:
         "Ventes, stock et factures dans Odoo, réglé pour votre PME à Douala. Reprise de vos fichiers Excel, formation de l'équipe, prix sur devis.",
     },
@@ -601,9 +601,9 @@ export const fr: Dict = {
 
   web: {
     meta: {
-      title: "Sites web pour PME",
+      title: "Création de site web pour PME à Douala",
       description:
-        "Un site clair pour votre PME : vos produits, votre adresse, vos horaires et un bouton WhatsApp. Rapide même avec une connexion faible. Prix sur devis.",
+        "Création de site web à Douala : vos produits, votre adresse, vos horaires et un bouton WhatsApp. Rapide même avec une connexion faible. Prix sur devis.",
     },
     serviceType: "Création de sites web",
     hero: {
@@ -732,7 +732,7 @@ export const fr: Dict = {
 
   ki: {
     meta: {
-      title: "IA locale et open source",
+      title: "IA locale et open source pour entreprise",
       description:
         "Une IA open source installée sur votre propre machine pour résumer et retrouver vos documents. Vos fichiers ne quittent pas vos locaux. Prix sur devis.",
     },
@@ -884,7 +884,7 @@ export const fr: Dict = {
 
   about: {
     meta: {
-      title: "À propos",
+      title: "À propos : une agence Odoo et web à Douala",
       description:
         "jerf & jason : deux cofondateurs, Jason à Douala pour Odoo et le web, Jerf en Allemagne pour l'IA locale et la sécurité. Une agence jeune, sans intermédiaire.",
     },
@@ -967,7 +967,7 @@ export const fr: Dict = {
 
   contactPage: {
     meta: {
-      title: "Contact",
+      title: "Contact : appel gratuit de 30 minutes",
       description:
         "Réservez un appel gratuit de 30 minutes avec jerf & jason pour parler de vos ventes, de votre stock et d'Odoo.",
     },

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GUIDES } from "@/content/guides";
 import type { Heading as HeadingText, Locale, PageKey } from "@/content/types";
 import { getDict, href, LOCALES } from "@/lib/i18n";
 import { PEOPLE, waLink } from "@/lib/contact";
@@ -19,7 +20,7 @@ export function Footer({
 }) {
   const dict = getDict(locale);
   const f = dict.footer;
-  const col = (title: string, keys: PageKey[]) => (
+  const col = (title: string, keys: PageKey[], guides: typeof GUIDES = []) => (
     <div>
       <p className="text-small text-night-muted">{title}</p>
       <ul className="mt-4 space-y-1">
@@ -31,6 +32,17 @@ export function Footer({
               className="link inline-flex min-h-9 items-center text-cream"
             >
               {pageLabel(dict, k)}
+            </Link>
+          </li>
+        ))}
+        {guides.map((g) => (
+          <li key={g.path}>
+            <Link
+              href={g.path}
+              prefetch={false}
+              className="link inline-flex min-h-9 items-center text-cream"
+            >
+              {g.label}
             </Link>
           </li>
         ))}
@@ -62,7 +74,7 @@ export function Footer({
             aria-label={dict.a11y.footerNav}
             className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:col-span-8"
           >
-            {col(f.services, ["odoo", "web", "ki"])}
+            {col(f.services, ["odoo", "web", "ki"], locale === "fr" ? GUIDES : [])}
             {col(f.company, ["about", "contact"])}
             {col(f.legal, ["legal", "privacy"])}
           </nav>
@@ -119,7 +131,7 @@ export function Footer({
 function pageLabel(dict: ReturnType<typeof getDict>, key: PageKey): string {
   const nav = dict.nav.links.find((l) => l.page === key);
   if (nav) return nav.label;
-  if (key === "contact") return dict.contactPage.meta.title;
+  if (key === "contact") return dict.contactPage.hero.eyebrow;
   if (key === "legal") return dict.legal.title;
   if (key === "privacy") return dict.privacy.title;
   return dict.siteName;
