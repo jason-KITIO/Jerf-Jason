@@ -1,6 +1,7 @@
+import { EMAILS } from "./contact";
 import type { Dict, Faq, Locale, ServicePage } from "@/content/types";
 import { ROUTES } from "./i18n";
-import { channels, isPlaceholder, SITE_URL } from "./site";
+import { isPlaceholder, SITE_URL } from "./site";
 
 /*
  * JSON-LD. Only facts that are true today: no address, phone, founding date or staff count.
@@ -14,7 +15,6 @@ const AREAS = [
 ];
 
 export function organization(dict: Dict) {
-  const { email } = channels(dict);
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -26,7 +26,7 @@ export function organization(dict: Dict) {
     areaServed: AREAS,
     knowsAbout: ["Odoo", "ERP", "Open-source AI", "Web development"],
     founder: dict.about.founders.map((f) => ({ "@type": "Person", name: f.fullName })),
-    ...(email ? { email } : {}),
+    ...(EMAILS.length ? { email: EMAILS } : {}),
   };
 }
 

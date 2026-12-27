@@ -1,3 +1,4 @@
+import { REACH } from "@/lib/contact";
 import type { Dict } from "./types";
 
 /** Deutsch: vollständige zweite Sprache (unter /de/). */
@@ -14,9 +15,8 @@ export const de: Dict = {
       "Odoo ist eine Marke der Odoo S.A. jerf & jason ist kein offizieller Odoo-Partner und arbeitet unabhängig.",
   },
   contact: {
-    email: "[Kontakt-E-Mail]",
-    bookingUrl: "[Buchungslink]",
-    whatsapp: "[WhatsApp-Nummer]",
+    bookingUrl: "https://calendly.com/jason_kitio/30min",
+    bookingLive: true,
     places: "Douala, Kamerun · Sinzheim, Deutschland",
   },
   a11y: {
@@ -921,7 +921,7 @@ export const de: Dict = {
           "Licence Professionnelle",
           "Master Software Engineering an der IUC (laufend)",
         ],
-        languages: "[Sprachen von Jason]",
+        languages: "Französisch, Deutsch",
       },
       {
         firstName: "Jerf",
@@ -973,16 +973,14 @@ export const de: Dict = {
     booking: {
       eyebrow: "Termin",
       title: { strong: "Wählen Sie einen Termin." },
-      body: "Das Gespräch läuft per Video oder Telefon, auf Französisch oder Deutsch.",
+      body: "Das Gespräch läuft per Video über Google Meet, auf Französisch oder Deutsch.",
       pending:
         "Die Online-Buchung kommt bald. Bis dahin schreiben Sie uns, wir schlagen einen Termin vor.",
     },
     channels: {
       eyebrow: "Schreiben Sie uns",
-      title: { strong: "Per E-Mail oder WhatsApp." },
-      emailLabel: "E-Mail",
+      title: { strong: "Schreiben Sie direkt einem von uns." },
       whatsappLabel: "WhatsApp",
-      pending: "Kontaktdaten folgen",
     },
     prepare: {
       eyebrow: "Zur Vorbereitung",
@@ -1019,27 +1017,26 @@ export const de: Dict = {
     title: "Impressum",
     notice:
       "Vorlage, die vor dem Livegang von einer Fachperson geprüft werden muss. Angaben in eckigen Klammern sind zu ergänzen.",
-    updated: "Stand: [Datum]",
+    updated: "Stand: 27. Dezember 2026",
     sections: [
       {
         heading: "Angaben gemäß § 5 DDG",
         body: [
-          "[Firmenname oder Name des Unternehmers], [Rechtsform]",
+          "jerf & jason, Startup, derzeit ohne Rechtsform",
           "[Vollständige Anschrift]",
-          "E-Mail: [Kontakt-E-Mail]",
-          "Vertreten durch: Kitio Feujio Jerf Brisel und Kitio Kana Max Jason",
+          `Kontakt: ${REACH}`,
+          "Verantwortlich: Kitio Feujio Jerf Brisel und Kitio Kana Max Jason",
         ],
       },
       {
         heading: "Register und Steuern",
         body: [
-          "[Registereintrag, Registergericht, Nummer]",
-          "[Umsatzsteuer-ID nach § 27a UStG, falls vorhanden]",
+          "jerf & jason ist derzeit in keinem Register eingetragen. Diese Seite wird aktualisiert, sobald sich das ändert.",
         ],
       },
       {
         heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
-        body: ["[Name und Anschrift]"],
+        body: ["Kitio Feujio Jerf Brisel und Kitio Kana Max Jason, [Anschrift]"],
       },
       {
         heading: "Marken",
@@ -1065,7 +1062,7 @@ export const de: Dict = {
     title: "Datenschutz",
     notice:
       "Vorlage, die vor dem Livegang von einer Fachperson geprüft werden muss (DSGVO und anwendbares kamerunisches Recht).",
-    updated: "Stand: [Datum]",
+    updated: "Stand: 27. Dezember 2026",
     sections: [
       {
         heading: "1. Kurz gesagt",
@@ -1074,11 +1071,16 @@ export const de: Dict = {
           "Der Test „Passt Odoo zu Ihnen?“ läuft vollständig in Ihrem Browser. Ihre Antworten werden weder gesendet noch gespeichert.",
         ],
       },
-      { heading: "2. Verantwortlicher", body: ["[Firmenname], [Anschrift], [Kontakt-E-Mail]"] },
+      {
+        heading: "2. Verantwortlicher",
+        body: [
+          `Kitio Kana Max Jason und Kitio Feujio Jerf Brisel (jerf & jason), [Anschrift], ${REACH}`,
+        ],
+      },
       {
         heading: "3. Hosting",
         body: [
-          "Die Website wird bei [Hoster] gehostet. Bei jedem Aufruf speichert der Hoster technische Protokolle (IP-Adresse, Zeitpunkt, aufgerufene Seite), um den Dienst abzusichern. [Speicherdauer]",
+          "Die Website wird bei Vercel Inc. (USA) gehostet. Bei jedem Aufruf speichert der Hoster technische Protokolle (IP-Adresse, Zeitpunkt, aufgerufene Seite), um den Dienst abzusichern. Details: vercel.com/legal/privacy-notice",
         ],
       },
       {
@@ -1090,13 +1092,13 @@ export const de: Dict = {
       {
         heading: "5. Terminbuchung",
         body: [
-          "Die Buchung läuft über [Buchungstool], das Ihren Namen, Ihre E-Mail und den gewählten Termin verarbeitet. [Link zu dessen Datenschutzerklärung]",
+          "Die Buchung läuft über Calendly, das Ihren Namen, Ihre E-Mail und den gewählten Termin verarbeitet. Datenschutzerklärung: calendly.com/legal/privacy-notice",
         ],
       },
       {
         heading: "6. Ihre Rechte",
         body: [
-          "Sie können Auskunft, Berichtigung, Löschung und Einschränkung verlangen und der Verarbeitung widersprechen: per E-Mail an [Kontakt-E-Mail].",
+          `Sie können Auskunft, Berichtigung, Löschung und Einschränkung verlangen und der Verarbeitung widersprechen. Schreiben Sie uns: ${REACH}.`,
           "Sie können sich zudem bei einer Datenschutzaufsichtsbehörde beschweren.",
         ],
       },

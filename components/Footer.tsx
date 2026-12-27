@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Heading as HeadingText, Locale, PageKey } from "@/content/types";
 import { getDict, href, LOCALES } from "@/lib/i18n";
-import { channels } from "@/lib/site";
+import { PEOPLE, waLink } from "@/lib/contact";
 import { BookingButton } from "./BookingButton";
 import { Heading } from "./Heading";
 import { Logo } from "./Logo";
@@ -19,7 +19,6 @@ export function Footer({
 }) {
   const dict = getDict(locale);
   const f = dict.footer;
-  const { email, whatsapp } = channels(dict);
   const col = (title: string, keys: PageKey[]) => (
     <div>
       <p className="text-small text-night-muted">{title}</p>
@@ -72,23 +71,29 @@ export function Footer({
           <div className="flex flex-col gap-2">
             <p>
               © {new Date().getFullYear()} {f.copyright}
-              {email ? (
-                <>
-                  {" · "}
-                  <a href={`mailto:${email}`} className="link text-cream">
-                    {email}
-                  </a>
-                </>
-              ) : null}
-              {whatsapp ? (
-                <>
-                  {" · "}
-                  <a href={`https://wa.me/${whatsapp}`} className="link text-cream">
+            </p>
+            <ul className="flex flex-wrap gap-x-8">
+              {PEOPLE.map((p) => (
+                <li key={p.name} className="flex flex-wrap items-center gap-x-3">
+                  <span>{p.name}</span>
+                  <a
+                    href={waLink(p.whatsapp)}
+                    aria-label={`WhatsApp ${p.name}`}
+                    className="link inline-flex min-h-11 items-center text-cream"
+                  >
                     WhatsApp
                   </a>
-                </>
-              ) : null}
-            </p>
+                  {p.email ? (
+                    <a
+                      href={`mailto:${p.email}`}
+                      className="link inline-flex min-h-11 items-center text-cream"
+                    >
+                      {p.email}
+                    </a>
+                  ) : null}
+                </li>
+              ))}
+            </ul>
             <p className="max-w-[44rem]">{dict.brand.odooNote}</p>
           </div>
           <div className="flex items-center gap-3" role="group" aria-label={f.languageLabel}>

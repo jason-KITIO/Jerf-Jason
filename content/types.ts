@@ -183,9 +183,9 @@ export type Dict = {
   siteName: string;
   brand: { tagline: string; description: string; odooNote: string };
   contact: {
-    email: string;
     bookingUrl: string;
-    whatsapp: string;
+    /** False until the page behind bookingUrl exists: buttons then lead to the contact page. */
+    bookingLive: boolean;
     places: string;
   };
   a11y: {
@@ -261,7 +261,7 @@ export type Dict = {
     meta: Meta;
     hero: SectionHead & { lead: string };
     booking: SectionHead & { body: string; pending: string };
-    channels: SectionHead & { emailLabel: string; whatsappLabel: string; pending: string };
+    channels: SectionHead & { whatsappLabel: string };
     prepare: SectionHead & { items: string[] };
     after: SectionHead & { steps: Step[] };
   };

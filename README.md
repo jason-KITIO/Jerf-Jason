@@ -31,7 +31,7 @@ Les deux suivent le même type (`content/types.ts`). Si un texte manque dans une
 - `[confirm]` à la fin d'une phrase signale une affirmation à confirmer. Supprimez-le une fois confirmée.
 - Après chaque changement d'affirmation, mettez à jour `CLAIMS.md`.
 
-**Coordonnées** (`contact` dans les deux fichiers) : `email`, `bookingUrl` (lien Calendly, Cal.com…) et `whatsapp`. Dès qu'une valeur est réelle, les boutons et liens apparaissent d'eux-mêmes. Tant que `bookingUrl` est un placeholder, les boutons « Réserver un appel » mènent à la page Contact.
+**Coordonnées** : `lib/contact.ts` (noms, WhatsApp). Les e-mails viennent des variables `NEXT_PUBLIC_JASON_EMAIL` et `NEXT_PUBLIC_JERF_EMAIL` (Vercel > Settings > Environment Variables, puis redéployer) ; sans elles, ils n'apparaissent pas. **Réservation** : `contact.bookingUrl` et `contact.bookingLive` dans les deux fichiers de textes.
 
 **Photos des fondateurs** : déposez `public/team/jason.jpg` et `public/team/jerf.jpg` (portrait, format 4:5), puis ajoutez `photo: "/team/jason.jpg"` à chaque fondateur dans `about.founders`, dans les deux langues. Sans photo, une carte typographique s'affiche à la place.
 
@@ -69,10 +69,10 @@ Next 16, en export statique, écrit certains fichiers de navigation sous `__next
 
 ## Ce qui reste à fournir avant la mise en ligne
 
-- **Contact** : e-mail, lien de prise de rendez-vous, numéro WhatsApp, délai de réponse.
-- **Fondateurs** : photos de Jason et Jerf, langues parlées par Jason.
+- **Contact** : délai de réponse ; les deux variables d'e-mail.
+- **Fondateurs** : photos de Jason et Jerf.
 - **À confirmer** (`[confirm]`) : accompagnement des premières semaines, hébergement local d'Odoo utilisable sans Internet, durée écrite dans le devis, sites en anglais.
-- **Mentions légales et confidentialité** : raison sociale, forme juridique, adresse, immatriculation, TVA, hébergeur, outil de réservation, durées de conservation, dates. Le texte doit être relu par un professionnel du droit.
+- **Mentions légales et confidentialité** : adresse postale, puis forme juridique et immatriculation quand elles existeront. Le texte doit être relu par un professionnel du droit.
 - **Domaine** : `NEXT_PUBLIC_SITE_URL`.
 
 La liste exacte, fichier par fichier : `npm run check:placeholders`.

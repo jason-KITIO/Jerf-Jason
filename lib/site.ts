@@ -1,8 +1,12 @@
-import type { Dict, Locale } from "@/content/types";
+import type { Locale } from "@/content/types";
 import { getDict, href } from "./i18n";
 
-/** [Domain]: set NEXT_PUBLIC_SITE_URL in Cloudflare Pages, e.g. https://jerf-jason.com */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://jerf-jason.example").replace(
+/**
+ * Public address, for canonical links, sitemap and share images. On Vercel it follows the project's
+ * production domain (jerfjason.io once connected, after a redeploy). NEXT_PUBLIC_SITE_URL overrides it.
+ */
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "jerf-jason.vercel.app";
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? `https://${vercelHost}`).replace(
   /\/$/,
   "",
 );
@@ -10,19 +14,11 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://jerf-jason
 /** True while a value is still a [placeholder]. */
 export const isPlaceholder = (value: string) => /\[[^\]]+\]/.test(value);
 
-/** Booking links open the external calendar once it exists; until then they lead to the contact page. */
+/** Booking links open the external calendar once it is live; until then they lead to the contact page. */
 export function booking(locale: Locale) {
-  const url = getDict(locale).contact.bookingUrl;
-  const live = !isPlaceholder(url);
-  return { live, href: live ? url : href(locale, "contact", "rendez-vous") };
-}
-
-/** E-mail and WhatsApp become links only once they are real. */
-export function channels(dict: Dict) {
-  const email = dict.contact.email;
-  const phone = dict.contact.whatsapp;
+  const { bookingUrl, bookingLive } = getDict(locale).contact;
   return {
-    email: !isPlaceholder(email) && email.includes("@") ? email : null,
-    whatsapp: !isPlaceholder(phone) ? phone.replace(/[^\d]/g, "") : null,
+    live: bookingLive,
+    href: bookingLive ? bookingUrl : href(locale, "contact", "rendez-vous"),
   };
 }

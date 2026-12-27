@@ -1,3 +1,4 @@
+import { REACH } from "@/lib/contact";
 import type { Dict } from "./types";
 
 /** Français : langue principale du site (racine /). */
@@ -14,9 +15,8 @@ export const fr: Dict = {
       "Odoo est une marque d'Odoo S.A. jerf & jason n'est pas partenaire officiel d'Odoo et travaille de façon indépendante.",
   },
   contact: {
-    email: "[e-mail de contact]",
-    bookingUrl: "[lien de prise de rendez-vous]",
-    whatsapp: "[numéro WhatsApp]",
+    bookingUrl: "https://calendly.com/jason_kitio/30min",
+    bookingLive: true,
     places: "Douala, Cameroun · Sinzheim, Allemagne",
   },
   a11y: {
@@ -927,7 +927,7 @@ export const fr: Dict = {
           "Licence Professionnelle",
           "Master en Génie Logiciel à l'IUC (en cours)",
         ],
-        languages: "[langues de Jason]",
+        languages: "Français, allemand",
       },
       {
         firstName: "Jerf",
@@ -982,16 +982,14 @@ export const fr: Dict = {
     booking: {
       eyebrow: "Rendez-vous",
       title: { strong: "Choisissez un créneau." },
-      body: "L'appel se fait en visio ou par téléphone, en français ou en allemand.",
+      body: "L'appel se fait en visio, sur Google Meet, en français ou en allemand.",
       pending:
         "La réservation en ligne arrive bientôt. En attendant, écrivez-nous : nous proposons un créneau.",
     },
     channels: {
       eyebrow: "Nous écrire",
-      title: { strong: "Par e-mail ou sur WhatsApp." },
-      emailLabel: "E-mail",
+      title: { strong: "Écrivez directement à l'un de nous." },
       whatsappLabel: "WhatsApp",
-      pending: "Coordonnées à venir",
     },
     prepare: {
       eyebrow: "Pour gagner du temps",
@@ -1028,25 +1026,24 @@ export const fr: Dict = {
     title: "Mentions légales",
     notice:
       "Modèle à faire relire par un professionnel du droit avant la mise en ligne. Les informations entre crochets doivent être complétées.",
-    updated: "Dernière mise à jour : [date]",
+    updated: "Dernière mise à jour : 27 décembre 2026",
     sections: [
       {
         heading: "Éditeur du site",
         body: [
-          "[Raison sociale ou nom de l'entrepreneur], [forme juridique]",
+          "jerf & jason, startup sans statut juridique à ce jour",
           "[Adresse postale complète]",
-          "E-mail : [e-mail de contact]",
+          `Contact : ${REACH}`,
           "Responsables : Kitio Feujio Jerf Brisel et Kitio Kana Max Jason",
         ],
       },
       {
         heading: "Immatriculation",
         body: [
-          "[Numéro d'immatriculation, registre et ville]",
-          "[Numéro de TVA ou d'identification fiscale, s'il existe]",
+          "jerf & jason n'est pas immatriculée à ce jour. Cette page sera mise à jour dès que ce sera fait.",
         ],
       },
-      { heading: "Hébergement", body: ["[Nom et adresse de l'hébergeur]"] },
+      { heading: "Hébergement", body: ["Vercel Inc., États-Unis, vercel.com"] },
       {
         heading: "Marques",
         body: [
@@ -1071,7 +1068,7 @@ export const fr: Dict = {
     title: "Confidentialité",
     notice:
       "Modèle à faire relire par un professionnel du droit avant la mise en ligne, en tenant compte du RGPD et de la loi camerounaise applicable.",
-    updated: "Dernière mise à jour : [date]",
+    updated: "Dernière mise à jour : 27 décembre 2026",
     sections: [
       {
         heading: "1. En bref",
@@ -1082,12 +1079,14 @@ export const fr: Dict = {
       },
       {
         heading: "2. Responsable du traitement",
-        body: ["[Raison sociale], [adresse], [e-mail de contact]"],
+        body: [
+          `Kitio Kana Max Jason et Kitio Feujio Jerf Brisel (jerf & jason), [adresse], ${REACH}`,
+        ],
       },
       {
         heading: "3. Hébergement",
         body: [
-          "Le site est hébergé par [hébergeur]. Lors de chaque visite, l'hébergeur enregistre des journaux techniques (adresse IP, date, page demandée) pour assurer la sécurité du service. [Durée de conservation]",
+          "Le site est hébergé par Vercel Inc. (États-Unis). Lors de chaque visite, l'hébergeur enregistre des journaux techniques (adresse IP, date, page demandée) pour assurer la sécurité du service. Détails : vercel.com/legal/privacy-notice",
         ],
       },
       {
@@ -1099,13 +1098,13 @@ export const fr: Dict = {
       {
         heading: "5. Prise de rendez-vous",
         body: [
-          "La réservation d'un appel passe par [outil de réservation], qui traite votre nom, votre e-mail et le créneau choisi. [Lien vers sa politique de confidentialité]",
+          "La réservation d'un appel passe par Calendly, qui traite votre nom, votre e-mail et le créneau choisi. Sa politique de confidentialité : calendly.com/legal/privacy-notice",
         ],
       },
       {
         heading: "6. Vos droits",
         body: [
-          "Vous pouvez demander l'accès, la correction ou la suppression de vos données, et vous opposer à leur traitement, en écrivant à [e-mail de contact].",
+          `Vous pouvez demander l'accès, la correction ou la suppression de vos données, et vous opposer à leur traitement, en nous écrivant : ${REACH}.`,
           "Vous pouvez aussi saisir l'autorité de protection des données compétente.",
         ],
       },
