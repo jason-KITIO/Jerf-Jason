@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { PageKey } from "@/content/types";
 
 type Props = {
   links: { label: string; href: string; key: PageKey }[];
   current?: PageKey;
+  lang: { code: string; href: string; label: string };
   cta: React.ReactNode;
   openLabel: string;
   closeLabel: string;
@@ -13,9 +14,9 @@ type Props = {
 };
 
 /** Full-screen menu below the lg breakpoint. Escape closes it; focus stays inside while open. */
-export function MobileMenu({ links, cta, current, openLabel, closeLabel, navLabel }: Props) {
+export function MobileMenu({ links, lang, cta, current, openLabel, closeLabel, navLabel }: Props) {
   const [open, setOpen] = useState(false);
-  const panelId = useId();
+  const panelId = "mobile-menu";
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
 
@@ -99,6 +100,14 @@ export function MobileMenu({ links, cta, current, openLabel, closeLabel, navLabe
               </li>
             ))}
           </ul>
+          <a
+            href={lang.href}
+            hrefLang={lang.code}
+            lang={lang.code}
+            className="mt-4 flex min-h-12 w-fit items-center text-lead font-medium text-soft underline underline-offset-4"
+          >
+            {lang.label}
+          </a>
           <div className="mt-auto pt-10">{cta}</div>
         </nav>
       </div>

@@ -1,5 +1,5 @@
 // Builds favicons, app icons, logo files and the Open Graph image from the final logo
-// in ../assets/logo/ (mark-original.svg = orange dot + J, no background).
+// in ../assets/logo/ (Group 6.png redrawn as vector: orange dot + J, no background).
 // Run: node scripts/generate-brand-assets.mjs   (Chrome or Edge needed for the OG image)
 import { execFileSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -22,9 +22,9 @@ const markInner = readFileSync(join(logoDir, "mark.svg"), "utf8").replace(
 );
 // Mark centred on a square; `bg` null keeps it transparent.
 const square = (bg, pad = 0.16) => {
-  const size = 43 / (1 - 2 * pad);
-  const o = (size - 43) / 2;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}">${bg ? `<rect width="${size}" height="${size}" fill="${bg}"/>` : ""}<g transform="translate(${o} ${o + 0.5})">${markInner}</g></svg>`;
+  const size = 35.5 / (1 - 2 * pad);
+  const o = (size - 35.5) / 2;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}">${bg ? `<rect width="${size}" height="${size}" fill="${bg}"/>` : ""}<g transform="translate(${o} ${o + 0.25})">${markInner}</g></svg>`;
 };
 writeFileSync(p("app/icon.svg"), square(null, 0.04));
 const png = (svg, s) => sharp(Buffer.from(svg), { density: 600 }).resize(s, s).png().toBuffer();

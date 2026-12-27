@@ -5,11 +5,11 @@ export function DataFlow({ v }: { v: VisualLabels }) {
   const f = v.flow;
   const box = "rounded-xl border border-line bg-paper px-4 py-4";
   return (
-    <figure className="border-t-2 border-ink pt-6" aria-labelledby="flow-title">
+    <figure aria-labelledby="flow-title">
       <p id="flow-title" className="ui-label">
         {f.title}
       </p>
-      <div className="mt-6 grid items-center gap-3 md:grid-cols-[1fr_auto_1.2fr_auto_1fr]">
+      <div className="mt-6 grid items-center gap-3 md:grid-cols-[1fr_auto_1.2fr_auto_1fr] lg:grid-cols-1 lg:gap-2.5">
         <div className={box}>
           <p className="font-semibold">{f.docs}</p>
           <p className="mt-1 text-small text-muted">{f.docsSub}</p>
@@ -58,7 +58,7 @@ export function DataFlow({ v }: { v: VisualLabels }) {
 function Arrow() {
   return (
     <svg
-      className="mx-auto rotate-90 text-orange md:rotate-0"
+      className="mx-auto rotate-90 text-orange md:rotate-0 lg:rotate-90"
       width="28"
       height="16"
       viewBox="0 0 28 16"

@@ -9,7 +9,7 @@ export const fr: Dict = {
   brand: {
     tagline: "Odoo, sites web et IA locale pour les PME.",
     description:
-      "jerf & jason installe Odoo pour les PME de Douala qui gèrent leurs ventes et leur stock sur Excel et WhatsApp. Ensuite : site web et IA open source installée chez vous.",
+      "jerf & jason installe Odoo pour les PME de Douala qui gèrent leurs ventes et leur stock sur Excel et WhatsApp. Ensuite : site web et IA open source installée chez vous.",
     odooNote:
       "Odoo est une marque d'Odoo S.A. jerf & jason n'est pas partenaire officiel d'Odoo et travaille de façon indépendante.",
   },
@@ -53,6 +53,7 @@ export const fr: Dict = {
   labels: {
     bookCall: "Réserver un appel gratuit",
     bookCallShort: "Réserver un appel",
+    bookCallTiny: "Réserver",
     howWeWork: "Voir comment on travaille",
     learnMore: "En savoir plus",
     priceOnQuote: "Sur devis",
@@ -64,11 +65,71 @@ export const fr: Dict = {
     notFoundBody: "Le lien est peut-être ancien. L'accueil vous mène à tout le reste.",
   },
   visual: {
+    demo: {
+      title: "Essayez : enregistrez une commande",
+      chatTitle: "Messages clients",
+      systemTitle: "Votre boutique dans Odoo",
+      turns: [
+        {
+          from: "Chantier Bonamoussadi",
+          text: "Bonjour, il me faut 20 sacs de ciment.",
+          action: "Enregistrer la commande",
+          reply: "C'est noté : 20 sacs, à livrer.",
+          result: "Stock mis à jour. Le ciment passe sous le seuil : alerte.",
+        },
+        {
+          from: "Menuiserie exemple",
+          text: "40 barres de fer 10 mm, s'il vous plaît.",
+          action: "Enregistrer la commande",
+          reply: "C'est noté : 40 barres.",
+          result: "Commande, stock et ventes du jour sont à jour ensemble.",
+        },
+        {
+          from: "Ets. exemple",
+          text: "Vous avez 15 sacs de ciment ?",
+          action: "Vérifier le stock",
+          reply: "Il en reste 12. Je vous les garde ?",
+          result: "12 sacs disponibles, 15 demandés. Vous le savez avant de promettre.",
+        },
+      ],
+      hint: "Trois messages attendent une réponse.",
+      again: "Rejouer",
+      done: "Trois messages traités, sans aller compter.",
+      unit: ["sacs", "barres", "tôles", "seaux"],
+      threshold: "seuil",
+      lastOrder: "Dernière commande",
+    },
+    pains: {
+      sheet: "Dans le tableau",
+      shelf: "Au magasin",
+      group: "Groupe Commandes",
+      unread: "43 messages non lus",
+      lost: "20 sacs pour demain matin, c'est possible ?",
+      files: ["stock_final.xlsx", "stock_final_v3.xlsx", "stock_BON.xlsx"],
+    },
+    views: {
+      invoice: "Facture",
+      qty: "Qté",
+      total: "Total",
+      from: "Créée depuis la commande",
+      due: "À payer",
+      exportTitle: "Exporter mes données",
+      exportFiles: ["articles.csv", "clients.csv", "commandes.csv", "factures.csv"],
+      exportAction: "Télécharger",
+    },
+    ask: {
+      file: "contrat-fournisseur.pdf",
+      question: "Quel est le délai de paiement ?",
+      answer: "30 jours après réception de la facture.",
+      source: "Source : page 4, article 7",
+      offline: "Sans Internet",
+    },
+    localTime: "heure locale",
     sample: "Exemple · données fictives",
     before: "Avant",
     after: "Après · Odoo",
     fileName: "stock_final_v3.xlsx",
-    chat: "Il reste du ciment ? Le client veut 20 sacs",
+    chat: "Il reste du ciment ? Le client veut 20 sacs",
     chatTime: "09:42",
     alerts: "2 alertes stock",
     salesToday: "Ventes du jour",
@@ -122,16 +183,16 @@ export const fr: Dict = {
     meta: {
       title: "jerf & jason · Odoo pour les PME de Douala",
       description:
-        "Vos ventes et votre stock au même endroit, sans Excel ni WhatsApp. jerf & jason installe Odoo pour les PME de Douala. Appel gratuit de 30 minutes, prix sur devis.",
+        "Vos ventes et votre stock au même endroit, et vos clients gardent WhatsApp. jerf & jason installe Odoo pour les PME de Douala. Appel gratuit de 30 minutes, prix sur devis.",
     },
     hero: {
       eyebrowStrong: "Odoo pour les PME",
       eyebrow: "Douala et Allemagne",
       title: {
         strong: "Vos ventes et votre stock, au même endroit.",
-        muted: "Sans Excel ni WhatsApp.",
+        muted: "Vos clients gardent WhatsApp.",
       },
-      lead: "Nous installons Odoo pour votre PME : commandes, stock et factures dans un seul outil, réglé sur votre façon de travailler.",
+      lead: "Nous installons Odoo pour votre PME : commandes, stock et factures dans un seul outil, réglé sur votre façon de travailler.",
       facts: [
         { value: "30 minutes", label: "appel gratuit, sans engagement" },
         { value: "Sur devis", label: "prix fixé avant de commencer" },
@@ -145,15 +206,15 @@ export const fr: Dict = {
       },
       rows: [
         {
-          quote: "« Il reste combien de sacs ? Attends, je vais compter. »",
+          quote: "« Il reste combien de sacs ? Attends, je vais compter. »",
           body: "Le stock n'est juste que le jour de l'inventaire. Entre deux, on vend ce qu'on n'a plus, ou on rachète ce qu'on a déjà.",
         },
         {
-          quote: "« La commande était dans le groupe WhatsApp, quelqu'un l'a vue ? »",
+          quote: "« La commande était dans le groupe WhatsApp, quelqu'un l'a vue ? »",
           body: "Les commandes arrivent par message, par appel, au comptoir. Une seule oubliée, et c'est un client perdu.",
         },
         {
-          quote: "« Le bon fichier, c'est lequel ? »",
+          quote: "« Le bon fichier, c'est lequel ? »",
           body: "Chaque employé a sa copie du tableau. Les chiffres ne se recoupent pas, et le patron passe ses soirées à vérifier.",
         },
       ],
@@ -164,7 +225,7 @@ export const fr: Dict = {
       steps: [
         {
           title: "Appel gratuit",
-          body: "30 minutes pour comprendre votre activité : ce que vous vendez, d'où viennent les commandes, comment vous suivez le stock.",
+          body: "30 minutes pour comprendre votre activité : ce que vous vendez, d'où viennent les commandes, comment vous suivez le stock.",
         },
         {
           title: "Analyse et devis",
@@ -208,10 +269,10 @@ export const fr: Dict = {
     check: {
       eyebrow: "Test rapide",
       title: {
-        strong: "Odoo est-il fait pour vous ?",
+        strong: "Odoo est-il fait pour vous ?",
         muted: "Cinq questions, une réponse honnête.",
       },
-      intro: "Le résultat peut aussi être : pas maintenant.",
+      intro: "Le résultat peut aussi être : pas maintenant.",
       privacy: "Vos réponses restent dans votre navigateur. Rien n'est envoyé ni enregistré.",
       answers: { yes: "Oui", partly: "En partie", no: "Non" },
       questions: [
@@ -232,26 +293,38 @@ export const fr: Dict = {
         },
         {
           id: "documents",
-          text: "Votre équipe perd du temps à chercher ou relire des documents : contrats, factures, procédures.",
+          text: "Votre équipe perd du temps à chercher ou relire des documents : contrats, factures, procédures.",
           weights: { ki: 2 },
         },
       ],
       readiness: {
         id: "temps",
         text: "Quelqu'un dans l'équipe peut consacrer quelques heures par semaine au projet pendant la mise en place.",
-        note: "Sans personne pour suivre le projet chez vous, même un bon outil reste inutilisé. Mieux vaut commencer quand ce temps existe.",
+        note: "Prévoyez dès le départ qui suivra le projet chez vous. Si ce temps manque, mieux vaut commencer plus tard.",
       },
-      submit: "Voir le résultat",
       restart: "Recommencer",
-      unanswered: "Répondez aux cinq questions pour voir le résultat.",
+      back: "Question précédente",
+      partialNote:
+        "Vos réponses sont nuancées. Un appel suffit pour savoir si le projet en vaut la peine.",
+      laterLabel: "Le jour venu, commencez par :",
       resultHeading: "Notre avis",
-      alsoLabel: "À regarder aussi :",
+      alsoLabel: "À regarder aussi :",
       booking: "Réserver un appel gratuit",
       results: {
         odoo: {
           title: "Odoo vous fera gagner du temps.",
-          body: "Vos réponses décrivent exactement le cas pour lequel nous installons Odoo : ventes et stock suivis à la main. On commence par là.",
+          body: "Vos réponses décrivent exactement le cas pour lequel nous installons Odoo : ventes et stock suivis à la main. On commence par là.",
           link: { label: "Voir l'offre Odoo", page: "odoo" },
+        },
+        odooLight: {
+          title: "Odoo peut vous aider, à vérifier ensemble.",
+          body: "Une partie de votre suivi se fait à la main, mais pas tout. Montrez-nous comment vous travaillez : nous vous dirons si le changement vaut l'effort.",
+          link: { label: "Voir l'offre Odoo", page: "odoo" },
+        },
+        later: {
+          title: "Pas maintenant.",
+          body: "Vous avez un vrai besoin, mais personne pour suivre le projet chez vous. Même un bon outil resterait inutilisé. Revenez quand quelqu'un pourra y passer quelques heures par semaine.",
+          link: { label: "Lire comment on travaille", page: "about" },
         },
         web: {
           title: "Commencez par un site clair.",
@@ -298,32 +371,64 @@ export const fr: Dict = {
       body: "Jason s'occupe d'Odoo, du développement et du design, et rencontre les clients à Douala. Jerf s'occupe de l'IA locale et de la sécurité depuis l'Allemagne. Pas de commercial entre vous et ceux qui font le travail.",
       link: { label: "Découvrir nos parcours", page: "about" },
     },
+    protect: {
+      eyebrow: "Vos garanties",
+      title: { strong: "Nous débutons : voici ce qui vous protège." },
+      items: [
+        {
+          title: "Un prix écrit avant de commencer",
+          body: "Le devis dit ce qui est inclus et ce qui ne l'est pas. Rien ne démarre sans votre accord.",
+        },
+        {
+          title: "Vos données restent à vous",
+          body: "Articles, clients, commandes et factures peuvent être exportés à tout moment.",
+        },
+        {
+          title: "Vous pouvez nous quitter",
+          body: "Odoo est un logiciel connu et open source. Un autre prestataire peut reprendre la suite.",
+        },
+        {
+          title: "Quelqu'un sur place",
+          body: "Jason vit à Douala et rencontre les clients. Celui qui vous répond est celui qui fait le travail.",
+        },
+      ],
+    },
     faq: {
       eyebrow: "Questions fréquentes",
       title: { strong: "Ce qu'on nous demande avant de commencer." },
       items: [
         {
-          question: "Combien coûte une installation d'Odoo ?",
+          question: "Combien coûte une installation d'Odoo ?",
           answer:
-            "Le prix dépend du nombre d'utilisateurs, des modules et de la reprise de vos données. Après l'appel gratuit et l'analyse, vous recevez un devis écrit et fixe avant tout travail.",
+            "Le prix dépend du nombre d'utilisateurs, des modules et de la reprise de vos données. Plusieurs magasins, beaucoup d'articles à nettoyer ou une demande sur mesure le font monter. Commencer par les ventes et le stock seulement le fait baisser. Après l'appel gratuit et l'analyse, vous recevez un devis écrit et fixe.",
         },
         {
-          question: "Odoo est-il gratuit ?",
+          question: "Odoo est-il gratuit ?",
           answer:
             "La version Community d'Odoo est open source et sans licence. La version Enterprise est payante, par utilisateur, et facturée par Odoo S.A. Nous vous conseillons celle qui suffit à votre besoin.",
         },
         {
-          question: "Faut-il une bonne connexion Internet ?",
+          question: "Faut-il une bonne connexion Internet ?",
           answer:
             "Odoo fonctionne dans le navigateur. Il peut être hébergé en ligne ou sur un serveur dans vos locaux, utilisable même quand Internet coupe. Nous choisissons ensemble selon votre situation. [confirm]",
         },
         {
-          question: "Que deviennent nos fichiers Excel actuels ?",
+          question: "WhatsApp est-il relié à Odoo ?",
           answer:
-            "Ils sont repris dans Odoo : articles, clients, prix et stock de départ. Vous ne repartez pas de zéro.",
+            "Pas automatiquement dans une installation de base : quelqu'un lit le message et saisit la commande, une seule fois. Vos clients ne changent rien. Odoo Enterprise propose un module WhatsApp, payant, si le volume le justifie.",
         },
         {
-          question: "Êtes-vous partenaire officiel d'Odoo ?",
+          question: "Que se passe-t-il pendant une coupure de courant ?",
+          answer:
+            "Si Odoo est hébergé en ligne, vos données ne sont pas touchées : vous continuez sur un téléphone ou un ordinateur portable avec les données mobiles. S'il est sur un serveur dans vos locaux, il faut un onduleur, et le serveur s'arrête quand la batterie est vide.",
+        },
+        {
+          question: "Que deviennent nos fichiers Excel actuels ?",
+          answer:
+            "Ils sont repris dans Odoo : articles, clients, prix et stock de départ. Vous ne repartez pas de zéro.",
+        },
+        {
+          question: "Êtes-vous partenaire officiel d'Odoo ?",
           answer:
             "Non. Nous travaillons de façon indépendante avec le logiciel open source Odoo. Nous le disons clairement pour que vous choisissiez en connaissance de cause.",
         },
@@ -374,7 +479,7 @@ export const fr: Dict = {
       items: [
         {
           title: "Ventes",
-          body: "Devis, commandes et prix par client. Chaque commande garde sa source : WhatsApp, téléphone ou comptoir.",
+          body: "Devis, commandes et prix par client. Chaque commande garde sa source : WhatsApp, téléphone ou comptoir.",
         },
         {
           title: "Stock",
@@ -390,7 +495,7 @@ export const fr: Dict = {
         },
         {
           title: "Point de vente",
-          body: "Si vous avez un comptoir : une caisse reliée au même stock. En option.",
+          body: "Si vous avez un comptoir : une caisse reliée au même stock. En option.",
         },
       ],
     },
@@ -464,24 +569,24 @@ export const fr: Dict = {
       title: { strong: "Questions sur Odoo." },
       items: [
         {
-          question: "Combien de temps dure la mise en place ?",
+          question: "Combien de temps dure la mise en place ?",
           answer:
             "Cela dépend du nombre d'articles, de magasins et d'utilisateurs. La durée est écrite dans le devis, après l'analyse. [confirm]",
         },
         {
-          question: "Peut-on l'utiliser sur téléphone ?",
+          question: "Peut-on l'utiliser sur téléphone ?",
           answer:
             "Oui. Odoo s'ouvre dans le navigateur du téléphone. La version Enterprise propose aussi une application mobile.",
         },
         {
-          question: "Et si nous avons plusieurs magasins ?",
+          question: "Et si nous avons plusieurs magasins ?",
           answer:
             "Odoo gère plusieurs entrepôts. Chaque magasin voit son stock, et les transferts sont suivis.",
         },
         {
-          question: "Que se passe-t-il si nous arrêtons de travailler avec vous ?",
+          question: "Que se passe-t-il si nous arrêtons de travailler avec vous ?",
           answer:
-            "Vos données restent les vôtres et peuvent être exportées. Odoo est un logiciel connu : un autre prestataire peut reprendre.",
+            "Vos données restent les vôtres et peuvent être exportées. Odoo est un logiciel connu : un autre prestataire peut reprendre.",
         },
       ],
     },
@@ -498,7 +603,7 @@ export const fr: Dict = {
     meta: {
       title: "Sites web pour PME",
       description:
-        "Un site clair pour votre PME : vos produits, votre adresse, vos horaires et un bouton WhatsApp. Rapide même avec une connexion faible. Prix sur devis.",
+        "Un site clair pour votre PME : vos produits, votre adresse, vos horaires et un bouton WhatsApp. Rapide même avec une connexion faible. Prix sur devis.",
     },
     serviceType: "Création de sites web",
     hero: {
@@ -543,7 +648,7 @@ export const fr: Dict = {
         },
         {
           title: "Rapide",
-          body: "Pages légères, images optimisées : le site s'ouvre même avec une connexion faible.",
+          body: "Pages légères, images optimisées : le site s'ouvre même avec une connexion faible.",
         },
         {
           title: "WhatsApp et Google Maps",
@@ -587,7 +692,7 @@ export const fr: Dict = {
       eyebrow: "Pour être honnêtes",
       title: { strong: "Ce n'est pas pour vous si…" },
       items: [
-        "Vous voulez une grande boutique en ligne avec paiement et livraison : c'est un autre projet.",
+        "Vous voulez une grande boutique en ligne avec paiement et livraison : c'est un autre projet.",
         "Vous n'avez pas encore d'offre claire à présenter.",
       ],
     },
@@ -596,22 +701,22 @@ export const fr: Dict = {
       title: { strong: "Questions sur les sites." },
       items: [
         {
-          question: "Pourrons-nous modifier le site nous-mêmes ?",
+          question: "Pourrons-nous modifier le site nous-mêmes ?",
           answer:
-            "Oui pour les textes simples : horaires, produits, coordonnées. Nous vous montrons comment faire à la mise en ligne.",
+            "Oui pour les textes simples : horaires, produits, coordonnées. Nous vous montrons comment faire à la mise en ligne.",
         },
         {
-          question: "Le site peut-il être relié à Odoo ?",
+          question: "Le site peut-il être relié à Odoo ?",
           answer:
             "Oui. Odoo a son propre module de site web, utile si vous voulez afficher vos produits et votre stock en ligne.",
         },
         {
-          question: "Faites-vous aussi les réseaux sociaux ?",
+          question: "Faites-vous aussi les réseaux sociaux ?",
           answer:
             "Non. Nous faisons le site, le référencement local et la fiche Google. La gestion des réseaux sociaux n'est pas notre métier.",
         },
         {
-          question: "En quelles langues ?",
+          question: "En quelles langues ?",
           answer: "En français ou en allemand, selon vos clients. En anglais aussi [confirm].",
         },
       ],
@@ -648,7 +753,7 @@ export const fr: Dict = {
       rows: [
         {
           title: "Données confidentielles",
-          body: "Prix, clients, contrats : beaucoup de PME hésitent, à raison, à envoyer ça à un service étranger.",
+          body: "Prix, clients, contrats : beaucoup de PME hésitent, à raison, à envoyer ça à un service étranger.",
         },
         {
           title: "Abonnements par personne",
@@ -668,11 +773,11 @@ export const fr: Dict = {
       items: [
         {
           title: "Résumer",
-          body: "Un contrat, un rapport, un long échange : l'essentiel en quelques lignes.",
+          body: "Un contrat, un rapport, un long échange : l'essentiel en quelques lignes.",
         },
         {
           title: "Retrouver",
-          body: "« Quel est le délai de paiement avec ce fournisseur ? » La réponse, avec le document source.",
+          body: "« Quel est le délai de paiement avec ce fournisseur ? » La réponse, avec le document source.",
         },
         {
           title: "Extraire",
@@ -738,8 +843,8 @@ export const fr: Dict = {
       title: { strong: "Ce n'est pas pour vous si…" },
       items: [
         "Vous attendez d'une IA des décisions sans vérification.",
-        "Vos documents ne sont pas encore numérisés : commencez par là.",
-        "Vos ventes et votre stock ne sont pas encore en ordre : Odoo passe avant.",
+        "Vos documents ne sont pas encore numérisés : commencez par là.",
+        "Vos ventes et votre stock ne sont pas encore en ordre : Odoo passe avant.",
       ],
     },
     faq: {
@@ -747,22 +852,22 @@ export const fr: Dict = {
       title: { strong: "Questions sur l'IA locale." },
       items: [
         {
-          question: "Quels modèles utilisez-vous ?",
+          question: "Quels modèles utilisez-vous ?",
           answer:
             "Des modèles open source dont la licence permet l'usage commercial. Le choix dépend de vos documents et de votre matériel.",
         },
         {
-          question: "L'IA comprend-elle le français ?",
+          question: "L'IA comprend-elle le français ?",
           answer:
             "Oui. Les modèles open source récents gèrent le français et l'anglais. Le test sur vos documents le vérifie.",
         },
         {
-          question: "Nos données servent-elles à entraîner le modèle ?",
+          question: "Nos données servent-elles à entraîner le modèle ?",
           answer:
             "Non. Le modèle tourne chez vous, sans connexion à un service extérieur. Vos documents ne partent nulle part.",
         },
         {
-          question: "Est-ce lié à Odoo ?",
+          question: "Est-ce lié à Odoo ?",
           answer:
             "Non, c'est indépendant. Mais une IA locale peut lire des documents exportés d'Odoo, comme des factures.",
         },
@@ -770,7 +875,7 @@ export const fr: Dict = {
     },
     cta: {
       title: {
-        strong: "Vous avez une tâche répétitive sur des documents ?",
+        strong: "Vous avez une tâche répétitive sur des documents ?",
         muted: "Testons sur un échantillon.",
       },
       body: "30 minutes, gratuit, sans engagement.",
@@ -781,7 +886,7 @@ export const fr: Dict = {
     meta: {
       title: "À propos",
       description:
-        "jerf & jason : deux cofondateurs, Jason à Douala pour Odoo et le web, Jerf en Allemagne pour l'IA locale et la sécurité. Une agence jeune, sans intermédiaire.",
+        "jerf & jason : deux cofondateurs, Jason à Douala pour Odoo et le web, Jerf en Allemagne pour l'IA locale et la sécurité. Une agence jeune, sans intermédiaire.",
     },
     hero: {
       eyebrow: "À propos",
@@ -789,7 +894,7 @@ export const fr: Dict = {
         strong: "Une agence jeune, entre Douala et l'Allemagne.",
         muted: "Deux personnes, pas d'intermédiaire.",
       },
-      lead: "jerf & jason réunit deux cofondateurs aux compétences complémentaires : Odoo et le web d'un côté, l'IA et la sécurité de l'autre.",
+      lead: "jerf & jason réunit deux cofondateurs aux compétences complémentaires : Odoo et le web d'un côté, l'IA et la sécurité de l'autre.",
     },
     why: {
       eyebrow: "Pourquoi l'agence",
@@ -831,10 +936,11 @@ export const fr: Dict = {
         role: "Cofondateur · IA locale et cybersécurité",
         focus: ["IA locale", "Cybersécurité", "Contacts en Allemagne"],
         bio: [
-          "Né à Bafou, au Cameroun, Jerf vit aujourd'hui à Sinzheim, en Allemagne. Après un bac scientifique (série D) en 2024 et un an de chimie à l'Université de Douala, il s'est tourné vers l'informatique, surtout la cybersécurité et l'IA.",
-          "Il a monté une démonstration d'attaque DDoS sur des machines virtuelles isolées. Ancien enseignant d'allemand à Douala, il a préparé environ 50 personnes aux examens B1/B2.",
+          "Jerf installe l'IA sur votre propre machine : il choisit avec vous un modèle open source, le teste sur vos documents et montre à votre équipe comment vérifier une réponse. Il s'occupe aussi de la sécurité.",
+          "Né à Bafou, il vit à Sinzheim, en Allemagne. Après un bac scientifique et un an de chimie à l'Université de Douala, il est passé à l'informatique, surtout la cybersécurité et l'IA.",
+          "Avant cela, il a enseigné l'allemand à Douala et préparé environ 50 personnes aux examens B1/B2.",
         ],
-        credentials: ["Certificat Google « Cybersecurity Foundations »", "Allemand C1 (DSH-2)"],
+        credentials: ["Certificat Google « Cybersecurity Foundations »", "Allemand C1 (DSH-2)"],
         languages: "Français (langue maternelle), allemand (C1)",
       },
     ],
@@ -853,7 +959,7 @@ export const fr: Dict = {
         { title: "Deux personnes", body: "Celui qui vous répond est celui qui fait le travail." },
         {
           title: "Open source d'abord",
-          body: "Odoo Community et des modèles d'IA open source quand ils suffisent : moins de licences, plus de liberté.",
+          body: "Odoo Community et des modèles d'IA open source quand ils suffisent : moins de licences, plus de liberté.",
         },
       ],
     },
@@ -878,7 +984,7 @@ export const fr: Dict = {
       title: { strong: "Choisissez un créneau." },
       body: "L'appel se fait en visio ou par téléphone, en français ou en allemand.",
       pending:
-        "La réservation en ligne arrive bientôt. En attendant, écrivez-nous : nous proposons un créneau.",
+        "La réservation en ligne arrive bientôt. En attendant, écrivez-nous : nous proposons un créneau.",
     },
     channels: {
       eyebrow: "Nous écrire",
@@ -893,7 +999,7 @@ export const fr: Dict = {
       items: [
         "Votre fichier de stock ou de ventes actuel, même en désordre",
         "Le nombre de personnes qui vendent ou gèrent le stock",
-        "Comment arrivent vos commandes : WhatsApp, téléphone, comptoir",
+        "Comment arrivent vos commandes : WhatsApp, téléphone, comptoir",
         "Ce qui vous fait perdre le plus de temps aujourd'hui",
       ],
     },
@@ -922,15 +1028,15 @@ export const fr: Dict = {
     title: "Mentions légales",
     notice:
       "Modèle à faire relire par un professionnel du droit avant la mise en ligne. Les informations entre crochets doivent être complétées.",
-    updated: "Dernière mise à jour : [date]",
+    updated: "Dernière mise à jour : [date]",
     sections: [
       {
         heading: "Éditeur du site",
         body: [
           "[Raison sociale ou nom de l'entrepreneur], [forme juridique]",
           "[Adresse postale complète]",
-          "E-mail : [e-mail de contact]",
-          "Responsables : Kitio Feujio Jerf Brisel et Kitio Kana Max Jason",
+          "E-mail : [e-mail de contact]",
+          "Responsables : Kitio Feujio Jerf Brisel et Kitio Kana Max Jason",
         ],
       },
       {
@@ -965,13 +1071,13 @@ export const fr: Dict = {
     title: "Confidentialité",
     notice:
       "Modèle à faire relire par un professionnel du droit avant la mise en ligne, en tenant compte du RGPD et de la loi camerounaise applicable.",
-    updated: "Dernière mise à jour : [date]",
+    updated: "Dernière mise à jour : [date]",
     sections: [
       {
         heading: "1. En bref",
         body: [
           "Ce site ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne charge aucun script de tiers.",
-          "Le test « Odoo est-il fait pour vous ? » fonctionne entièrement dans votre navigateur. Vos réponses ne sont ni envoyées ni enregistrées.",
+          "Le test « Odoo est-il fait pour vous ? » fonctionne entièrement dans votre navigateur. Vos réponses ne sont ni envoyées ni enregistrées.",
         ],
       },
       {

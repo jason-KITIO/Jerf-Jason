@@ -25,7 +25,8 @@ Site vitrine multipage, français (racine) et allemand complet (/de/). Mode : Pe
 
 ## Marque
 
-- Logo final : point orange + J noir, sans fond (`../assets/logo/`).
+- Logo final (26/12/2026, `Group 6.png`) : point orange niché dans le J noir, sans fond (`../assets/logo/`). L'ancien est dans `../assets/logo/ancien-2026-12/`.
+- Signature du site : aplats orange avec le symbole recadré en grand (`.stage`, `.cta`), démo jouable en haut de l'accueil (`LiveDemo`, données fictives marquées).
 - Couleurs : noir, blanc, orange #F26B21 (seul accent). Gris chauds dérivés.
 - Typo : Inter Tight. Références choisies par l'utilisateur : linear.app, stripe.com, vercel.com.
 - Ressenti : clair, sérieux, proche. Interdits : photos de banque d'images, poignées de main, pages surchargées d'animations.

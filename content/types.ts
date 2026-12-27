@@ -43,17 +43,50 @@ export type SelfCheckContent = SectionHead & {
   answers: { yes: string; partly: string; no: string };
   questions: CheckQuestion[];
   readiness: { id: string; text: string; note: string };
-  submit: string;
   restart: string;
-  unanswered: string;
+  back: string;
+  partialNote: string;
+  laterLabel: string;
   resultHeading: string;
   alsoLabel: string;
   booking: string;
-  results: Record<ServiceId | "none", CheckResult>;
+  results: Record<ServiceId | "odooLight" | "later" | "none", CheckResult>;
 };
 
 /** Labels inside the illustrations. Every illustration says it shows sample data. */
 export type VisualLabels = {
+  demo: {
+    title: string;
+    chatTitle: string;
+    systemTitle: string;
+    turns: { from: string; text: string; action: string; reply: string; result: string }[];
+    hint: string;
+    again: string;
+    done: string;
+    unit: string[];
+    threshold: string;
+    lastOrder: string;
+  };
+  pains: {
+    sheet: string;
+    shelf: string;
+    group: string;
+    unread: string;
+    lost: string;
+    files: string[];
+  };
+  views: {
+    invoice: string;
+    qty: string;
+    total: string;
+    from: string;
+    due: string;
+    exportTitle: string;
+    exportFiles: string[];
+    exportAction: string;
+  };
+  ask: { file: string; question: string; answer: string; source: string; offline: string };
+  localTime: string;
   sample: string;
   before: string;
   after: string;
@@ -180,6 +213,7 @@ export type Dict = {
   labels: {
     bookCall: string;
     bookCallShort: string;
+    bookCallTiny: string;
     howWeWork: string;
     learnMore: string;
     priceOnQuote: string;
@@ -206,6 +240,7 @@ export type Dict = {
     check: SelfCheckContent;
     next: SectionHead & { items: (Row & { link: PageLink })[] };
     team: SectionHead & { body: string; link: PageLink };
+    protect: SectionHead & { items: Row[] };
     faq: SectionHead & { items: Faq[] };
   };
   odoo: ServicePage;

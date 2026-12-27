@@ -7,9 +7,11 @@ import { FaqList } from "../FaqList";
 import { Head, Heading } from "../Heading";
 import { JsonLd } from "../JsonLd";
 import { Rich } from "../Rich";
+import { AskDoc } from "../visuals/AskDoc";
 import { DataFlow } from "../visuals/DataFlow";
 import { OdooScreen } from "../visuals/OdooScreen";
 import { PhoneSite } from "../visuals/PhoneSite";
+import { Mark } from "../visuals/Shape";
 
 type Key = "odoo" | "web" | "ki";
 
@@ -26,13 +28,18 @@ export function ServiceView({ locale, page }: { locale: Locale; page: Key }) {
     ) : page === "web" ? (
       <PhoneSite v={d.visual} />
     ) : (
-      <DataFlow v={d.visual} />
+      <div className="grid items-center gap-4 lg:grid-cols-[1fr_24rem]">
+        <div className="ui-card p-5 sm:p-7">
+          <DataFlow v={d.visual} />
+        </div>
+        <AskDoc v={d.visual} />
+      </div>
     );
 
   return (
     <Page locale={locale} page={page} cta={s.cta}>
       {/* Hero */}
-      <section className="pt-16 pb-20 lg:pt-24 lg:pb-28">
+      <section className="pt-12 pb-20 lg:pt-16 lg:pb-28">
         <div className={`wrap grid gap-14 ${side ? "items-center lg:grid-cols-12 lg:gap-10" : ""}`}>
           <div className={side ? "lg:col-span-7" : "max-w-[52rem]"} data-enter>
             <p className="eyebrow">{s.hero.eyebrow}</p>
@@ -45,7 +52,15 @@ export function ServiceView({ locale, page }: { locale: Locale; page: Key }) {
               </span>
             </div>
           </div>
-          <div className={side ? "lg:col-span-5" : ""} data-enter="2">
+          <div
+            className={`stage ${side ? "px-6 pt-8 lg:col-span-5" : "p-3 sm:p-8 lg:p-12"} ${page === "ki" ? "stage-night" : ""}`}
+            data-enter="2"
+          >
+            <Mark
+              j={page === "ki" ? "#1C1C1B" : "#D9540F"}
+              dot={page === "ki" ? "#F26B21" : "#F88A4B"}
+              className="stage-mark"
+            />
             {visual}
           </div>
         </div>
@@ -72,7 +87,7 @@ export function ServiceView({ locale, page }: { locale: Locale; page: Key }) {
       </section>
 
       {/* Process */}
-      <section className="band">
+      <section className="band on-night">
         <div className="wrap">
           <Head head={s.process} />
           <div className="mt-14">
@@ -97,7 +112,7 @@ export function ServiceView({ locale, page }: { locale: Locale; page: Key }) {
       {/* Price and not-a-fit */}
       <section className="band">
         <div className="wrap grid gap-14 lg:grid-cols-12 lg:gap-10">
-          <div className="ui-card p-7 sm:p-10 lg:col-span-7">
+          <div className="ui-card p-5 min-[22rem]:p-7 sm:p-10 lg:col-span-7">
             <p className="eyebrow">{s.price.eyebrow}</p>
             <Heading text={s.price.title} className="mt-5 text-h2 font-[620]" />
             <p className="mt-5 text-soft">{s.price.body}</p>

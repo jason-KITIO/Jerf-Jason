@@ -5,7 +5,7 @@ export function PhoneSite({ v }: { v: VisualLabels }) {
   const s = v.site;
   return (
     <figure className="relative mx-auto w-full max-w-[22rem]" aria-label={v.sample}>
-      <figcaption className="ui-tag mb-3 text-right">{v.sample}</figcaption>
+      <figcaption className="ui-tag sr-only">{v.sample}</figcaption>
       <div className="ui-lift rounded-[2.25rem] border border-line bg-ink p-2.5" aria-hidden="true">
         <div className="overflow-hidden rounded-[1.75rem] bg-paper">
           <div className="flex items-center justify-between border-b border-line px-5 py-3.5">

@@ -5,6 +5,7 @@ import { BookingButton } from "../BookingButton";
 import { Head, Heading } from "../Heading";
 import { Rich } from "../Rich";
 import { Portrait } from "../visuals/Portrait";
+import { Mark } from "../visuals/Shape";
 
 export function AboutView({ locale }: { locale: Locale }) {
   const d = getDict(locale);
@@ -12,12 +13,18 @@ export function AboutView({ locale }: { locale: Locale }) {
   const tag = d.a11y.confirmTag;
   return (
     <Page locale={locale} page="about">
-      <section className="pt-16 pb-20 lg:pt-24 lg:pb-28">
-        <div className="wrap max-w-[77.5rem]">
-          <div className="max-w-[52rem]" data-enter>
+      <section className="pt-12 pb-20 lg:pt-16 lg:pb-28">
+        <div className="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-7" data-enter>
             <p className="eyebrow">{a.hero.eyebrow}</p>
             <Heading as="h1" text={a.hero.title} className="mt-7 text-display font-[650]" />
             <p className="mt-7 max-w-[40rem] text-lead text-soft">{a.hero.lead}</p>
+          </div>
+          <div
+            className="stage hidden aspect-[5/4] place-items-center lg:col-span-5 lg:grid"
+            data-enter="2"
+          >
+            <Mark dot="#F4F0E8" className="w-[58%]" />
           </div>
         </div>
       </section>
@@ -42,7 +49,13 @@ export function AboutView({ locale }: { locale: Locale }) {
             {a.founders.map((f) => (
               <article key={f.fullName} className="grid gap-10 lg:grid-cols-12 lg:gap-10">
                 <div className="max-w-[22rem] lg:col-span-4">
-                  <Portrait name={f.firstName} soon={d.labels.photoSoon} src={f.photo} />
+                  <Portrait
+                    name={f.firstName}
+                    place={f.place}
+                    timeLabel={d.visual.localTime}
+                    soon={d.labels.photoSoon}
+                    src={f.photo}
+                  />
                 </div>
                 <div className="lg:col-span-7 lg:col-start-6">
                   <p className="text-small text-muted">{f.place}</p>

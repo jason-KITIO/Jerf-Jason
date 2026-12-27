@@ -4,6 +4,7 @@ import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { Check, Minus } from "./Icons";
 import { Rich } from "./Rich";
+import { Mark } from "./visuals/Shape";
 
 /** Skip link, header, framed main and footer: the shell of every page. */
 export function Page({
@@ -59,7 +60,7 @@ export function Steps({ steps, confirmTag }: { steps: Step[]; confirmTag: string
   return (
     <ol className={`grid gap-x-8 gap-y-10 sm:grid-cols-2 ${cols}`}>
       {steps.map((s, i) => (
-        <li key={s.title} className="border-t-2 border-ink pt-5">
+        <li key={s.title} className="step">
           <span className="text-small font-semibold text-orange-text tabular-nums">
             {String(i + 1).padStart(2, "0")}
           </span>
@@ -99,18 +100,27 @@ export function TickList({
   );
 }
 
-/** Feature list in two or three columns, title over text, a hairline above each. */
+/** Feature cells in one ruled grid. When the last row is short, the brand shape closes it. */
 export function Features({ items, confirmTag }: { items: Row[]; confirmTag: string }) {
+  const cols = items.length === 4 ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3";
+  const short = items.length === 5;
   return (
-    <div className="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+    <div
+      className={`grid gap-px overflow-hidden rounded-[14px] border border-line bg-line ${cols}`}
+    >
       {items.map((it) => (
-        <div key={it.title} className="border-t border-line pt-5">
-          <h3 className="text-lead font-semibold">{it.title}</h3>
-          <p className="mt-2 text-soft">
+        <div key={it.title} className="bg-paper p-7 sm:p-8 lg:min-h-52">
+          <h3 className="text-h3 font-semibold">{it.title}</h3>
+          <p className="mt-3 text-soft">
             <Rich text={it.body} confirmTag={confirmTag} />
           </p>
         </div>
       ))}
+      {short ? (
+        <div className="relative hidden min-h-52 overflow-hidden bg-orange sm:block">
+          <Mark dot="#F4F0E8" className="absolute top-8 left-8 w-[70%]" />
+        </div>
+      ) : null}
     </div>
   );
 }

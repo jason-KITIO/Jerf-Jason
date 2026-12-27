@@ -1,9 +1,24 @@
+import { Clock } from "./Clock";
+import { Mark } from "./Shape";
+
 /**
- * Founder photo slot. Until the photo arrives it reads as a typographic card:
- * the first name set large on cream, the brand mark, and a quiet "photo to come" line.
- * To add the photo: put it in public/team/<name>.jpg and pass `src`.
+ * Founder photo slot. Until the photo arrives it is a brand card: the mark cropped large,
+ * the first name, the city and its local time.
+ * To add the photo: put it in public/team/<name>.jpg and set `photo` in the content files.
  */
-export function Portrait({ name, soon, src }: { name: string; soon: string; src?: string }) {
+export function Portrait({
+  name,
+  place,
+  soon,
+  timeLabel,
+  src,
+}: {
+  name: string;
+  place: string;
+  soon: string;
+  timeLabel: string;
+  src?: string;
+}) {
   if (src) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
@@ -17,24 +32,27 @@ export function Portrait({ name, soon, src }: { name: string; soon: string; src?
       />
     );
   }
+  const douala = place.startsWith("Douala");
   return (
     <div
-      className="portrait flex flex-col justify-between p-6"
-      role="img"
-      aria-label={`${name} · ${soon}`}
+      className={`portrait flex flex-col justify-between p-4 sm:p-6 ${douala ? "bg-orange text-ink" : "bg-ink text-cream"}`}
     >
-      <svg width="34" height="33" viewBox="0 0 43 42" aria-hidden="true">
-        <circle cx="7.3" cy="7.3" r="7.3" fill="#F26B21" />
-        <path
-          d="M42.5 16.1a25.8 25.8 0 0 1-25.8 25.8H9.5a2 2 0 0 1-2-2v-9.2a2 2 0 0 1 2-2h7.2a12.6 12.6 0 0 0 12.6-12.6V8.9a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2Z"
-          fill="#0F0F0F"
-        />
-      </svg>
-      <div aria-hidden="true">
-        <p className="text-[clamp(3rem,2rem+4vw,4.5rem)] leading-none font-[650] tracking-[-0.045em] text-[#8f8b83]">
+      <p className="relative flex justify-between gap-2 text-small font-medium">
+        <span>{place.split(",")[0]}</span>
+        <Clock zone={douala ? "Africa/Douala" : "Europe/Berlin"} label={timeLabel} />
+      </p>
+      <Mark
+        j={douala ? "#0F0F0F" : "#F4F0E8"}
+        dot={douala ? "#F4F0E8" : "#F26B21"}
+        className="mx-auto w-[62%]"
+      />
+      <div className="relative">
+        <p
+          className={`w-fit text-[clamp(1.75rem,1.2rem+2vw,2.75rem)] leading-none font-[650] tracking-[-0.04em] ${douala ? "text-ink" : "text-cream"}`}
+        >
           {name.toLowerCase()}
         </p>
-        <p className="mt-3 text-tiny text-muted">{soon}</p>
+        <p className="mt-2 w-fit text-tiny">{soon}</p>
       </div>
     </div>
   );

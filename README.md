@@ -76,3 +76,9 @@ Next 16, en export statique, écrit certains fichiers de navigation sous `__next
 - **Domaine** : `NEXT_PUBLIC_SITE_URL`.
 
 La liste exacte, fichier par fichier : `npm run check:placeholders`.
+
+## Vérifier vite
+
+- `sh scripts/check.sh` : format, types, lint et build (à utiliser sous Windows : `npx` échoue à cause du « & » du dossier).
+- `node scripts/smoke.mjs` : clique dans la démo et les onglets, FR et DE, à 1280 et 360 px (le site doit tourner sur le port 4173).
+- Version précédente du site : `../site-next-v3/`.

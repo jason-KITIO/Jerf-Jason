@@ -11,8 +11,8 @@ export function Logo({
     <img
       src={light ? "/brand/logo-light.svg" : "/brand/logo.svg"}
       alt=""
-      width={265}
-      height={100}
+      width={260}
+      height={67}
       className={className}
     />
   );

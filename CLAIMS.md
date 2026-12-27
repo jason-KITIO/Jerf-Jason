@@ -67,6 +67,16 @@ Statuts :
 | Une machine locale demande du matériel adapté, s'arrête avec le courant, onduleur conseillé           | Général         |
 | Une IA peut se tromper, la décision reste humaine                                                     | Général         |
 
+## Ajouts du 26/12/2026
+
+| Affirmation                                                                                          | Statut                    |
+| ---------------------------------------------------------------------------------------------------- | ------------------------- |
+| Dans une installation de base, WhatsApp n'est pas relié à Odoo ; module WhatsApp dans Enterprise     | Odoo                      |
+| Odoo hébergé en ligne : une coupure de courant locale ne touche pas les données                      | Général                   |
+| Serveur sur place : onduleur nécessaire, arrêt quand la batterie est vide                            | Général                   |
+| Plusieurs magasins, articles à nettoyer, sur-mesure font monter le prix                              | Offre, à valider par vous |
+| « Nous débutons » et les quatre protections (devis écrit, export, reprise possible, Jason sur place) | Repris du site, à valider |
+
 ## Illustrations
 
 Tous les écrans (tableau Excel, message WhatsApp, écran de ventes, site sur téléphone) sont des **exemples avec des données fictives**, marqués comme tels sur chaque illustration et dans les mentions légales. « Quincaillerie exemple », « Ets. exemple », les montants (842 000 F), les numéros de commande et les quantités sont inventés pour l'exemple et ne représentent aucun client.

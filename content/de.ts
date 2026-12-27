@@ -56,9 +56,10 @@ export const de: Dict = {
   labels: {
     bookCall: "Kostenloses Gespräch buchen",
     bookCallShort: "Gespräch buchen",
+    bookCallTiny: "Termin",
     howWeWork: "So arbeiten wir",
     learnMore: "Mehr erfahren",
-    priceOnQuote: "Auf Angebot",
+    priceOnQuote: "Festpreis nach Analyse",
     writeEmail: "E-Mail schreiben",
     writeWhatsapp: "Auf WhatsApp schreiben",
     photoSoon: "Foto folgt",
@@ -68,6 +69,66 @@ export const de: Dict = {
       "Vielleicht ist der Link veraltet. Von der Startseite aus finden Sie alles Weitere.",
   },
   visual: {
+    demo: {
+      title: "Probieren Sie es aus: Auftrag erfassen",
+      chatTitle: "Kundennachrichten",
+      systemTitle: "Ihr Laden in Odoo",
+      turns: [
+        {
+          from: "Baustelle Bonamoussadi",
+          text: "Guten Tag, ich brauche 20 Sack Zement.",
+          action: "Auftrag erfassen",
+          reply: "Notiert: 20 Sack, wird geliefert.",
+          result: "Bestand aktualisiert. Zement liegt unter dem Mindestbestand: Warnung.",
+        },
+        {
+          from: "Tischlerei Beispiel",
+          text: "40 Stäbe Betonstahl 10 mm, bitte.",
+          action: "Auftrag erfassen",
+          reply: "Notiert: 40 Stäbe.",
+          result: "Auftrag, Bestand und Tagesumsatz sind zusammen aktuell.",
+        },
+        {
+          from: "Firma Beispiel",
+          text: "Haben Sie 15 Sack Zement?",
+          action: "Bestand prüfen",
+          reply: "Es sind noch 12 da. Soll ich sie zurücklegen?",
+          result: "12 Sack verfügbar, 15 gefragt. Sie wissen es, bevor Sie zusagen.",
+        },
+      ],
+      hint: "Drei Nachrichten warten auf eine Antwort.",
+      again: "Noch einmal",
+      done: "Drei Nachrichten bearbeitet, ohne im Lager zu zählen.",
+      unit: ["Sack", "Stäbe", "Bleche", "Eimer"],
+      threshold: "Minimum",
+      lastOrder: "Letzter Auftrag",
+    },
+    pains: {
+      sheet: "In der Tabelle",
+      shelf: "Im Lager",
+      group: "Gruppe Aufträge",
+      unread: "43 ungelesene Nachrichten",
+      lost: "20 Sack für morgen früh, geht das?",
+      files: ["lager_final.xlsx", "lager_final_v3.xlsx", "lager_RICHTIG.xlsx"],
+    },
+    views: {
+      invoice: "Rechnung",
+      qty: "Menge",
+      total: "Summe",
+      from: "Aus dem Auftrag erstellt",
+      due: "Offen",
+      exportTitle: "Meine Daten exportieren",
+      exportFiles: ["artikel.csv", "kunden.csv", "auftraege.csv", "rechnungen.csv"],
+      exportAction: "Herunterladen",
+    },
+    ask: {
+      file: "lieferantenvertrag.pdf",
+      question: "Welche Zahlungsfrist gilt?",
+      answer: "30 Tage nach Erhalt der Rechnung.",
+      source: "Quelle: Seite 4, Artikel 7",
+      offline: "Ohne Internet",
+    },
+    localTime: "Ortszeit",
     sample: "Beispiel · fiktive Daten",
     before: "Vorher",
     after: "Nachher · Odoo",
@@ -98,7 +159,7 @@ export const de: Dict = {
     shortcuts: "Schnellzugriff",
     shortcutItems: ["WhatsApp-Aufträge", "Nachbestellung"],
     breadcrumb: ["Verkauf", "Heute"],
-    statuses: { deliver: "Zu liefern", paid: "Bezahlt", invoiced: "Berechnet" },
+    statuses: { deliver: "Zu liefern", paid: "Bezahlt", invoiced: "Fakturiert" },
     customers: ["Baustelle Bonamoussadi", "Ladenkunde", "Firma Beispiel"],
     money: "F",
     site: {
@@ -126,19 +187,19 @@ export const de: Dict = {
     meta: {
       title: "jerf & jason · Odoo für KMU in Douala",
       description:
-        "Verkauf und Lager an einem Ort, ohne Excel und WhatsApp. jerf & jason führt Odoo für KMU in Douala ein. Kostenloses 30-Minuten-Gespräch, Preis auf Angebot.",
+        "Verkauf und Lager an einem Ort, und Ihre Kunden bleiben bei WhatsApp. jerf & jason führt Odoo für KMU in Douala ein. Kostenloses Gespräch, Preis auf Anfrage.",
     },
     hero: {
       eyebrowStrong: "Odoo für KMU",
       eyebrow: "Douala und Deutschland",
       title: {
         strong: "Ihr Verkauf und Ihr Lager an einem Ort.",
-        muted: "Ohne Excel und WhatsApp.",
+        muted: "Ihre Kunden bleiben bei WhatsApp.",
       },
       lead: "Wir führen Odoo in Ihrem Unternehmen ein: Aufträge, Lager und Rechnungen in einem Werkzeug, eingestellt auf Ihre Arbeitsweise.",
       facts: [
         { value: "30 Minuten", label: "kostenloses Gespräch, unverbindlich" },
-        { value: "Auf Angebot", label: "Festpreis vor Projektbeginn" },
+        { value: "Festpreis", label: "schriftlich, vor Projektbeginn" },
       ],
     },
     problem: {
@@ -240,11 +301,13 @@ export const de: Dict = {
       readiness: {
         id: "temps",
         text: "Jemand im Team kann während der Einführung einige Stunden pro Woche für das Projekt einplanen.",
-        note: "Ohne jemanden, der das Projekt bei Ihnen begleitet, bleibt auch ein gutes Werkzeug ungenutzt. Starten Sie besser, wenn diese Zeit da ist.",
+        note: "Klären Sie von Anfang an, wer das Projekt bei Ihnen begleitet. Fehlt diese Zeit, starten Sie besser später.",
       },
-      submit: "Ergebnis anzeigen",
       restart: "Neu starten",
-      unanswered: "Bitte beantworten Sie alle fünf Fragen.",
+      back: "Vorherige Frage",
+      partialNote:
+        "Ihre Antworten sind nicht eindeutig. Ein Gespräch reicht, um zu sehen, ob sich das Projekt lohnt.",
+      laterLabel: "Wenn es so weit ist, beginnen Sie hier:",
       resultHeading: "Unsere Einschätzung",
       alsoLabel: "Auch interessant:",
       booking: "Kostenloses Gespräch buchen",
@@ -253,6 +316,16 @@ export const de: Dict = {
           title: "Odoo spart Ihnen Zeit.",
           body: "Ihre Antworten beschreiben genau den Fall, für den wir Odoo einführen: Verkauf und Lager von Hand geführt. Damit fangen wir an.",
           link: { label: "Zum Odoo-Angebot", page: "odoo" },
+        },
+        odooLight: {
+          title: "Odoo kann helfen, das prüfen wir gemeinsam.",
+          body: "Einen Teil führen Sie von Hand, aber nicht alles. Zeigen Sie uns, wie Sie arbeiten: Wir sagen Ihnen, ob sich der Wechsel lohnt.",
+          link: { label: "Zum Odoo-Angebot", page: "odoo" },
+        },
+        later: {
+          title: "Jetzt noch nicht.",
+          body: "Der Bedarf ist da, aber niemand kann das Projekt bei Ihnen begleiten. Auch ein gutes Werkzeug bliebe ungenutzt. Kommen Sie wieder, wenn jemand einige Stunden pro Woche dafür hat.",
+          link: { label: "So arbeiten wir", page: "about" },
         },
         web: {
           title: "Beginnen Sie mit einer klaren Website.",
@@ -299,6 +372,28 @@ export const de: Dict = {
       body: "Jason kümmert sich um Odoo, Entwicklung und Design und trifft die Kunden in Douala. Jerf kümmert sich von Deutschland aus um lokale KI und Sicherheit. Kein Vertrieb zwischen Ihnen und denen, die die Arbeit machen.",
       link: { label: "Unsere Werdegänge", page: "about" },
     },
+    protect: {
+      eyebrow: "Ihre Sicherheiten",
+      title: { strong: "Wir fangen gerade erst an: Das schützt Sie." },
+      items: [
+        {
+          title: "Ein schriftlicher Preis vor dem Start",
+          body: "Im Angebot steht, was enthalten ist und was nicht. Ohne Ihre Zusage beginnt nichts.",
+        },
+        {
+          title: "Ihre Daten bleiben Ihre",
+          body: "Artikel, Kunden, Aufträge und Rechnungen lassen sich jederzeit exportieren.",
+        },
+        {
+          title: "Sie können uns verlassen",
+          body: "Odoo ist bekannt und Open Source. Ein anderer Dienstleister kann übernehmen.",
+        },
+        {
+          title: "Jemand vor Ort",
+          body: "Jason lebt in Douala und trifft die Kunden. Wer Ihnen antwortet, macht auch die Arbeit.",
+        },
+      ],
+    },
     faq: {
       eyebrow: "Häufige Fragen",
       title: { strong: "Was man uns vor dem Start fragt." },
@@ -306,7 +401,7 @@ export const de: Dict = {
         {
           question: "Was kostet eine Odoo-Einführung?",
           answer:
-            "Der Preis hängt von der Zahl der Nutzer, den Modulen und der Datenübernahme ab. Nach dem kostenlosen Gespräch und der Analyse erhalten Sie ein schriftliches Festpreisangebot, bevor die Arbeit beginnt.",
+            "Der Preis hängt von der Zahl der Nutzer, den Modulen und der Datenübernahme ab. Mehrere Läden, viele zu bereinigende Artikel oder Sonderwünsche erhöhen ihn. Wer nur mit Verkauf und Lager beginnt, zahlt weniger. Nach dem kostenlosen Gespräch und der Analyse erhalten Sie ein schriftliches Festpreisangebot.",
         },
         {
           question: "Ist Odoo kostenlos?",
@@ -317,6 +412,16 @@ export const de: Dict = {
           question: "Braucht man eine gute Internetverbindung?",
           answer:
             "Odoo läuft im Browser. Es kann online gehostet werden oder auf einem Server in Ihren Räumen, nutzbar auch bei Internetausfall. Wir entscheiden gemeinsam nach Ihrer Lage. [confirm]",
+        },
+        {
+          question: "Ist WhatsApp mit Odoo verbunden?",
+          answer:
+            "In einer Grundinstallation nicht automatisch: Jemand liest die Nachricht und erfasst den Auftrag, nur einmal. Für Ihre Kunden ändert sich nichts. Odoo Enterprise bietet ein kostenpflichtiges WhatsApp-Modul, wenn die Menge es rechtfertigt.",
+        },
+        {
+          question: "Was passiert bei einem Stromausfall?",
+          answer:
+            "Ist Odoo online gehostet, sind Ihre Daten nicht betroffen: Sie arbeiten mit Handy oder Laptop über mobile Daten weiter. Steht der Server bei Ihnen, braucht er eine USV und stoppt, wenn deren Batterie leer ist.",
         },
         {
           question: "Was passiert mit unseren Excel-Dateien?",
@@ -336,7 +441,7 @@ export const de: Dict = {
     meta: {
       title: "Odoo für Verkauf und Lager",
       description:
-        "Verkauf, Lager und Rechnungen in Odoo, eingestellt für Ihr KMU in Douala. Übernahme Ihrer Excel-Dateien, Schulung des Teams, Preis auf Angebot.",
+        "Verkauf, Lager und Rechnungen in Odoo, eingestellt für Ihr KMU in Douala. Übernahme Ihrer Excel-Dateien, Schulung des Teams, Preis auf Anfrage.",
     },
     serviceType: "Odoo-Einführung (Verkauf, Lager, Rechnungen)",
     hero: {
@@ -439,7 +544,7 @@ export const de: Dict = {
     },
     price: {
       eyebrow: "Preis",
-      title: { strong: "Auf Angebot, festgelegt vor dem Start." },
+      title: { strong: "Ein Festpreis, vor dem Start vereinbart." },
       body: "Jedes KMU hat eigene Artikel, Mengen und Gewohnheiten. Nach der Analyse erhalten Sie ein schriftliches Festpreisangebot.",
       includes: [
         "Einrichtung der gewählten Module",
@@ -497,7 +602,7 @@ export const de: Dict = {
     meta: {
       title: "Websites für KMU",
       description:
-        "Eine klare Website für Ihr KMU: Produkte, Adresse, Öffnungszeiten und ein WhatsApp-Button. Schnell auch bei schwacher Verbindung. Preis auf Angebot.",
+        "Eine klare Website für Ihr KMU: Produkte, Adresse, Öffnungszeiten und ein WhatsApp-Button. Schnell auch bei schwacher Verbindung. Preis auf Anfrage.",
     },
     serviceType: "Website-Erstellung",
     hero: {
@@ -570,7 +675,7 @@ export const de: Dict = {
     },
     price: {
       eyebrow: "Preis",
-      title: { strong: "Auf Angebot, je nach Seitenzahl." },
+      title: { strong: "Ein Festpreis, je nach Seitenzahl." },
       body: "Eine Website mit wenigen Seiten kostet nicht so viel wie ein Onlineshop. Das Angebot nennt Seiten, Texte und Termine.",
       includes: [
         "Texte gemeinsam mit Ihnen",
@@ -627,7 +732,7 @@ export const de: Dict = {
     meta: {
       title: "Lokale Open-Source-KI",
       description:
-        "Eine Open-Source-KI auf Ihrem eigenen Rechner, um Dokumente zusammenzufassen und wiederzufinden. Ihre Dateien bleiben im Haus. Preis auf Angebot.",
+        "Eine Open-Source-KI auf Ihrem eigenen Rechner, um Dokumente zusammenzufassen und wiederzufinden. Ihre Dateien bleiben im Haus. Preis auf Anfrage.",
     },
     serviceType: "Einrichtung lokaler Open-Source-KI",
     hero: {
@@ -717,7 +822,7 @@ export const de: Dict = {
     },
     price: {
       eyebrow: "Preis",
-      title: { strong: "Auf Angebot, nach dem Test." },
+      title: { strong: "Ein Festpreis, nach dem Test." },
       body: "Der Test mit Ihren Dokumenten zeigt, was möglich ist. Das Angebot für die Installation folgt, mit der nötigen Hardware.",
       includes: [
         "Test mit einer Auswahl Ihrer Dokumente",
@@ -825,8 +930,9 @@ export const de: Dict = {
         role: "Mitgründer · Lokale KI und Cybersicherheit",
         focus: ["Lokale KI", "Cybersicherheit", "Kontakte in Deutschland"],
         bio: [
-          "Geboren in Bafou, Kamerun, lebt Jerf heute in Sinzheim. Nach dem naturwissenschaftlichen Abitur (Série D) 2024 und einem Jahr Chemie an der Universität Douala wechselte er zur Informatik, vor allem Cybersicherheit und KI.",
-          "Er hat eine DDoS-Demonstration auf isolierten virtuellen Maschinen aufgebaut. Als Deutschlehrer in Douala hat er rund 50 Menschen auf die Prüfungen B1/B2 vorbereitet.",
+          "Jerf installiert die KI auf Ihrem eigenen Rechner: Er wählt mit Ihnen ein Open-Source-Modell, testet es mit Ihren Dokumenten und zeigt Ihrem Team, wie man eine Antwort prüft. Er kümmert sich auch um die Sicherheit.",
+          "Geboren in Bafou, Kamerun, lebt er heute in Sinzheim. Nach dem naturwissenschaftlichen Abitur und einem Jahr Chemie an der Universität Douala wechselte er zur Informatik, vor allem Cybersicherheit und KI.",
+          "Davor war er Deutschlehrer in Douala und hat rund 50 Menschen auf die Prüfungen B1/B2 vorbereitet.",
         ],
         credentials: ["Google-Zertifikat „Cybersecurity Foundations“", "Deutsch C1 (DSH-2)"],
         languages: "Französisch (Muttersprache), Deutsch (C1)",

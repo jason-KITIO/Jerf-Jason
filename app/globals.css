@@ -20,7 +20,7 @@
 
   --font-sans: var(--font-inter-tight), system-ui, sans-serif;
 
-  --text-display: clamp(2.5rem, 1.6rem + 3vw, 4.25rem);
+  --text-display: clamp(2.5rem, 1.5rem + 3.4vw, 4.5rem);
   --text-display--line-height: 1.02;
   --text-display--letter-spacing: -0.035em;
   --text-h2: clamp(2rem, 1.45rem + 1.9vw, 3.25rem);
@@ -491,5 +491,279 @@
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Brand ground: flat orange (or night) with the mark cropped large.
+------------------------------------------------------------------- */
+.stage {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 20px;
+  background: var(--color-orange);
+}
+.stage-night {
+  background: var(--color-ink);
+}
+.stage-mark {
+  position: absolute;
+  z-index: -1;
+  right: -6%;
+  top: -14%;
+  width: 78%;
+}
+.cta {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-orange);
+}
+.cta .h-muted {
+  color: rgb(15 15 15 / 0.72);
+}
+.cta .btn:hover {
+  background: #2b2b29;
+}
+.cta :focus-visible {
+  outline-color: var(--color-ink);
+}
+.cta-mark {
+  position: absolute;
+  width: min(42vw, 40rem);
+  right: calc(max(0px, (100vw - 77.5rem) / 2) - 3rem);
+  bottom: -12%;
+}
+@media (max-width: 64rem) {
+  .cta-mark {
+    display: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .stage .kpi {
+    padding-inline: 0.5rem;
+  }
+}
+
+/* Night bands: the light-theme greys are swapped for readable ones. */
+.on-night .text-soft {
+  color: #c4c0b8;
+}
+.on-night .text-muted {
+  color: var(--color-night-muted);
+}
+.on-night .text-orange-text {
+  color: var(--color-orange);
+}
+.on-night .ui-card {
+  border-color: transparent;
+  color: var(--color-ink);
+}
+.on-night .ui-card .text-orange-text {
+  color: var(--color-orange-text);
+}
+
+/* Steps on one rail; the brand dot marks each stop. */
+.step {
+  position: relative;
+  padding-top: 1.75rem;
+}
+.step::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: -2rem;
+  height: 2px;
+  background: currentColor;
+  opacity: 0.18;
+}
+.step:last-child::before {
+  right: 0;
+}
+@media (max-width: 40rem) {
+  .step::before {
+    right: 0;
+  }
+}
+.step::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-orange);
+}
+
+/* Messages */
+.msg {
+  max-width: 86%;
+  width: fit-content;
+  padding: 0.625rem 0.875rem;
+  border-radius: 14px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  animation: pop 0.35s var(--ease-out) both;
+}
+.msg b {
+  display: block;
+  margin-bottom: 0.125rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+.msg-in {
+  background: #f1efe9;
+  color: var(--color-ink);
+  border-bottom-left-radius: 4px;
+}
+.msg-out {
+  margin-left: auto;
+  background: #dff1e4;
+  color: #123f22;
+  border-bottom-right-radius: 4px;
+}
+
+/* Stock level, with the reorder threshold as a tick */
+.gauge {
+  position: relative;
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+  background: #eceae4;
+}
+.gauge i {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  transform-origin: 0 50%;
+  transition:
+    transform 0.7s var(--ease-out),
+    background-color 0.3s;
+}
+.gauge em {
+  position: absolute;
+  top: -4px;
+  width: 2px;
+  height: 14px;
+  background: var(--color-orange);
+  box-shadow: 0 0 0 2px #fff;
+}
+.bump {
+  animation: bump 0.45s var(--ease-out);
+}
+@keyframes bump {
+  from {
+    transform: translateY(6px);
+    opacity: 0.2;
+  }
+}
+@keyframes pop {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+
+/* Result tabs */
+.tab {
+  display: block;
+  width: 100%;
+  padding: 1.375rem 0;
+  text-align: left;
+  border-top: 1px solid #dcd8cf;
+  cursor: pointer;
+}
+.tab:last-child {
+  border-bottom: 1px solid #dcd8cf;
+}
+.tab-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: var(--text-h3);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  color: var(--color-muted);
+  transition: color 0.2s;
+}
+.tab-title::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border-radius: 50%;
+  background: #cfcabf;
+  transition:
+    background-color 0.2s,
+    transform 0.2s var(--ease-out);
+}
+.tab:hover .tab-title,
+.tab[aria-selected="true"] .tab-title {
+  color: var(--color-ink);
+}
+.tab[aria-selected="true"] .tab-title::before {
+  background: var(--color-orange);
+  transform: scale(1.2);
+}
+.tab-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  color: var(--color-soft);
+  transition: grid-template-rows 0.35s var(--ease-out);
+}
+.tab-body > span {
+  overflow: hidden;
+  padding-left: 1.375rem;
+}
+.tab[aria-selected="true"] .tab-body {
+  grid-template-rows: 1fr;
+}
+.tab[aria-selected="true"] .tab-body > span {
+  padding-top: 0.625rem;
+}
+.swap {
+  animation: pop 0.35s var(--ease-out) both;
+}
+
+/* Offer cards with a real picture of the thing */
+.offer {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 20px;
+  transition: transform 0.25s var(--ease-out);
+}
+.offer:hover {
+  transform: translateY(-2px);
+}
+.offer-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 21rem;
+  margin-top: auto;
+  padding-inline: 1.5rem;
+}
+.offer.bg-paper .offer-visual {
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+/* Very narrow phones: the long German button label still fits its card. */
+@media (max-width: 22rem) {
+  .btn {
+    padding-inline: 0.75rem;
+  }
+}
+
+/* No height animation where the page is re-anchored after a tap. */
+@media (max-width: 64rem) {
+  .tab-body {
+    transition: none;
   }
 }
