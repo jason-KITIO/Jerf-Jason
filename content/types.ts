@@ -220,8 +220,6 @@ export type Dict = {
     writeWhatsapp: string;
     photoSoon: string;
     backHome: string;
-    notFoundTitle: string;
-    notFoundBody: string;
   };
   visual: VisualLabels;
   home: {

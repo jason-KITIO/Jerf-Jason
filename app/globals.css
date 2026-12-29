@@ -767,3 +767,9 @@
     transition: none;
   }
 }
+
+/* The 404 page holds both languages; <html lang> decides which one shows. */
+html:lang(de) > body > .only-fr,
+html:lang(fr) > body > .only-de {
+  display: none;
+}

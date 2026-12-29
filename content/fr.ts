@@ -61,8 +61,6 @@ export const fr: Dict = {
     writeWhatsapp: "Écrire sur WhatsApp",
     photoSoon: "Photo à venir",
     backHome: "Retour à l'accueil",
-    notFoundTitle: "Cette page n'existe pas.",
-    notFoundBody: "Le lien est peut-être ancien. L'accueil vous mène à tout le reste.",
   },
   visual: {
     demo: {
