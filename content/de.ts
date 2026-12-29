@@ -64,9 +64,6 @@ export const de: Dict = {
     writeWhatsapp: "Auf WhatsApp schreiben",
     photoSoon: "Foto folgt",
     backHome: "Zur Startseite",
-    notFoundTitle: "Diese Seite gibt es nicht.",
-    notFoundBody:
-      "Vielleicht ist der Link veraltet. Von der Startseite aus finden Sie alles Weitere.",
   },
   visual: {
     demo: {
